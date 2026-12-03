@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "version": 9,
+ "version": 10,
  "id": "es-ES",
  "pais": "ES",
  "idioma": "es-ES",
@@ -706,6 +706,355 @@
    "🧂", "=sal", "pimienta", "comino", "canela", "curry", "especia", "azafrán", "ras el hanout"
   ]],
  "emojis": ["🍅", "🧅", "🧄", "🫑", "🌶️", "🥒", "🍆", "🥔", "🥕", "🥦", "🥬", "🍄", "🌽", "🥑", "🍋", "🍊", "🍎", "🍐", "🍌", "🍇", "🍓", "🍒", "🍑", "🥭", "🍍", "🥝", "🍉", "🍈", "🫐", "🥥", "🎃", "🌱", "🫘", "🌿", "🌰", "🥜", "🫒", "🍞", "🥖", "🥐", "🥯", "🫓", "🥨", "🍝", "🍚", "🍜", "🌾", "🍪", "🧁", "🍰", "🍫", "🍬", "🍯", "🥚", "🥛", "🧀", "🧈", "🍦", "🍗", "🍖", "🥩", "🥓", "🌭", "🍔", "🍕", "🌮", "🌯", "🥪", "🥗", "🍲", "🥘", "🍳", "🐟", "🐠", "🦐", "🦑", "🐙", "🦪", "🦀", "🦞", "🥫", "🧂", "🍶", "🍷", "🍺", "🥃", "🧃", "🥤", "☕", "🍵", "💧", "🧊", "🧴", "🧼", "🧽", "🧻", "🧹", "🧺", "🧤", "🪥", "🪒", "🩹", "💊", "👶", "🐶", "🐱", "🗑️", "📦", "🛒", "🔋", "💡", "🕯️", "🌸", "⭐"],
+ "insignias": {
+  "🧴": [[
+    "👶", "bebé", "culito"
+   ], [
+    "🍽️", "lavavajillas"
+   ], [
+    "👕", "detergente", "quitamanchas", "lejía para ropa", "jabón de lavar"
+   ], [
+    "🌸", "suavizante", "ambientador", "colonia", "perfume"
+   ], [
+    "🪟", "cristales"
+   ], [
+    "🚽", "wc", "limpiador de baño", "antical", "desatascador", "salfumán"
+   ], [
+    "🍳", "cocina", "vitrocerámica", "desengras", "quitagrasas"
+   ], [
+    "🪑", "limpiamuebles"
+   ], [
+    "🧹", "friegasuelo"
+   ], [
+    "🦠", "desinfectante", "hidroalcohólico", "alcohol", "agua oxigenada", "povidona"
+   ], [
+    "✨", "multiusos", "amoniaco"
+   ], [
+    "🚿", "gel de ducha", "gel íntimo"
+   ], [
+    "💇", "champú", "acondicionador", "capilar", "espuma para el pelo", "laca", "gomina", "tinte", "peine", "cepillo para el pelo"
+   ], [
+    "☀️", "solar", "after sun"
+   ], [
+    "✋", "crema de manos"
+   ], [
+    "💨", "desodorante"
+   ], [
+    "🪒", "aftershave", "depilatori"
+   ], [
+    "💧", "hidratante", "crema corporal", "crema facial", "limpiadora", "desmaquill"
+   ], [
+    "🚺", "compresa", "tampón", "tampones"
+   ], [
+    "☁️", "bastoncillo"
+   ], [
+    "💊", "pomada"
+   ], [
+    "📎", "pegamento"
+   ]],
+  "🥫": [[
+    "🐟", "atún", "bonito", "sardina", "caballa", "melva", "ventresca", "anchoa"
+   ], [
+    "🦪", "mejillon", "berberecho", "zamburiña"
+   ], [
+    "🦑", "calamar", "tinta"
+   ], [
+    "🐷", "paté", "fabada"
+   ], [
+    "🍅", "tomate", "ketchup", "brava", "barbacoa"
+   ], [
+    "🫑", "pimiento"
+   ], [
+    "🍄", "champiñ"
+   ], [
+    "🌱", "guisante", "judías"
+   ], [
+    "🥒", "pepinillo", "banderilla"
+   ], [
+    "🧅", "cebolleta"
+   ], [
+    "🌿", "alcachofa", "alcaparra", "pesto"
+   ], [
+    "🥚", "mayonesa", "alioli", "césar"
+   ], [
+    "🌭", "mostaza"
+   ], [
+    "🫘", "soja"
+   ]],
+  "🥩": [[
+    "🐑", "cordero"
+   ], [
+    "🐰", "conejo"
+   ], [
+    "🧆", "albóndiga"
+   ], [
+    "🐮", "ternera", "chuletón", "entrecot", "rabo", "morcillo", "callos", "hígado", "churrasco"
+   ], [
+    "🐷", "cerdo", "ibérica", "ibérico", "lomo", "secreto", "presa", "pluma", "carrillera", "magro"
+   ]],
+  "🐟": [[
+    "🧊", "congelad"
+   ], [
+    "🥚", "huevas"
+   ], [
+    "🧂", "bacalao"
+   ], [
+    "🍣", "salmón"
+   ]],
+  "🧂": [[
+    "🍽️", "lavavajillas"
+   ], [
+    "🧄", "ajo"
+   ], [
+    "🧅", "cebolla"
+   ], [
+    "🍛", "curry"
+   ], [
+    "🌮", "fajitas", "tacos"
+   ], [
+    "🍦", "vainilla"
+   ], [
+    "🎨", "colorante"
+   ], [
+    "🌰", "nuez moscada"
+   ], [
+    "⚫", "pimienta"
+   ], [
+    "🟡", "cúrcuma"
+   ], [
+    "🟤", "canela", "comino"
+   ]],
+  "🧀": [[
+    "🐐", "cabra"
+   ], [
+    "🐑", "manchego", "curado", "semicurado", "feta"
+   ], [
+    "🍕", "pizza", "mozzarella", "burrata"
+   ], [
+    "🍝", "parmesano", "gorgonzola", "mascarpone"
+   ], [
+    "🔵", "azul"
+   ], [
+    "🥪", "lonchas", "porciones"
+   ], [
+    "🧈", "untar"
+   ], [
+    "🥣", "salsa"
+   ], [
+    "💧", "fresco", "burgos", "requesón"
+   ]],
+  "🥛": [[
+    "🌾", "avena"
+   ], [
+    "🫘", "soja"
+   ], [
+    "🌰", "almendra", "horchata"
+   ], [
+    "🍫", "chocolate", "cacao"
+   ], [
+    "🍓", "fresa"
+   ], [
+    "🍰", "^nata"
+   ], [
+    "🥫", "condensada", "evaporada"
+   ], [
+    "🥄", "yogur", "kéfir"
+   ], [
+    "½", "semidesnatad"
+   ], [
+    "0", "desnatad"
+   ], [
+    "🚫", "sin lactosa"
+   ]],
+  "🍝": [[
+    "🥚", "huevo"
+   ], [
+    "🍚", "arroz"
+   ], [
+    "🌾", "integral"
+   ], [
+    "🍲", "sopa"
+   ], [
+    "🥟", "raviolis", "tortellini"
+   ], [
+    "🧀", "lasaña", "canelones"
+   ]],
+  "🫘": [[
+    "🥙", "hummus"
+   ], [
+    "🌾", "harina"
+   ], [
+    "🔴", "rojas"
+   ], [
+    "🟤", "pintas", "lenteja"
+   ], [
+    "🟡", "garbanzo", "altramuces"
+   ], [
+    "⚪", "blancas", "judiones", "fabes"
+   ]],
+  "🥬": [[
+    "🧊", "congelad"
+   ], [
+    "🍃", "espinaca", "acelga", "kale"
+   ], [
+    "🟣", "lombarda"
+   ], [
+    "🟢", "coles de bruselas"
+   ], [
+    "🌿", "apio"
+   ]],
+  "🍗": [[
+    "🦃", "pavo"
+   ], [
+    "🐦", "codorni"
+   ], [
+    "🍟", "nuggets"
+   ], [
+    "🔥", "asado"
+   ]],
+  "🌿": [[
+    "🍃", "menta", "hierbabuena"
+   ], [
+    "🍂", "laurel", "seco"
+   ]],
+  "🍞": [[
+    "🌾", "centeno", "integral"
+   ], [
+    "🥪", "molde"
+   ], [
+    "🥛", "pan de leche"
+   ], [
+    "🔥", "tostado", "biscote"
+   ], [
+    "🚫", "sin gluten"
+   ]],
+  "🌭": [[
+    "🌶️", "chorizo", "sobrasada"
+   ], [
+    "🐔", "pollo"
+   ], [
+    "🐷", "fuet", "butifarra"
+   ], [
+    "⚫", "morcilla"
+   ], [
+    "🍞", "perrito"
+   ]],
+  "🍑": [[
+    "🍯", "mermelada"
+   ], [
+    "🥫", "almíbar"
+   ], [
+    "🟠", "albaricoque", "orejones"
+   ], [
+    "🟣", "ciruela"
+   ], [
+    "🟤", "higo"
+   ]],
+  "💧": [[
+    "💨", "gas"
+   ], [
+    "👁️", "ojos", "lentillas"
+   ], [
+    "👃", "nasal"
+   ]],
+  "🫒": [[
+    "🌻", "girasol"
+   ], [
+    "🐟", "anchoa"
+   ], [
+    "⚫", "negras"
+   ]],
+  "🍚": [[
+    "🌾", "integral"
+   ]],
+  "🥜": [[
+    "🌰", "almendra", "nuez", "nueces", "macadamia"
+   ], [
+    "🟢", "pistacho"
+   ]],
+  "🥤": [[
+    "0", "sin azúcar"
+   ], [
+    "🍊", "naranja"
+   ], [
+    "🍋", "limón"
+   ], [
+    "⚡", "isotónica", "energética"
+   ]],
+  "🍫": [[
+    "🥛", "soluble", "cacao en polvo"
+   ], [
+    "🍞", "crema de cacao"
+   ], [
+    "⚫", "negro"
+   ], [
+    "🎄", "turrón"
+   ], [
+    "🎁", "bombones"
+   ]],
+  "🍲": [[
+    "🐔", "pollo"
+   ], [
+    "🐟", "pescado"
+   ], [
+    "🥕", "verdura"
+   ], [
+    "🐮", "carne"
+   ], [
+    "🫘", "cocido"
+   ]],
+  "🧃": [[
+    "🍊", "naranja"
+   ], [
+    "🍍", "piña"
+   ], [
+    "🍑", "melocotón"
+   ], [
+    "🍎", "manzana"
+   ], [
+    "🍇", "mosto"
+   ], [
+    "🧊", "té frío"
+   ]],
+  "🍷": [[
+    "🌸", "rosado"
+   ], [
+    "🍋", "tinto de verano"
+   ], [
+    "🍊", "sangría"
+   ], [
+    "🫒", "vermut"
+   ]],
+  "☕": [[
+    "0", "descafeinado"
+   ]],
+  "🍵": [[
+    "🌼", "manzanilla"
+   ], [
+    "🍃", "menta"
+   ], [
+    "🟢", "verde"
+   ]],
+  "🍶": [[
+    "🍎", "manzana"
+   ], [
+    "🍇", "módena", "balsámico", "vino"
+   ], [
+    "🧽", "limpieza"
+   ]],
+  "🍬": [[
+    "🟤", "moreno"
+   ], [
+    "☁️", "glas"
+   ]],
+  "🌱": [[
+    "🔴", "rábano"
+   ], [
+    "🧊", "congelad"
+   ], [
+    "🟢", "guisante"
+   ]]
+ },
  "catalogo": [
   {
    "id": "basicos",
@@ -778,7 +1127,7 @@
    "id": "higiene",
    "nombre": "Higiene y aseo personal",
    "corto": "Higiene",
-   "items": ["Papel higiénico", "Gel de ducha", "Champú", "Acondicionador", "Desodorante", "Pasta de dientes", "Cepillo de dientes", "Enjuague bucal", "Hilo dental", "Jabón de manos", "Crema hidratante", "Protector solar", "Maquinillas de afeitar", "Espuma de afeitar", "Compresas", "Tampones", "Toallitas húmedas", "Bastoncillos", "Pañuelos de papel", "Discos desmaquillantes", "Tiritas", "Champú anticaspa|🧴", "Mascarilla capilar|🧴", "Espuma para el pelo|🧴", "Laca|🧴", "Gomina|🧴", "Tinte para el pelo|🧴", "Cuchillas de afeitar|🪒", "Aftershave|🧴", "Crema de manos|🧴", "Crema corporal|🧴", "Crema facial|🧴", "Leche limpiadora|🧴", "Desmaquillante|🧴", "Algodón|☁️", "Colonia|🧴", "Perfume|🧴", "Recambios de cepillo eléctrico|🪥", "After sun|🧴", "Crema depilatoria|🧴", "Cera depilatoria|🧴", "Salvaslips|🌸", "Gel hidroalcohólico|🧴", "Pastilla de jabón|🧼", "Esponja de baño|🧽", "Cortaúñas|✂️", "Lima de uñas|💅", "Quitaesmalte|💅", "Esmalte de uñas|💅", "Maquillaje|💄", "Rímel|💄", "Pintalabios|💄", "Bálsamo labial|💄", "Preservativos|📦", "Gel íntimo|🧴", "Peine|🧴", "Cepillo para el pelo|🧴", "Gomas del pelo|🎀", "Horquillas|🎀"]
+   "items": ["Papel higiénico", "Gel de ducha", "Champú", "Acondicionador", "Desodorante", "Pasta de dientes", "Cepillo de dientes", "Enjuague bucal", "Hilo dental", "Jabón de manos", "Crema hidratante", "Protector solar", "Maquinillas de afeitar", "Espuma de afeitar", "Compresas", "Tampones", "Toallitas húmedas", "Bastoncillos", "Pañuelos de papel|🤧", "Discos desmaquillantes", "Tiritas", "Champú anticaspa|🧴", "Mascarilla capilar|🧴", "Espuma para el pelo|🧴", "Laca|🧴", "Gomina|🧴", "Tinte para el pelo|🧴", "Cuchillas de afeitar|🪒", "Aftershave|🧴", "Crema de manos|🧴", "Crema corporal|🧴", "Crema facial|🧴", "Leche limpiadora|🧴", "Desmaquillante|🧴", "Algodón|☁️", "Colonia|🧴", "Perfume|🧴", "Recambios de cepillo eléctrico|🪥", "After sun|🧴", "Crema depilatoria|🧴", "Cera depilatoria|🧴", "Salvaslips|🌸", "Gel hidroalcohólico|🧴", "Pastilla de jabón|🧼", "Esponja de baño|🧽", "Cortaúñas|✂️", "Lima de uñas|💅", "Quitaesmalte|💅", "Esmalte de uñas|💅", "Maquillaje|💄", "Rímel|💄", "Pintalabios|💄", "Bálsamo labial|💄", "Preservativos|❤️", "Gel íntimo|🧴", "Peine|🧴", "Cepillo para el pelo|🧴", "Gomas del pelo|🎀", "Horquillas|🎀"]
   },
   {
    "id": "bebe",

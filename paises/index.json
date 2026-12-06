@@ -6,6 +6,11 @@
       "id": "es-ES",
       "nombre": "España",
       "idioma": "Español"
+    },
+    {
+      "id": "es-MX",
+      "nombre": "México",
+      "idioma": "Español (México)"
     }
   ]
 }

@@ -1,0 +1,2647 @@
+{
+ "formato": 1,
+ "version": 1,
+ "id": "es-MX",
+ "pais": "MX",
+ "idioma": "es-MX",
+ "nombre": "México",
+ "raciones_base": 2,
+ "aviso": "Alérgenos y dietas orientativos, calculados a partir de los ingredientes. Revisa siempre el etiquetado de cada producto.",
+ "textos": {
+  "tab_menu": "Menú",
+  "tab_compra": "Compra",
+  "tab_recetas": "Recetas",
+  "sync_aria": "Ajustes, sincronización y recetario",
+  "sync_local": "Solo en este celular",
+  "sync_busy": "Sincronizando…",
+  "sync_ok": "Sincronizado {h}",
+  "sync_perm": "Sin permiso: vuelve a elegir el archivo",
+  "sync_nofile": "Sin archivo de Drive",
+  "sync_err": "No se pudo sincronizar",
+  "sync_connecting": "Conectando con Drive…",
+  "personas": "Personas",
+  "menos_personas": "Menos personas",
+  "mas_personas": "Más personas",
+  "rellenar": "Rellenar huecos",
+  "vaciar_semana": "Vaciar semana",
+  "pasar_menu": "Pasar el menú a la lista de la compra",
+  "dias": ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado", "Domingo"],
+  "min": "{n} min",
+  "otra_receta": "Otra receta",
+  "elegir_receta": "+ Elegir receta",
+  "cambiar_receta": "Cambiar receta",
+  "elige_receta": "Elige una receta",
+  "para_comida": "Para comida",
+  "para_cena": "Para cena",
+  "personas_n_1": "{n} persona",
+  "personas_n_n": "{n} personas",
+  "lista1": "Principal",
+  "lista2": "Otra compra",
+  "renombrar": "Renombrar",
+  "nombre_lista2": "Nombre de la segunda lista",
+  "anadir_ph": "Añadir artículo (ej.: Leche, 2 l)",
+  "dictar_aria": "Dictar artículos",
+  "anadir": "Añadir",
+  "pista_lista": "Toca un artículo para tacharlo · mantenlo pulsado para cambiar cantidad, icono o lista",
+  "compartir_lista": "Compartir lista",
+  "historial": "Historial",
+  "borrar_comprados": "Borrar comprados",
+  "vaciar_lista": "Vaciar lista",
+  "todo_comprado": "¡Todo comprado!",
+  "lista_vacia": "La lista está vacía. Añade artículos arriba o pasa el menú de la semana a la lista.",
+  "lista2_vacia": "Esta lista es para compras aparte de la principal (otra tienda, un encargo…). Añade artículos arriba.",
+  "comprado_reciente": "Comprado recientemente",
+  "catalogo_n": "Catálogo ({n})",
+  "catalogo": "Catálogo",
+  "catalogo_ayuda": "Toca para añadir o quitar de «{l}»",
+  "buscar_catalogo_ph": "Buscar en todo el catálogo",
+  "no_en_catalogo": "No está en el catálogo.",
+  "anadir_x": "Añadir «{x}» a la lista",
+  "hecho": "Hecho",
+  "sugerencias": "Quizá te haga falta",
+  "sugerencia_linea": "Lo compras {f} · última vez {h}",
+  "ahora_no": "Ahora no",
+  "ver_sugerencias": "Ver las {n} sugerencias",
+  "historial_titulo": "Historial de compras",
+  "historial_ayuda": "Con dos compras de un mismo artículo la app calcula cada cuánto lo compras y te avisa cuando toca.",
+  "historial_vacio": "Todavía no hay compras. Se apuntan al tachar artículos de la lista.",
+  "toca": "Toca",
+  "compras_1": "{n} compra",
+  "compras_n": "{n} compras",
+  "ultima": "última {h}",
+  "olvidar": "Olvidar",
+  "lo_compras": "Lo compras {f}",
+  "freq_diario": "a diario",
+  "freq_dias": "cada ~{n} días",
+  "freq_semanas": "cada ~{n} semanas",
+  "freq_meses": "cada ~{n} meses",
+  "hace_hoy": "hoy",
+  "hace_ayer": "ayer",
+  "hace_dias": "hace {n} días",
+  "cantidad": "Cantidad",
+  "cantidad_ph": "Ej.: 2 l, 500 g, 3",
+  "guardar_cantidad": "Guardar cantidad",
+  "pasar_a": "Pasar a «{l}»",
+  "cambiar_icono": "Cambiar icono o sección",
+  "quitar_lista": "Quitar de la lista",
+  "ingredientes": "Ingredientes",
+  "buscar_receta_ph": "Buscar receta o ingrediente",
+  "buscar_voz": "Buscar por voz",
+  "buscar_ph": "Buscar…",
+  "f_todas": "Todas",
+  "f_comida": "Comida",
+  "f_cena": "Cena",
+  "f_rapidas": "Rápidas (≤ 20 min)",
+  "f_mias": "Mías y editadas",
+  "tipo_C": "Comida",
+  "tipo_N": "Cena",
+  "tipo_A": "Comida o cena",
+  "nueva_receta": "+ Nueva receta",
+  "n_de_recetas": "{n} de {t}",
+  "cantidades_para_1": "cantidades para {n} persona",
+  "cantidades_para_n": "cantidades para {n} personas",
+  "anadir_lista": "Añadir a la lista",
+  "editar": "Editar",
+  "eliminar": "Eliminar",
+  "restaurar": "Restaurar original",
+  "ocultar": "Ocultar",
+  "sin_recetas": "No hay recetas que coincidan.",
+  "mia": "Mía",
+  "editada": "Editada",
+  "dieta": "Dieta",
+  "solo_recetas": "Solo recetas:",
+  "cambiar": "Cambiar",
+  "alergenos": "Alérgenos",
+  "sin_alergenos": "Sin alérgenos de declaración obligatoria",
+  "aviso_alergenos": "Orientativo según los ingredientes; revisa el etiquetado.",
+  "buscar_ingrediente_ph": "Buscar ingrediente",
+  "nuevo_ingrediente": "+ Nuevo ingrediente",
+  "ingredientes_n_1": "{n} ingrediente",
+  "ingredientes_n_n": "{n} ingredientes",
+  "propio": "Propio",
+  "sin_resultados": "Sin resultados.",
+  "nuevo_ingrediente_t": "Nuevo ingrediente",
+  "nuevo_ingrediente_ayuda": "Se guardará en la app y podrás usarlo en la lista y en tus recetas.",
+  "nombre": "Nombre",
+  "nombre_ing_ph": "Ej.: Tofu",
+  "icono": "Icono",
+  "icono_ph": "Escribe o pega un emoji",
+  "seccion": "Sección del súper",
+  "guardar": "Guardar",
+  "cancelar": "Cancelar",
+  "cerrar": "Cerrar",
+  "quitar": "Quitar",
+  "volver_icono": "Volver al icono original",
+  "eliminar_ingrediente": "Eliminar ingrediente",
+  "escribe_nombre": "Escribe el nombre",
+  "guardado_x": "«{x}» guardado",
+  "ingrediente_actualizado": "Ingrediente actualizado",
+  "editar_receta": "Editar receta",
+  "nueva_receta_t": "Nueva receta",
+  "editar_base_ayuda": "Se guardará tu versión; la original del recetario quedará sustituida en esta app.",
+  "para": "Para",
+  "minutos": "Minutos",
+  "raciones": "Raciones",
+  "cantidades_raciones": "(cantidades para esas raciones)",
+  "ingrediente": "Ingrediente",
+  "cantidad_corta_ph": "400 g",
+  "quitar_ingrediente": "Quitar ingrediente",
+  "mas_ingrediente": "+ Ingrediente",
+  "preparacion": "Preparación",
+  "guardar_receta": "Guardar receta",
+  "pon_nombre": "Ponle un nombre a la receta",
+  "receta_existe": "Ya hay una receta con ese nombre",
+  "anade_ingrediente": "Añade al menos un ingrediente",
+  "receta_guardada": "Receta guardada",
+  "receta_eliminada": "Receta eliminada",
+  "receta_restaurada": "Receta original restaurada",
+  "receta_oculta": "Receta oculta",
+  "ajustes": "Ajustes",
+  "sync_solo_android": "La sincronización con Google Drive funciona en la app de Android. Aquí los datos se guardan solo en este navegador.",
+  "sync_archivo": "Tus datos se guardan en el archivo {f}.",
+  "sincronizar_ahora": "Sincronizar ahora",
+  "usar_otro_archivo": "Usar otro archivo",
+  "dejar_sync": "Dejar de sincronizar",
+  "sync_intro": "Ahora mismo los datos solo están en este celular. Guárdalos en un archivo de tu Google Drive para tenerlos en otros dispositivos o compartirlos.",
+  "crear_archivo": "Crear archivo en Drive",
+  "abrir_archivo": "Abrir archivo existente",
+  "sync_selector_ayuda": "En el selector, elige «Drive» en el menú lateral y la carpeta donde quieras guardarlo.",
+  "compartir_titulo": "Compartir con otra persona",
+  "compartir_pasos": ["En Google Drive crea una carpeta (por ejemplo «Cook») y compártela con esa persona como editora.", "Crea el archivo desde la app dentro de esa carpeta.", "La otra persona añade la carpeta a su unidad (Organizar › Añadir acceso directo a Drive) y en su app pulsa «Abrir archivo existente»."],
+  "pais_recetario": "País y recetario",
+  "recetas_n_1": "{n} receta",
+  "recetas_n_n": "{n} recetas",
+  "version_x": "versión {v}",
+  "tuyas_n_1": "{n} tuya o editada",
+  "tuyas_n_n": "{n} tuyas o editadas",
+  "buscar_actualizacion": "Buscar actualización",
+  "exportar": "Exportar mis recetas (JSON)",
+  "mostrar_ocultas": "Mostrar {n} ocultas",
+  "actualizado": "Recetario actualizado",
+  "al_dia": "Ya tienes la última versión",
+  "sin_conexion": "Sin conexión: se usa la versión guardada",
+  "sin_direccion": "No hay dirección de actualización configurada",
+  "actualiza_app": "Hay una versión nueva del recetario que necesita actualizar la app",
+  "archivo_error": "El archivo descargado tiene un error; se mantiene la versión guardada",
+  "voz_prompt_lista": "Di los artículos, por ejemplo: leche, pan y dos kilos de papas",
+  "voz_prompt_buscar": "¿Qué buscas?",
+  "voz_nada": "No he entendido ningún artículo",
+  "anadido_x": "Añadido: {x}",
+  "voz_no": "Este celular no tiene reconocimiento de voz",
+  "voz_permiso": "Sin permiso para usar el micrófono",
+  "huecos_1": "{n} hueco rellenado",
+  "huecos_n": "{n} huecos rellenados",
+  "semana_completa": "La semana ya está completa",
+  "primero_recetas": "Primero elige recetas para la semana",
+  "productos_menu_1": "{n} producto del menú en la lista principal",
+  "productos_menu_n": "{n} productos del menú en la lista principal",
+  "ingredientes_sumados_1": "{n} ingrediente sumado a la lista principal",
+  "ingredientes_sumados_n": "{n} ingredientes sumados a la lista principal",
+  "seguro": "¿Seguro? Toca otra vez",
+  "pasado_a": "Pasado a «{l}»",
+  "anadido_a": "{x} añadido a «{l}»",
+  "ya_en_lista": "Ya estaba en la lista",
+  "sumado_a": "Sumado a {x}: {q}",
+  "nada_pendiente": "No hay nada pendiente",
+  "lista_copiada": "Lista copiada",
+  "no_compartir": "No se pudo compartir",
+  "no_copiar": "No se pudo copiar",
+  "recetas_copiadas": "Recetas copiadas: pégalas en el archivo del recetario",
+  "sin_permiso_archivo": "Android no dio permiso sobre ese archivo",
+  "no_abrir_archivo": "No se pudo abrir el archivo",
+  "datos_unidos": "Datos unidos con {f}",
+  "nuestras_apps": "Nuestras apps",
+  "nuestras_apps_sub": "Otras apps hechas con el mismo cuidado, en Google Play",
+  "compartir_app": "Compartir Cook",
+  "compartir_app_sub": "Recomiéndala a tus amigos y conocidos",
+  "compartir_app_msg": "Uso Cook para planificar el menú de la semana y hacer la lista de la compra: sin cuentas ni anuncios, y funciona sin conexión. {url}",
+  "enlace_copiado": "Enlace copiado",
+  "no_play": "No se ha podido abrir Google Play.",
+  "ver_apps": "Ver nuestras apps",
+  "promo_luego": "Ahora no",
+  "promo_nunca": "No mostrar más",
+  "promo_ayuda_ajustes": "Entra en Ajustes (el botón de arriba a la derecha): en «Nuestras apps» verás todas nuestras apps y en «Compartir Cook» podrás recomendarla a tus amigos y conocidos.",
+  "promo_ayuda_ajustes_compartir": "Entra en Ajustes (el botón de arriba a la derecha): en «Compartir Cook» podrás recomendarla a tus amigos y conocidos.",
+  "f_favoritas": "★ Favoritas",
+  "fav_marcar": "Marcar como favorita",
+  "fav_quitar": "Quitar de favoritas",
+  "fav_marcada": "Añadida a favoritas",
+  "fav_quitada": "Quitada de favoritas",
+  "sin_favoritas": "Aún no tienes favoritas. Toca la ☆ junto a una receta para marcarla.",
+  "anadir_menu": "Añadir al menú",
+  "elige_dia": "elige día y comida o cena",
+  "libre": "Libre",
+  "aqui": "Ya está aquí",
+  "anadida_menu": "Añadida al menú: {d} · {m}",
+  "act_lista": "Se ha descargado una versión nueva de Cook.",
+  "act_reiniciar": "Reiniciar"
+ },
+ "unidades": {
+  "por_defecto": "pza",
+  "quitar_plural": "s",
+  "sufijo_plural": "s",
+  "invariables": ["g", "ml", "cda"],
+  "plurales": {},
+  "mostrar": {
+   "g": "g",
+   "ml": "ml",
+   "cda": "cda",
+   "kg": "kg",
+   "l": "l",
+   "pza": "pza"
+  },
+  "alias": {
+   "kg": ["g", 1000],
+   "kilo": ["g", 1000],
+   "kilos": ["g", 1000],
+   "g": ["g", 1],
+   "gr": ["g", 1],
+   "grs": ["g", 1],
+   "gramo": ["g", 1],
+   "gramos": ["g", 1],
+   "l": ["ml", 1000],
+   "lt": ["ml", 1000],
+   "litro": ["ml", 1000],
+   "litros": ["ml", 1000],
+   "ml": ["ml", 1],
+   "pza": ["pza", 1],
+   "pzas": ["pza", 1],
+   "pieza": ["pza", 1],
+   "piezas": ["pza", 1],
+   "ud": ["pza", 1],
+   "uds": ["pza", 1],
+   "u": ["pza", 1],
+   "unidad": ["pza", 1],
+   "unidades": ["pza", 1],
+   "cda": ["cda", 1],
+   "cucharada": ["cda", 1],
+   "cucharadas": ["cda", 1],
+   "docena": ["pza", 12],
+   "docenas": ["pza", 12],
+   "taza": ["ml", 240],
+   "tazas": ["ml", 240]
+  }
+ },
+ "voz": {
+  "idioma": "es-MX",
+  "separadores": ["y", "e"],
+  "de": ["de"],
+  "quitar_inicio": ["un poco de"],
+  "numeros": {
+   "un": 1,
+   "uno": 1,
+   "una": 1,
+   "dos": 2,
+   "tres": 3,
+   "cuatro": 4,
+   "cinco": 5,
+   "seis": 6,
+   "siete": 7,
+   "ocho": 8,
+   "nueve": 9,
+   "diez": 10,
+   "once": 11,
+   "doce": 12,
+   "quince": 15,
+   "veinte": 20,
+   "medio": 0.5,
+   "media": 0.5
+  },
+  "unidades": {
+   "kilo": "kg",
+   "kilos": "kg",
+   "kg": "kg",
+   "gramo": "g",
+   "gramos": "g",
+   "g": "g",
+   "litro": "l",
+   "litros": "l",
+   "l": "l",
+   "cuarto de kilo": ["g", 250],
+   "cuartos de kilo": ["g", 250],
+   "docena": "docena",
+   "docenas": "docenas",
+   "lata": "lata",
+   "latas": "latas",
+   "paquete": "paquete",
+   "paquetes": "paquetes",
+   "bote": "bote",
+   "botes": "botes",
+   "botella": "botella",
+   "botellas": "botellas",
+   "bolsa": "bolsa",
+   "bolsas": "bolsas",
+   "caja": "caja",
+   "cajas": "cajas",
+   "tarro": "tarro",
+   "tarros": "tarros",
+   "barra": "barra",
+   "barras": "barras",
+   "rollo": "rollo",
+   "rollos": "rollos",
+   "malla": "malla",
+   "mallas": "mallas",
+   "bandeja": "bandeja",
+   "bandejas": "bandejas",
+   "unidad": "ud",
+   "unidades": "ud",
+   "pieza": "pza",
+   "piezas": "pza",
+   "pza": "pza",
+   "pzas": "pza",
+   "medio": ["g", 500],
+   "medio kilo": ["g", 500],
+   "manojo": "manojo",
+   "manojos": "manojos",
+   "garrafón": "garrafón",
+   "garrafones": "garrafones",
+   "sobre": "sobre",
+   "sobres": "sobres"
+  }
+ },
+ "alergenos": {
+  "gluten": {
+   "nombre": "Gluten",
+   "incluye": ["harina", "pan", "pasta", "espagueti", "macarr", "tallarin", "fideo", "lasaña", "canelon", "placas", "ñoqui", "tortellini", "cuscús", "bulgur", "masa", "oblea", "tortillas de trigo", "galleta", "cerveza", "salsa de soja", "avena", "picos", "colines", "biscote", "bolillo", "telera", "pan dulce", "concha", "hot cakes", "salsa de soya", "salsa maggi", "salsa inglesa", "mole", "pambazo", "galletas"],
+   "excluye": ["harina de garbanzo", "harina de maíz", "fideos de arroz", "tortillas de maíz", "panceta", "patatas paja", "sin gluten", "masa de maíz", "tortillas de maíz", "tostadas", "totopos", "pasta de achiote", "pasta de dientes", "crema de cacahuate"]
+  },
+  "crustaceos": {
+   "nombre": "Crustáceos",
+   "incluye": ["gamba", "langostino", "camar", "cigala", "bogavante", "cangrejo", "surimi", "jaiba", "langosta"]
+  },
+  "huevo": {
+   "nombre": "Huevo",
+   "incluye": ["huevo", "mayonesa", "alioli", "salsa césar", "tortellini"]
+  },
+  "pescado": {
+   "nombre": "Pescado",
+   "incluye": ["merluza", "salmón", "salmonete", "atún", "bacalao", "dorada", "lubina", "sardina", "boquer", "caballa", "rape", "bonito", "trucha", "cazón", "lenguado", "pez espada", "gula", "anchoa", "ventresca", "pescado", "salsa césar", "worcestershire", "surimi", "tilapia", "mojarra", "huachinango", "robalo", "charal", "salsa inglesa", "marlin", "sierra"]
+  },
+  "cacahuete": {
+   "nombre": "Cacahuate",
+   "incluye": ["cacahuate", "cacahuete", "maní", "mole"],
+   "excluye": []
+  },
+  "soja": {
+   "nombre": "Soya",
+   "incluye": ["soya", "soja", "tofu", "salsa maggi"],
+   "excluye": ["brotes"]
+  },
+  "lacteos": {
+   "nombre": "Lácteos",
+   "incluye": ["leche", "queso", "yogur", "nata", "mantequilla", "requesón", "mozzarella", "feta", "parmesano", "kéfir", "tortellini", "masa quebrada", "salsa césar", "crema", "queso", "cajeta", "helado", "leche condensada", "leche evaporada", "mantequilla", "requesón"],
+   "excluye": ["leche de coco", "sin lactosa", "crema de cacahuate", "crema para", "crema corporal", "bloqueador", "leche de coco", "bebida de almendra", "bebida de soya", "bebida de avena", "helado de agua"]
+  },
+  "frutos_cascara": {
+   "nombre": "Frutos de cáscara",
+   "incluye": ["almendra", "nueces", "avellana", "pistacho", "anacardo", "macadamia", "nuez", "pistache", "nuez de la india", "mazapán"],
+   "excluye": ["nuez moscada"]
+  },
+  "apio": {
+   "nombre": "Apio",
+   "incluye": ["apio", "caldo"]
+  },
+  "mostaza": {
+   "nombre": "Mostaza",
+   "incluye": ["mostaza"]
+  },
+  "sesamo": {
+   "nombre": "Ajonjolí (sésamo)",
+   "incluye": ["ajonjolí", "sésamo", "tahini", "mole"],
+   "excluye": []
+  },
+  "sulfitos": {
+   "nombre": "Sulfitos",
+   "incluye": ["vino", "vinagre", "brandy", "sidra", "escabeche", "adobados", "cátsup"]
+  },
+  "altramuces": {
+   "nombre": "Altramuces",
+   "incluye": ["altramuz", "altramuces"]
+  },
+  "moluscos": {
+   "nombre": "Moluscos",
+   "incluye": ["mejill", "almeja", "navaja", "calamar", "chipir", "sepia", "pulpo", "berberecho", "ostra", "zamburiña", "ostion", "caracol"]
+  }
+ },
+ "reglas_dieta": {
+  "cerdo": ["cerdo", "chorizo", "morcilla", "tocino", "panceta", "bacon", "jamón", "lacón", "secreto", "carriller", "butifarra", "salchich", "sobrasada", "lomo", "carne picada mixta", "puerco", "longaniza", "chicharrón", "carnitas", "manteca de cerdo", "pastor", "cochinita", "pambazo"],
+  "carne": ["^pollo", "pavo", "alitas", "contramuslo", "ternera", "cordero", "conejo", "carne", "rabo", "morcillo", "entrecot", "filete", "hígado", "paletilla", "solomillo", "callos", "hueso", "gelatina", "=res", "bistec", "arrachera", "cecina", "chambarete", "falda de res", "costilla", "birria", "barbacoa", "consomé de pollo", "carne"],
+  "pescado_alergenos": ["pescado", "crustaceos", "moluscos"],
+  "animal_alergenos": ["huevo", "lacteos"],
+  "animal": ["miel"],
+  "sin_gluten": ["gluten"],
+  "sin_lactosa": ["lacteos"]
+ },
+ "dietas": {
+  "vegetariana": "Vegetariana",
+  "vegana": "Vegana",
+  "sin_gluten": "Sin gluten",
+  "sin_lactosa": "Sin lactosa",
+  "sin_cerdo": "Sin cerdo"
+ },
+ "promo": {
+  "desarrollador": "JUAN OROZCO GONZALEZ",
+  "tienda": "https://play.google.com/store/apps/details?id=es.juanorozco.cook",
+  "solo_android_apps": true,
+  "mensajes": [
+   {
+    "id": "gracias-1",
+    "primer_inicio": 5,
+    "cada": 5,
+    "max": 3,
+    "acciones": ["apps", "compartir"],
+    "ayuda_ajustes": true,
+    "titulo": "¡Gracias por usar Cook!",
+    "texto": "Gracias por instalar y usar Cook. Esperamos que te ayude a organizar el menú de la semana y la compra."
+   }
+  ]
+ },
+ "secciones": [
+  {
+   "id": "fruta",
+   "nombre": "Frutas y verduras",
+   "claves": ["jitomate", "tomate verde", "tomatillo", "elote", "chile", "nopal", "calabacita", "chayote", "ejote", "camote", "jícama", "betabel", "epazote", "verdolaga", "quelite", "huitlacoche", "xoconostle", "tuna", "guayaba", "mamey", "papaya", "toronja", "durazno", "plátano macho", "limón", "limones", "=papa", "=papas", "cilantro", "rábano", "tomate", "cebolla", "cebolleta", "ajo", "pimiento", "calabac", "berenjena", "espinaca", "lechuga", "pepino", "zanahoria", "patata", "limón", "lima", "naranja", "perejil", "albahaca", "champiñ", "seta", "calabaza", "brócoli", "coliflor", "judías verdes", "puerro", "apio", "alcachofa", "espárrago", "aguacate", "rúcula", "manzana", "hierbabuena", "menta", "guisante", "habas", "granada", "acelga", "grelo", "repollo", "jengibre", "brotes", "cilantro", "plátano", "fresa", "pera", "uva", "melón", "sandía", "kiwi", "fruta", "verdura"]
+  },
+  {
+   "id": "carne",
+   "nombre": "Carnes y salchichonería",
+   "claves": ["=res", "bistec", "arrachera", "cecina", "chambarete", "falda", "costilla", "pastor", "chicharrón", "longaniza", "salchicha", "jamón", "queso de puerco", "molida", "puerco", "carnitas", "pollo", "pavo", "alitas", "ternera", "cerdo", "cordero", "conejo", "jamón", "lacón", "hueso", "carne", "lomo", "chuleta", "contramuslo", "salchich", "chorizo", "morcilla", "morcillo", "tocino", "panceta", "bacon", "butifarra", "callos", "carriller", "rabo", "solomillo", "secreto", "costilla", "paletilla", "entrecot", "filete", "hígado"]
+  },
+  {
+   "id": "pescado",
+   "nombre": "Pescados y mariscos",
+   "claves": ["tilapia", "mojarra", "huachinango", "camarón", "ostion", "jaiba", "charal", "robalo", "merluza", "salmón", "salmonete", "atún", "bacalao", "dorada", "lubina", "sardina", "boquer", "gamba", "langostino", "camar", "mejill", "calamar", "chipir", "sepia", "pulpo", "almeja", "navaja", "caballa", "rape", "bonito", "trucha", "cazón", "lenguado", "pez espada", "gula", "marisco", "pescado"]
+  },
+  {
+   "id": "lacteos",
+   "nombre": "Lácteos y huevo",
+   "claves": ["crema", "queso oaxaca", "panela", "cotija", "chihuahua", "requesón", "deslactosada", "descremada", "huevo", "huevo", "queso", "yogur", "leche", "mozzarella", "feta", "parmesano", "requesón", "nata", "mantequilla", "kéfir"]
+  },
+  {
+   "id": "pan",
+   "nombre": "Tortillería y panadería",
+   "claves": ["tortilla", "tostada", "totopo", "masa", "bolillo", "telera", "concha", "pan dulce", "pan de caja", "medias noches", "pan", "pasta", "espagueti", "macarr", "tallarin", "ñoqui", "tortellini", "placas", "arroz", "cuscús", "quinoa", "bulgur", "fideo", "lasaña", "harina", "masa", "oblea", "tortilla", "avena", "galleta", "cereal", "tostada"]
+  },
+  {
+   "id": "despensa",
+   "nombre": "Abarrotes",
+   "claves": ["frijol", "consomé", "achiote", "mole", "piloncillo", "maicena", "sopa de", "codito", "fideo", "ajonjolí", "pepita", "cacahuate", "chile seco", "guajillo", "ancho", "pasilla", "chile de árbol", "cátsup", "maggi", "soya", "aceite", "vinagre", "pimentón", "comino", "orégano", "tomillo", "romero", "laurel", "canela", "azafrán", "nuez", "nueces", "almendra", "piñon", "cacahuete", "sésamo", "vino", "cerveza", "brandy", "whisky", "sal gorda", "pimienta", "guindilla", "chile", "curry", "ras el hanout", "especia", "eneldo", "azúcar", "miel", "café", "té", "cacao", "chocolate", "mostaza", "mayonesa", "alioli", "salsa", "ketchup", "agua mineral", "=sal"]
+  },
+  {
+   "id": "conservas",
+   "nombre": "Enlatados y salsas",
+   "claves": ["refritos", "chipotle", "escabeche", "rajas", "salsa verde", "salsa roja", "maíz pozolero", "en lata", "almíbar", "en lata", "ventresca", "anchoa", "tomate triturado", "tomate frito", "piquillo", "aceituna", "maíz", "garbanzo", "lenteja", "alubia", "fabes", "garrofón", "caldo", "tinta", "tahini", "judión", "leche de coco", "espárragos blancos", "pepinillo", "alcaparra"]
+  },
+  {
+   "id": "desayuno",
+   "nombre": "Desayuno y dulces",
+   "claves": ["cereal", "granola", "hot cakes", "cajeta", "atole", "mazapán", "paleta", "chocolate", "galleta", "cereales", "muesli", "granola", "mermelada", "magdalena", "bizcocho", "croissant", "donut", "cacao", "café", "=té", "infusi", "manzanilla", "turrón", "bombón", "caramelo", "chicle", "gominola", "edulcorante", "sirope", "crema de cacahuete"]
+  },
+  {
+   "id": "aperitivos",
+   "nombre": "Botanas",
+   "claves": ["botana", "cacahuates japoneses", "palomitas", "chicharrones de harina", "papas fritas de bolsa", "nachos", "palomitas", "frutos secos", "gusanitos", "cortezas", "galletitas saladas", "pipas"]
+  },
+  {
+   "id": "bebidas",
+   "nombre": "Bebidas",
+   "claves": ["refresco", "jugo", "néctar", "jamaica", "horchata", "garrafón", "tequila", "mezcal", "agua mineral", "jugo", "refresco", "gaseosa", "tónica", "^cola", "agua con gas", "isotónic", "energétic", "mosto", "horchata", "^ron", "ginebra", "vodka", "sidra", "^cava", "vermut", "licor", "sangría", "tinto de verano"]
+  },
+  {
+   "id": "congelados",
+   "nombre": "Congelados",
+   "claves": ["congelad", "helado", "^polos", "hielo", "nuggets", "varitas"]
+  },
+  {
+   "id": "limpieza",
+   "nombre": "Limpieza",
+   "claves": ["trastes", "cloro", "fibra", "trapeador", "cubeta", "limpiavidrios", "jabón de barra", "aromatizante", "pinol", "insecticida", "cerillos", "detergente", "suavizante", "lejía", "friegasuelo", "lavavajillas", "limpiacristal", "multiusos", "desengrasa", "limpiador", "papel de cocina", "basura", "estropajo", "bayeta", "fregona", "guantes", "ambientador", "aluminio", "papel film", "film transparente", "quitamanchas", "lavadora", "escoba", "recogedor", "insecticida", "pinzas", "amoniaco", "salfumán", "limpia", "sanitario", "esponja de cocina", "pastillas wc", "abrillantador"]
+  },
+  {
+   "id": "higiene",
+   "nombre": "Higiene personal",
+   "claves": ["shampoo", "rastrillo", "toallas femeninas", "pantiprotector", "cotonete", "bloqueador", "pañuelos desechables", "higiénico", "gel de", "champú", "champu", "acondicionador", "desodorante", "pasta de dientes", "dentífrico", "cepillo", "enjuague", "colutorio", "hilo dental", "jabón", "crema hidratante", "crema de manos", "crema corporal", "protector solar", "after sun", "maquinilla", "cuchilla", "afeitar", "compresa", "tampón", "tampon", "salvaslip", "toallita", "bastoncillo", "algodón", "pañuelo", "pañal", "colonia", "perfume", "laca", "gomina", "tirita", "desmaquill", "cortaúñas", "peine", "maquillaje", "esponja", "mascarilla", "pasta dental"]
+  },
+  {
+   "id": "bebe",
+   "nombre": "Bebé",
+   "claves": ["fórmula", "biberón", "rozaduras", "bebé", "pañal", "biberón", "chupete", "potito", "papilla", "tetina"]
+  },
+  {
+   "id": "mascotas",
+   "nombre": "Mascotas",
+   "claves": ["croquetas", "perro", "gato", "pienso", "mascota", "alpiste", "peces", "arena para"]
+  },
+  {
+   "id": "farmacia",
+   "nombre": "Farmacia",
+   "claves": ["suero oral", "curitas", "gel antibacterial", "cubrebocas", "paracetamol", "ibuprofeno", "vitamina", "jarabe", "gasa", "venda", "termómetro", "pomada", "colirio", "antiácido", "esparadrapo", "repelente", "suero", "agua oxigenada"]
+  },
+  {
+   "id": "hogar",
+   "nombre": "Hogar y ferretería",
+   "claves": ["foco", "extensión", "desarmador", "gas", "desechables", "^pila", "bombilla", "^vela", "cerilla", "mechero", "tornillo", "^clavos", "cinta adhesiva", "cinta americana", "pegamento", "alargador", "regleta", "cargador", "cable", "percha", "bridas", "macetas", "abono"]
+  },
+  {
+   "id": "papeleria",
+   "nombre": "Papelería",
+   "claves": ["plumas", "folders", "colores", "cartulina", "folio", "cuaderno", "bolígrafo", "lápi", "goma de borrar", "rotulador", "^clip", "grapa", "^sobres", "sello", "carpeta", "pósit", "cartucho"]
+  },
+  {
+   "id": "otros",
+   "nombre": "Otros",
+   "claves": []
+  }
+ ],
+ "orden_busqueda": ["limpieza", "higiene", "bebe", "mascotas", "farmacia", "hogar", "papeleria", "congelados", "pan", "conservas", "aperitivos", "bebidas", "pescado", "carne", "desayuno", "lacteos", "fruta", "despensa"],
+ "otros": "otros",
+ "iconos": [[
+   "🍅", "jitomate", "tomate verde", "tomatillo", "cátsup"
+  ], [
+   "🫑", "morrón", "poblano"
+  ], [
+   "🌶️", "chile", "jalapeño", "serrano", "habanero", "chipotle", "guajillo", "pasilla"
+  ], [
+   "🫓", "tortilla", "tostada", "sope", "gordita", "tlacoyo"
+  ], [
+   "🌽", "elote", "maíz", "masa", "maicena", "totopo", "esquite"
+  ], [
+   "🌵", "nopal", "xoconostle", "tuna"
+  ], [
+   "🫘", "frijol", "ayocote"
+  ], [
+   "🥒", "calabacita"
+  ], [
+   "🍐", "chayote", "guayaba"
+  ], [
+   "🍠", "camote", "betabel"
+  ], [
+   "🥬", "ejote"
+  ], [
+   "🌱", "chícharo", "ajonjolí", "pepita"
+  ], [
+   "🥔", "=papa", "=papas", "jícama"
+  ], [
+   "🌿", "epazote", "cilantro", "verdolaga", "quelite"
+  ], [
+   "🥜", "cacahuate"
+  ], [
+   "🦐", "camarón"
+  ], [
+   "🐟", "tilapia", "mojarra", "huachinango", "charal"
+  ], [
+   "🥩", "=res", "bistec", "arrachera", "cecina", "chambarete", "pastor"
+  ], [
+   "🌭", "longaniza"
+  ], [
+   "🥓", "chicharrón"
+  ], [
+   "🥖", "bolillo", "telera"
+  ], [
+   "🍲", "consomé", "mole", "pozole"
+  ], [
+   "🧂", "achiote"
+  ], [
+   "🍬", "piloncillo"
+  ], [
+   "🍯", "cajeta"
+  ], [
+   "🫔", "tamal"
+  ], [
+   "💧", "garrafón"
+  ], [
+   "🧴", "cloro", "shampoo", "trastes"
+  ], [
+   "🪒", "rastrillo"
+  ], [
+   "🥥", "leche de coco"
+  ], [
+   "🍔", "hamburguesa"
+  ], [
+   "🍲", "caldo"
+  ], [
+   "🪥", "pasta de dientes", "cepillo de dientes", "enjuague", "hilo dental", "dentífrico", "colutorio", "pasta dental"
+  ], [
+   "🧻", "papel higiénico", "papel de cocina", "toallita", "pañuelo"
+  ], [
+   "🧽", "estropajo", "bayeta", "esponja"
+  ], [
+   "🧹", "fregona", "escoba", "recogedor"
+  ], [
+   "🧤", "guantes"
+  ], [
+   "🗑️", "basura"
+  ], [
+   "🦟", "insecticida"
+  ], [
+   "🪒", "maquinilla", "cuchilla", "afeitar"
+  ], [
+   "🩹", "tirita"
+  ], [
+   "👶", "pañal"
+  ], [
+   "📦", "aluminio", "film"
+  ], [
+   "🧴", "detergente", "suavizante", "lejía", "friegasuelo", "lavavajillas", "limpia", "multiusos", "desengras", "quitamanchas", "amoniaco", "ambientador", "gel ", "gel de", "champú", "acondicionador", "desodorante", "jabón", "crema hidratante", "crema de manos", "crema corporal", "protector", "colonia", "perfume", "after sun", "desmaquill", "bastoncillo", "algodón", "compresa", "tampón", "tampon", "salvaslip"
+  ], [
+   "🥫", "tomate frito", "tomate triturado", "en lata", "ventresca", "anchoa", "tinta", "piquillo", "espárragos blancos", "mayonesa", "alioli", "salsa", "ketchup", "mostaza", "tahini", "pepinillo", "alcaparra"
+  ], [
+   "🍝", "pasta", "espagueti", "macarr", "tallarin", "fideo", "lasaña", "canelon", "ñoqui", "tortellini", "placas"
+  ], [
+   "🍅", "tomate"
+  ], [
+   "🧅", "cebolla", "cebolleta", "puerro"
+  ], [
+   "🧄", "ajo"
+  ], [
+   "🌶️", "guindilla", "chile", "pimentón", "choricero"
+  ], [
+   "🫑", "pimiento", "padrón"
+  ], [
+   "🥒", "calabac", "pepino"
+  ], [
+   "🍆", "berenjena"
+  ], [
+   "🥔", "patata"
+  ], [
+   "🥕", "zanahoria"
+  ], [
+   "🥦", "brócoli", "coliflor"
+  ], [
+   "🥬", "lechuga", "espinaca", "acelga", "repollo", "grelo", "rúcula", "canónigo", "apio"
+  ], [
+   "🍄", "champiñ", "seta"
+  ], [
+   "🌽", "maíz"
+  ], [
+   "🥑", "aguacate"
+  ], [
+   "🍋", "limón", "lima"
+  ], [
+   "🍊", "naranja", "mandarina"
+  ], [
+   "🍎", "manzana", "granada"
+  ], [
+   "🍐", "pera"
+  ], [
+   "🍌", "plátano"
+  ], [
+   "🍇", "uva"
+  ], [
+   "🍓", "fresa"
+  ], [
+   "🍉", "sandía"
+  ], [
+   "🍈", "melón"
+  ], [
+   "🥝", "kiwi"
+  ], [
+   "🍑", "fruta", "melocotón"
+  ], [
+   "🎃", "calabaza"
+  ], [
+   "🌱", "brotes", "guisante", "judías verdes", "habas", "espárrago", "alcachofa"
+  ], [
+   "🫘", "alubia", "garbanzo", "lenteja", "fabes", "garrofón", "judión"
+  ], [
+   "🧀", "queso", "mozzarella", "feta", "parmesano", "requesón"
+  ], [
+   "🌿", "perejil", "albahaca", "hierbabuena", "menta", "cilantro", "eneldo", "romero", "tomillo", "laurel", "orégano", "jengibre"
+  ], [
+   "🫒", "aceituna", "aceite"
+  ], [
+   "🥓", "bacon", "panceta", "tocino"
+  ], [
+   "🥚", "huevo"
+  ], [
+   "🥛", "leche", "nata", "yogur", "kéfir"
+  ], [
+   "🧈", "mantequilla"
+  ], [
+   "🥖", "barra de pan"
+  ], [
+   "🫓", "tortilla", "pita", "masa", "oblea"
+  ], [
+   "🍞", "pan"
+  ], [
+   "🍚", "arroz", "cuscús", "quinoa", "bulgur"
+  ], [
+   "🌾", "harina", "avena", "cereal"
+  ], [
+   "🍪", "galleta"
+  ], [
+   "🍗", "pollo", "pavo", "alitas", "contramuslo"
+  ], [
+   "🌭", "chorizo", "morcilla", "salchich", "butifarra"
+  ], [
+   "🍖", "jamón", "lacón", "hueso"
+  ], [
+   "🦐", "gamba", "langostino", "camar"
+  ], [
+   "🐙", "pulpo"
+  ], [
+   "🦑", "calamar", "chipir", "sepia"
+  ], [
+   "🦪", "mejill", "almeja", "navaja"
+  ], [
+   "🐟", "salmón", "salmonete", "merluza", "bacalao", "dorada", "lubina", "sardina", "boquer", "caballa", "rape", "bonito", "trucha", "cazón", "lenguado", "pez espada", "gula", "atún", "pescado"
+  ], [
+   "🥩", "carne", "ternera", "cerdo", "lomo", "costilla", "cordero", "conejo", "solomillo", "secreto", "entrecot", "filete", "morcillo", "rabo", "carriller", "hígado", "callos", "paletilla", "chuleta"
+  ], [
+   "🔋", "pila"
+  ], [
+   "💡", "bombilla"
+  ], [
+   "🕯️", "vela"
+  ], [
+   "🔩", "tornillo", "clavo"
+  ], [
+   "🐶", "perro", "pienso"
+  ], [
+   "🐱", "gato", "arena"
+  ], [
+   "🍶", "vinagre"
+  ], [
+   "🍷", "vino"
+  ], [
+   "🍺", "cerveza"
+  ], [
+   "🥃", "whisky", "brandy"
+  ], [
+   "☕", "café"
+  ], [
+   "🍵", "té"
+  ], [
+   "💧", "agua"
+  ], [
+   "🍯", "miel"
+  ], [
+   "🍫", "chocolate", "cacao"
+  ], [
+   "🧂", "nuez moscada"
+  ], [
+   "🥜", "almendra", "nuez", "nueces", "piñon", "cacahuete", "sésamo"
+  ], [
+   "🍬", "azúcar"
+  ], [
+   "🧂", "=sal", "pimienta", "comino", "canela", "curry", "especia", "azafrán", "ras el hanout"
+  ]],
+ "emojis": ["🍅", "🧅", "🧄", "🫑", "🌶️", "🥒", "🍆", "🥔", "🥕", "🥦", "🥬", "🍄", "🌽", "🥑", "🍋", "🍊", "🍎", "🍐", "🍌", "🍇", "🍓", "🍒", "🍑", "🥭", "🍍", "🥝", "🍉", "🍈", "🫐", "🥥", "🎃", "🌱", "🫘", "🌿", "🌰", "🥜", "🫒", "🍞", "🥖", "🥐", "🥯", "🫓", "🥨", "🍝", "🍚", "🍜", "🌾", "🍪", "🧁", "🍰", "🍫", "🍬", "🍯", "🥚", "🥛", "🧀", "🧈", "🍦", "🍗", "🍖", "🥩", "🥓", "🌭", "🍔", "🍕", "🌮", "🌯", "🥪", "🥗", "🍲", "🥘", "🍳", "🐟", "🐠", "🦐", "🦑", "🐙", "🦪", "🦀", "🦞", "🥫", "🧂", "🍶", "🍷", "🍺", "🥃", "🧃", "🥤", "☕", "🍵", "💧", "🧊", "🧴", "🧼", "🧽", "🧻", "🧹", "🧺", "🧤", "🪥", "🪒", "🩹", "💊", "👶", "🐶", "🐱", "🗑️", "📦", "🛒", "🔋", "💡", "🕯️", "🌸", "⭐", "🌵", "🫔", "🍠", "🍼", "🪣", "🌺", "🍿", "🥣", "🥞", "🍭", "🍮"],
+ "insignias": {
+  "🧴": [[
+    "🍽️", "trastes"
+   ], [
+    "🦠", "cloro", "antibacterial"
+   ], [
+    "🪟", "limpiavidrios"
+   ], [
+    "🧹", "pisos"
+   ], [
+    "🚽", "baño"
+   ], [
+    "💇", "shampoo", "gel para el cabello"
+   ], [
+    "☀️", "bloqueador"
+   ], [
+    "✋", "crema para manos", "jabón líquido para manos"
+   ], [
+    "🪒", "afeitar"
+   ], [
+    "💐", "aromatizante"
+   ], [
+    "👶", "bebé", "culito"
+   ], [
+    "🍽️", "lavavajillas"
+   ], [
+    "👕", "detergente", "quitamanchas", "lejía para ropa", "jabón de lavar"
+   ], [
+    "🌸", "suavizante", "ambientador", "colonia", "perfume"
+   ], [
+    "🪟", "cristales"
+   ], [
+    "🚽", "wc", "limpiador de baño", "antical", "desatascador", "salfumán"
+   ], [
+    "🍳", "cocina", "vitrocerámica", "desengras", "quitagrasas"
+   ], [
+    "🪑", "limpiamuebles"
+   ], [
+    "🧹", "friegasuelo"
+   ], [
+    "🦠", "desinfectante", "hidroalcohólico", "alcohol", "agua oxigenada", "povidona"
+   ], [
+    "✨", "multiusos", "amoniaco"
+   ], [
+    "🚿", "gel de ducha", "gel íntimo"
+   ], [
+    "💇", "champú", "acondicionador", "capilar", "espuma para el pelo", "laca", "gomina", "tinte", "peine", "cepillo para el pelo"
+   ], [
+    "☀️", "solar", "after sun"
+   ], [
+    "✋", "crema de manos"
+   ], [
+    "💨", "desodorante"
+   ], [
+    "🪒", "aftershave", "depilatori"
+   ], [
+    "💧", "hidratante", "crema corporal", "crema facial", "limpiadora", "desmaquill"
+   ], [
+    "🚺", "compresa", "tampón", "tampones"
+   ], [
+    "☁️", "bastoncillo"
+   ], [
+    "💊", "pomada"
+   ], [
+    "📎", "pegamento"
+   ]],
+  "🥫": [[
+    "🫘", "frijol"
+   ], [
+    "🌶️", "chipotle", "jalapeño", "rajas"
+   ], [
+    "🌽", "elote", "maíz"
+   ], [
+    "🌱", "chícharos"
+   ], [
+    "🍍", "piña"
+   ], [
+    "🍑", "durazno"
+   ], [
+    "🟢", "salsa verde"
+   ], [
+    "🔴", "salsa roja"
+   ], [
+    "🍅", "puré de tomate"
+   ], [
+    "🐟", "atún", "bonito", "sardina", "caballa", "melva", "ventresca", "anchoa"
+   ], [
+    "🦪", "mejillon", "berberecho", "zamburiña"
+   ], [
+    "🦑", "calamar", "tinta"
+   ], [
+    "🐷", "paté", "fabada"
+   ], [
+    "🍅", "tomate", "ketchup", "brava", "barbacoa"
+   ], [
+    "🫑", "pimiento"
+   ], [
+    "🍄", "champiñ"
+   ], [
+    "🌱", "guisante", "judías"
+   ], [
+    "🥒", "pepinillo", "banderilla"
+   ], [
+    "🧅", "cebolleta"
+   ], [
+    "🌿", "alcachofa", "alcaparra", "pesto"
+   ], [
+    "🥚", "mayonesa", "alioli", "césar"
+   ], [
+    "🌭", "mostaza"
+   ], [
+    "🫘", "soja"
+   ]],
+  "🥩": [[
+    "🐮", "=res", "bistec", "arrachera", "falda", "chambarete", "cecina"
+   ], [
+    "🐷", "cerdo", "pastor", "chuleta"
+   ], [
+    "🐑", "cordero"
+   ], [
+    "🐰", "conejo"
+   ], [
+    "🧆", "albóndiga"
+   ], [
+    "🐮", "ternera", "chuletón", "entrecot", "rabo", "morcillo", "callos", "hígado", "churrasco"
+   ], [
+    "🐷", "cerdo", "ibérica", "ibérico", "lomo", "secreto", "presa", "pluma", "carrillera", "magro"
+   ]],
+  "🐟": [[
+    "🧊", "congelad"
+   ], [
+    "🥚", "huevas"
+   ], [
+    "🧂", "bacalao"
+   ], [
+    "🍣", "salmón"
+   ]],
+  "🧂": [[
+    "🔴", "achiote"
+   ], [
+    "🧁", "polvo para hornear"
+   ], [
+    "🍞", "levadura"
+   ], [
+    "🍽️", "lavavajillas"
+   ], [
+    "🧄", "ajo"
+   ], [
+    "🧅", "cebolla"
+   ], [
+    "🍛", "curry"
+   ], [
+    "🌮", "fajitas", "tacos"
+   ], [
+    "🍦", "vainilla"
+   ], [
+    "🎨", "colorante"
+   ], [
+    "🌰", "nuez moscada"
+   ], [
+    "⚫", "pimienta"
+   ], [
+    "🟡", "cúrcuma"
+   ], [
+    "🟤", "canela", "comino"
+   ]],
+  "🧀": [[
+    "🐐", "cabra"
+   ], [
+    "🐑", "manchego", "curado", "semicurado", "feta"
+   ], [
+    "🍕", "pizza", "mozzarella", "burrata"
+   ], [
+    "🍝", "parmesano", "gorgonzola", "mascarpone"
+   ], [
+    "🔵", "azul"
+   ], [
+    "🥪", "lonchas", "porciones"
+   ], [
+    "🧈", "untar"
+   ], [
+    "🥣", "salsa"
+   ], [
+    "💧", "fresco", "burgos", "requesón"
+   ]],
+  "🥛": [[
+    "🚫", "deslactosada"
+   ], [
+    "½", "semidescremada"
+   ], [
+    "0", "descremada"
+   ], [
+    "🫘", "soya"
+   ], [
+    "🥄", "yogur"
+   ], [
+    "🌾", "avena"
+   ], [
+    "🫘", "soja"
+   ], [
+    "🌰", "almendra", "horchata"
+   ], [
+    "🍫", "chocolate", "cacao"
+   ], [
+    "🍓", "fresa"
+   ], [
+    "🍰", "^nata"
+   ], [
+    "🥫", "condensada", "evaporada"
+   ], [
+    "🥄", "yogur", "kéfir"
+   ], [
+    "½", "semidesnatad"
+   ], [
+    "0", "desnatad"
+   ], [
+    "🚫", "sin lactosa"
+   ]],
+  "🍝": [[
+    "🥚", "huevo"
+   ], [
+    "🍚", "arroz"
+   ], [
+    "🌾", "integral"
+   ], [
+    "🍲", "sopa"
+   ], [
+    "🥟", "raviolis", "tortellini"
+   ], [
+    "🧀", "lasaña", "canelones"
+   ]],
+  "🫘": [[
+    "⚫", "negro"
+   ], [
+    "🟤", "pinto"
+   ], [
+    "🟡", "bayo"
+   ], [
+    "🟢", "habas"
+   ], [
+    "🥙", "hummus"
+   ], [
+    "🌾", "harina"
+   ], [
+    "🔴", "rojas"
+   ], [
+    "🟤", "pintas", "lenteja"
+   ], [
+    "🟡", "garbanzo", "altramuces"
+   ], [
+    "⚪", "blancas", "judiones", "fabes"
+   ]],
+  "🥬": [[
+    "🧊", "congelad"
+   ], [
+    "🍃", "espinaca", "acelga", "kale"
+   ], [
+    "🟣", "lombarda"
+   ], [
+    "🟢", "coles de bruselas"
+   ], [
+    "🌿", "apio"
+   ]],
+  "🍗": [[
+    "🦃", "pavo"
+   ], [
+    "🐦", "codorni"
+   ], [
+    "🍟", "nuggets"
+   ], [
+    "🔥", "asado"
+   ]],
+  "🌿": [[
+    "🍂", "orégano"
+   ], [
+    "🍃", "menta", "hierbabuena"
+   ], [
+    "🍂", "laurel", "seco"
+   ]],
+  "🍞": [[
+    "🌾", "centeno", "integral"
+   ], [
+    "🥪", "molde"
+   ], [
+    "🥛", "pan de leche"
+   ], [
+    "🔥", "tostado", "biscote"
+   ], [
+    "🚫", "sin gluten"
+   ]],
+  "🌭": [[
+    "🌶️", "longaniza"
+   ], [
+    "🌶️", "chorizo", "sobrasada"
+   ], [
+    "🐔", "pollo"
+   ], [
+    "🐷", "fuet", "butifarra"
+   ], [
+    "⚫", "morcilla"
+   ], [
+    "🍞", "perrito"
+   ]],
+  "🍑": [[
+    "🍯", "mermelada"
+   ], [
+    "🥫", "almíbar"
+   ], [
+    "🟠", "albaricoque", "orejones"
+   ], [
+    "🟣", "ciruela"
+   ], [
+    "🟤", "higo"
+   ]],
+  "💧": [[
+    "💨", "mineral"
+   ], [
+    "💨", "gas"
+   ], [
+    "👁️", "ojos", "lentillas"
+   ], [
+    "👃", "nasal"
+   ]],
+  "🫒": [[
+    "🌻", "girasol"
+   ], [
+    "🐟", "anchoa"
+   ], [
+    "⚫", "negras"
+   ]],
+  "🍚": [[
+    "🌾", "integral"
+   ]],
+  "🥜": [[
+    "🌰", "almendra", "nuez", "nueces", "macadamia"
+   ], [
+    "🟢", "pistacho"
+   ]],
+  "🥤": [[
+    "0", "sin azúcar"
+   ], [
+    "🍊", "naranja"
+   ], [
+    "🍋", "limón"
+   ], [
+    "⚡", "isotónica", "energética"
+   ]],
+  "🍫": [[
+    "🥛", "cocoa", "chocolate en polvo"
+   ], [
+    "☕", "de mesa"
+   ], [
+    "🥛", "soluble", "cacao en polvo"
+   ], [
+    "🍞", "crema de cacao"
+   ], [
+    "⚫", "negro"
+   ], [
+    "🎄", "turrón"
+   ], [
+    "🎁", "bombones"
+   ]],
+  "🍲": [[
+    "🐔", "consomé"
+   ], [
+    "🍫", "mole"
+   ], [
+    "🐔", "pollo"
+   ], [
+    "🐟", "pescado"
+   ], [
+    "🥕", "verdura"
+   ], [
+    "🐮", "carne"
+   ], [
+    "🫘", "cocido"
+   ]],
+  "🧃": [[
+    "🥭", "mango"
+   ], [
+    "🍊", "naranja"
+   ], [
+    "🍍", "piña"
+   ], [
+    "🍑", "melocotón"
+   ], [
+    "🍎", "manzana"
+   ], [
+    "🍇", "mosto"
+   ], [
+    "🧊", "té frío"
+   ]],
+  "🍷": [[
+    "⚪", "blanco"
+   ], [
+    "🔴", "tinto"
+   ], [
+    "🌸", "rosado"
+   ], [
+    "🍋", "tinto de verano"
+   ], [
+    "🍊", "sangría"
+   ], [
+    "🫒", "vermut"
+   ]],
+  "☕": [[
+    "0", "descafeinado"
+   ]],
+  "🍵": [[
+    "🌼", "manzanilla"
+   ], [
+    "🍃", "menta"
+   ], [
+    "🟢", "verde"
+   ]],
+  "🍶": [[
+    "🫘", "soya"
+   ], [
+    "🍎", "manzana"
+   ], [
+    "🍎", "manzana"
+   ], [
+    "🍇", "módena", "balsámico", "vino"
+   ], [
+    "🧽", "limpieza"
+   ]],
+  "🍬": [[
+    "🟤", "piloncillo", "morena"
+   ], [
+    "0", "endulzante"
+   ], [
+    "🟤", "moreno"
+   ], [
+    "☁️", "glas"
+   ]],
+  "🌱": [[
+    "🔴", "rábano"
+   ], [
+    "🧊", "congelad"
+   ], [
+    "🟢", "guisante"
+   ]],
+  "🌶️": [[
+    "🟠", "habanero"
+   ], [
+    "🔴", "guajillo"
+   ], [
+    "🟤", "ancho"
+   ], [
+    "⚫", "pasilla"
+   ], [
+    "🔥", "chipotle"
+   ], [
+    "🌳", "de árbol"
+   ]],
+  "🫓": [[
+    "🌾", "harina"
+   ], [
+    "🔥", "tostada"
+   ]],
+  "🍅": [[
+    "🟢", "tomate verde"
+   ], [
+    "🍒", "cherry"
+   ], [
+    "🍟", "cátsup"
+   ]],
+  "🥓": [[
+    "🦃", "jamón de pavo"
+   ], [
+    "🐷", "jamón", "queso de puerco", "chicharrón"
+   ]],
+  "🍋": [[
+    "🟢", "limones"
+   ]],
+  "🍐": [[
+    "🟢", "chayote"
+   ], [
+    "🟡", "guayaba"
+   ]],
+  "🍊": [[
+    "🔴", "toronja"
+   ]],
+  "🥣": [[
+    "🌾", "avena"
+   ], [
+    "🌽", "atole"
+   ]],
+  "🧻": [[
+    "🍽️", "servilletas"
+   ], [
+    "🍳", "cocina"
+   ]],
+  "🧽": [[
+    "🍽️", "trastes"
+   ]],
+  "📦": [[
+    "👕", "detergente"
+   ], [
+    "✨", "aluminio"
+   ], [
+    "🧊", "congelar"
+   ]],
+  "🩹": [[
+    "🚺", "toallas femeninas", "tampones", "pantiprotectores"
+   ]],
+  "🥃": [[
+    "🌵", "tequila"
+   ], [
+    "🔥", "mezcal"
+   ]],
+  "🐶": [[
+    "🥫", "húmeda"
+   ], [
+    "🦴", "premios"
+   ]],
+  "🐱": [[
+    "🥫", "húmeda"
+   ], [
+    "🏖️", "arena"
+   ]]
+ },
+ "catalogo": [
+  {
+   "id": "basicos",
+   "nombre": "Básicos",
+   "corto": "Básicos",
+   "items": ["Tortillas de maíz|🫓", "Leche|🥛", "Huevo|🥚", "Frijol negro|🫘", "Jitomate|🍅", "Cebolla blanca|🧅", "Aguacate|🥑", "Limones|🍋", "Bolillo|🥖", "Arroz|🍚", "Aceite vegetal|🫒", "Azúcar|🍬", "Café|☕", "Agua en garrafón|💧", "Papel higiénico|🧻", "Jabón para trastes|🧴"]
+  },
+  {
+   "id": "fruta",
+   "nombre": "Frutas y verduras",
+   "items": ["Jitomate saladet|🍅", "Jitomate bola|🍅", "Jitomate cherry|🍅", "Tomate verde|🍅", "Cebolla morada|🧅", "Ajo|🧄", "Chile serrano|🌶️", "Chile jalapeño|🌶️", "Chile poblano|🫑", "Chile habanero|🌶️", "Pimiento morrón|🫑", "Cilantro|🌿", "Perejil|🌿", "Epazote|🌿", "Hierbabuena|🌿", "Nopales|🌵", "Elote|🌽", "Calabacita|🥒", "Chayote|🍐", "Ejotes|🥬", "Zanahoria|🥕", "Papa|🥔", "Camote|🍠", "Jícama|🥔", "Pepino|🥒", "Lechuga|🥬", "Espinaca|🥬", "Acelga|🥬", "Col|🥬", "Coliflor|🥦", "Brócoli|🥦", "Betabel|🍠", "Rábanos|🌱", "Champiñones|🍄", "Flor de calabaza|🌼", "Verdolagas|🌿", "Apio|🌿", "Plátano|🍌", "Plátano macho|🍌", "Manzana|🍎", "Naranja|🍊", "Mandarina|🍊", "Mango|🥭", "Papaya|🍈", "Piña|🍍", "Sandía|🍉", "Melón|🍈", "Guayaba|🍐", "Fresas|🍓", "Uvas|🍇", "Pera|🍐", "Durazno|🍑", "Toronja|🍊", "Tuna|🌵", "Mamey|🥭", "Lima|🍋", "Coco|🥥", "Kiwi|🥝", "Jengibre|🌱", "Xoconostle|🌵"]
+  },
+  {
+   "id": "carne",
+   "nombre": "Carnes y salchichonería",
+   "items": ["Pechuga de pollo|🍗", "Pierna y muslo de pollo|🍗", "Pollo entero|🍗", "Alitas de pollo|🍗", "Carne molida de res|🥩", "Bistec de res|🥩", "Arrachera|🥩", "Falda de res|🥩", "Chambarete de res|🥩", "Costilla de res|🥩", "Carne para asar|🥩", "Cecina|🥩", "Lomo de cerdo|🥩", "Pierna de cerdo|🥩", "Costilla de cerdo|🥩", "Chuleta de cerdo|🥩", "Carne molida de cerdo|🥩", "Carne al pastor|🥩", "Chicharrón|🥓", "Chorizo|🌭", "Longaniza|🌭", "Salchicha|🌭", "Jamón|🥓", "Jamón de pavo|🥓", "Tocino|🥓", "Queso de puerco|🥓", "Pechuga de pavo|🦃", "Carne molida de pollo|🍗"]
+  },
+  {
+   "id": "pescado",
+   "nombre": "Pescados y mariscos",
+   "items": ["Filete de tilapia|🐟", "Filete de pescado blanco|🐟", "Mojarra|🐟", "Huachinango|🐟", "Salmón|🐟", "Atún fresco|🐟", "Camarón|🦐", "Camarón seco|🦐", "Pulpo|🐙", "Calamar|🦑", "Surimi|🦀", "Ostiones|🦪"]
+  },
+  {
+   "id": "lacteos",
+   "nombre": "Lácteos y huevo",
+   "items": ["Leche entera|🥛", "Leche deslactosada|🥛", "Leche descremada|🥛", "Leche semidescremada|🥛", "Leche evaporada|🥫", "Leche condensada|🥫", "Crema|🥛", "Crema ácida|🥛", "Queso Oaxaca|🧀", "Queso panela|🧀", "Queso fresco|🧀", "Queso cotija|🧀", "Queso Chihuahua|🧀", "Queso manchego|🧀", "Queso amarillo|🧀", "Queso crema|🧀", "Requesón|🧀", "Yogur natural|🥛", "Yogur bebible|🥛", "Mantequilla|🧈", "Margarina|🧈", "Huevo blanco|🥚", "Huevo rojo|🥚", "Bebida de almendra|🥛", "Bebida de soya|🥛", "Bebida de avena|🥛"]
+  },
+  {
+   "id": "pan",
+   "nombre": "Tortillería y panadería",
+   "items": ["Tortillas de maíz|🫓", "Tortillas de harina|🫓", "Tostadas|🫓", "Masa de maíz|🌽", "Harina de maíz|🌽", "Totopos|🌽", "Telera|🥖", "Pan de caja|🍞", "Pan integral|🍞", "Pan dulce|🥐", "Conchas|🥐", "Pan molido|🍞", "Pan para hamburguesa|🍔", "Pan para hot dog|🌭", "Medias noches|🥖"]
+  },
+  {
+   "id": "despensa",
+   "nombre": "Abarrotes",
+   "items": ["Arroz|🍚", "Arroz blanco|🍚", "Frijol negro|🫘", "Frijol pinto|🫘", "Frijol bayo|🫘", "Lentejas|🫘", "Garbanzos|🫘", "Habas secas|🫘", "Sopa de fideo|🍝", "Sopa de letras|🍝", "Espagueti|🍝", "Codito|🍝", "Harina de trigo|🌾", "Avena|🌾", "Aceite vegetal|🫒", "Aceite de oliva|🫒", "Manteca de cerdo|🧈", "Sal|🧂", "Pimienta|🧂", "Comino|🧂", "Orégano|🌿", "Laurel|🌿", "Tomillo|🌿", "Canela|🧂", "Clavo|🧂", "Chile guajillo|🌶️", "Chile ancho|🌶️", "Chile pasilla|🌶️", "Chile de árbol|🌶️", "Chile chipotle seco|🌶️", "Chile en polvo|🌶️", "Alcaparras|🫒", "Ajonjolí|🌱", "Pepitas de calabaza|🌱", "Cacahuates|🥜", "Nueces|🌰", "Almendras|🌰", "Pasas|🍇", "Consomé de pollo en polvo|🍲", "Achiote|🧂", "Mole en pasta|🍲", "Vinagre blanco|🍶", "Vinagre de manzana|🍶", "Salsa inglesa|🍶", "Salsa de soya|🍶", "Salsa Maggi|🍶", "Mayonesa|🥚", "Mostaza|🌭", "Cátsup|🍅", "Salsa picante|🌶️", "Miel|🍯", "Piloncillo|🍬", "Azúcar|🍬", "Azúcar morena|🍬", "Endulzante|🍬", "Maicena|🌽", "Gelatina en polvo|🍮", "Polvo para hornear|🧂", "Levadura|🧂", "Chocolate de mesa|🍫", "Cocoa|🍫"]
+  },
+  {
+   "id": "conservas",
+   "nombre": "Enlatados y salsas",
+   "items": ["Frijoles refritos|🥫", "Frijoles enteros en lata|🥫", "Chiles chipotles adobados|🥫", "Chiles jalapeños en escabeche|🥫", "Puré de tomate|🥫", "Atún en lata|🥫", "Sardinas en tomate|🥫", "Elote en lata|🥫", "Champiñones en lata|🥫", "Chícharos y zanahorias|🥫", "Rajas de chile poblano|🥫", "Maíz pozolero|🥫", "Salsa verde|🥫", "Salsa roja|🥫", "Duraznos en almíbar|🥫", "Piña en almíbar|🥫", "Leche de coco|🥥"]
+  },
+  {
+   "id": "desayuno",
+   "nombre": "Desayuno y dulces",
+   "items": ["Cereal|🥣", "Granola|🥣", "Avena instantánea|🥣", "Hot cakes harina|🥞", "Mermelada|🍯", "Crema de cacahuate|🥜", "Galletas|🍪", "Galletas Marías|🍪", "Galletas saladas|🍪", "Café soluble|☕", "Café de grano|☕", "Café|☕", "Té|🍵", "Té de manzanilla|🍵", "Chocolate en polvo|🍫", "Atole en polvo|🥣", "Cajeta|🍯", "Pan tostado|🍞", "Barras de cereal|🍫", "Chocolates|🍫", "Dulces|🍬", "Paletas|🍭", "Mazapán|🥜"]
+  },
+  {
+   "id": "aperitivos",
+   "nombre": "Botanas",
+   "items": ["Papas fritas|🥔", "Cacahuates japoneses|🥜", "Palomitas|🍿", "Chicharrones de harina|🥨", "Botana de maíz|🌽", "Semillas de girasol|🌻", "Pistaches|🌰", "Aceitunas|🫒"]
+  },
+  {
+   "id": "bebidas",
+   "nombre": "Bebidas",
+   "items": ["Agua en garrafón|💧", "Agua natural|💧", "Agua mineral|💧", "Refresco|🥤", "Refresco de cola|🥤", "Refresco sin azúcar|🥤", "Jugo de naranja|🧃", "Jugo de manzana|🧃", "Néctar de mango|🧃", "Flor de jamaica|🌺", "Agua de horchata en polvo|🥛", "Bebida isotónica|🥤", "Bebida energética|🥤", "Cerveza|🍺", "Tequila|🥃", "Mezcal|🥃", "Vino tinto|🍷", "Vino blanco|🍷", "Hielo|🧊"]
+  },
+  {
+   "id": "congelados",
+   "nombre": "Congelados",
+   "items": ["Verduras congeladas|🧊", "Papas a la francesa|🍟", "Nuggets de pollo|🍗", "Hamburguesas congeladas|🍔", "Pizza congelada|🍕", "Helado|🍦", "Paletas heladas|🍦", "Camarón congelado|🦐", "Pescado empanizado|🐟", "Fruta congelada|🍓", "Tamales congelados|🫔"]
+  },
+  {
+   "id": "limpieza",
+   "nombre": "Limpieza",
+   "corto": "Limpieza",
+   "items": ["Jabón para trastes|🧴", "Fibra para trastes|🧽", "Detergente en polvo|📦", "Detergente líquido|🧴", "Jabón de barra para ropa|🧼", "Suavizante|🧴", "Cloro|🧴", "Limpiador multiusos|🧴", "Limpiador de pisos|🧴", "Limpiavidrios|🧴", "Desengrasante|🧴", "Pastillas para el baño|🚽", "Limpiador para baño|🧴", "Desinfectante en aerosol|🧴", "Aromatizante|🌸", "Escoba|🧹", "Trapeador|🧹", "Recogedor|🧹", "Cubeta|🪣", "Trapos|🧽", "Esponjas|🧽", "Guantes de limpieza|🧤", "Bolsas de basura|🗑️", "Servilletas|🧻", "Papel de cocina|🧻", "Papel aluminio|📦", "Plástico para envolver|📦", "Insecticida|🪲", "Cerillos|🔥", "Velas|🕯️"]
+  },
+  {
+   "id": "higiene",
+   "nombre": "Higiene personal",
+   "corto": "Higiene",
+   "items": ["Papel higiénico|🧻", "Jabón de tocador|🧼", "Jabón líquido para manos|🧴", "Shampoo|🧴", "Acondicionador|🧴", "Gel para el cabello|🧴", "Crema corporal|🧴", "Crema para manos|🧴", "Bloqueador solar|🧴", "Desodorante|🧴", "Pasta de dientes|🪥", "Cepillo de dientes|🪥", "Enjuague bucal|🪥", "Hilo dental|🪥", "Rastrillos|🪒", "Espuma para afeitar|🧴", "Toallas femeninas|🩹", "Tampones|🩹", "Pantiprotectores|🩹", "Pañuelos desechables|🤧", "Cotonetes|☁️", "Algodón|☁️", "Toallitas desmaquillantes|🧻", "Perfume|🌸", "Cortaúñas|✂️"]
+  },
+  {
+   "id": "bebe",
+   "nombre": "Bebé",
+   "items": ["Pañales|👶", "Toallitas húmedas|👶", "Fórmula infantil|🍼", "Papillas|👶", "Shampoo para bebé|🧴", "Crema para rozaduras|🧴", "Biberones|🍼"]
+  },
+  {
+   "id": "mascotas",
+   "nombre": "Mascotas",
+   "items": ["Croquetas para perro|🐶", "Croquetas para gato|🐱", "Comida húmeda para perro|🐶", "Comida húmeda para gato|🐱", "Arena para gato|🐱", "Premios para perro|🦴"]
+  },
+  {
+   "id": "farmacia",
+   "nombre": "Farmacia",
+   "items": ["Paracetamol|💊", "Ibuprofeno|💊", "Suero oral|💧", "Antiácido|💊", "Curitas|🩹", "Alcohol|🧴", "Agua oxigenada|🧴", "Gel antibacterial|🧴", "Termómetro|🌡️", "Vitaminas|💊", "Pastillas para la garganta|🍬", "Gotas para los ojos|💧", "Cubrebocas|😷", "Preservativos|❤️"]
+  },
+  {
+   "id": "hogar",
+   "nombre": "Hogar y ferretería",
+   "items": ["Focos|💡", "Pilas|🔋", "Extensión eléctrica|🔌", "Foco LED|💡", "Gas (cilindro)|🔥", "Garrafón vacío|💧", "Pegamento|📎", "Cinta adhesiva|📎", "Desarmador|🪛", "Martillo|🔨", "Clavos|📌", "Bolsas para congelar|📦", "Recipientes de plástico|📦", "Platos desechables|🍽️", "Vasos desechables|🥤"]
+  },
+  {
+   "id": "papeleria",
+   "nombre": "Papelería",
+   "items": ["Cuadernos|📓", "Plumas|🖊️", "Lápices|✏️", "Gomas|✏️", "Sacapuntas|✏️", "Hojas blancas|📄", "Folders|📁", "Tijeras|✂️", "Pegamento en barra|📎", "Colores|🖍️", "Cartulinas|📄", "Sobres|✉️"]
+  }
+ ],
+ "catalogo_rapido": ["basicos", "limpieza", "higiene"],
+ "recetas": [
+  {
+   "id": "tinga-de-pollo",
+   "nombre": "Tinga de pollo",
+   "tipo": "comida",
+   "minutos": 40,
+   "ingredientes": ["Pechuga de pollo: 400 g", "Jitomate: 3 pza", "Cebolla blanca: 1 pza", "Ajo: 2 dientes", "Chiles chipotles adobados: 2 pza", "Tostadas: 6 pza", "Crema", "Lechuga", "Aceite vegetal", "Sal"],
+   "pasos": "Cuece y deshebra el pollo. Licúa jitomate, ajo y chipotle. Fríe la cebolla en rajas, añade la salsa y el pollo y deja 10 min. Sirve en tostadas con lechuga y crema."
+  },
+  {
+   "id": "pollo-en-salsa-verde",
+   "nombre": "Pollo en salsa verde",
+   "tipo": "comida",
+   "minutos": 40,
+   "ingredientes": ["Pierna y muslo de pollo: 600 g", "Tomate verde: 500 g", "Chile serrano: 2 pza", "Cebolla blanca: 1 pza", "Ajo: 2 dientes", "Cilantro: 1 manojo", "Arroz", "Aceite vegetal", "Sal"],
+   "pasos": "Cuece el pollo con cebolla y sal. Hierve tomates y chiles, lícualos con ajo y cilantro. Fríe la salsa, añade el pollo y un poco de caldo y cuece 15 min."
+  },
+  {
+   "id": "mole-poblano-sencillo",
+   "nombre": "Mole poblano sencillo",
+   "tipo": "comida",
+   "minutos": 45,
+   "ingredientes": ["Pierna y muslo de pollo: 600 g", "Mole en pasta: 125 g", "Consomé de pollo en polvo: 1 cda", "Chocolate de mesa: 20 g", "Ajonjolí", "Arroz: 150 g", "Cebolla blanca: 1 pza"],
+   "pasos": "Cuece el pollo con cebolla. Deshaz el mole en 500 ml del caldo con el consomé y el chocolate y cuece 10 min a fuego bajo. Añade el pollo, espolvorea ajonjolí y sirve con arroz."
+  },
+  {
+   "id": "chiles-rellenos-de-queso",
+   "nombre": "Chiles rellenos de queso",
+   "tipo": "comida",
+   "minutos": 50,
+   "ingredientes": ["Chile poblano: 4 pza", "Queso Oaxaca: 200 g", "Huevo: 3 pza", "Harina de trigo: 2 cda", "Jitomate: 3 pza", "Cebolla blanca: 0.5 pza", "Ajo: 1 diente", "Aceite vegetal", "Sal"],
+   "pasos": "Asa y pela los chiles, quítales las semillas y rellénalos de queso. Enharínalos, pásalos por el huevo batido a punto de turrón y fríelos. Sírvelos en un caldillo de jitomate licuado con cebolla y ajo."
+  },
+  {
+   "id": "albondigas-en-chipotle",
+   "nombre": "Albóndigas en chipotle",
+   "tipo": "comida",
+   "minutos": 40,
+   "ingredientes": ["Carne molida de res: 400 g", "Huevo: 1 pza", "Arroz: 2 cda", "Jitomate: 4 pza", "Chiles chipotles adobados: 2 pza", "Cebolla blanca: 0.5 pza", "Ajo: 2 dientes", "Hierbabuena", "Sal"],
+   "pasos": "Mezcla la carne con huevo, arroz crudo, hierbabuena picada y sal y forma albóndigas. Licúa jitomate, cebolla, ajo y chipotle, fríe la salsa con 500 ml de agua y cuece las albóndigas 25 min."
+  },
+  {
+   "id": "picadillo",
+   "nombre": "Picadillo",
+   "tipo": "comida",
+   "minutos": 30,
+   "ingredientes": ["Carne molida de res: 400 g", "Papa: 2 pza", "Zanahoria: 2 pza", "Jitomate: 3 pza", "Cebolla blanca: 0.5 pza", "Ajo: 1 diente", "Chícharos y zanahorias: 1 lata", "Aceite vegetal", "Sal"],
+   "pasos": "Dora la carne con cebolla y ajo. Añade papa y zanahoria en cubitos y el jitomate licuado. Cuece tapado 15 min, agrega los chícharos y rectifica de sal."
+  },
+  {
+   "id": "bistec-a-la-mexicana",
+   "nombre": "Bistec a la mexicana",
+   "tipo": "comida",
+   "minutos": 25,
+   "ingredientes": ["Bistec de res: 400 g", "Jitomate: 3 pza", "Cebolla blanca: 1 pza", "Chile serrano: 2 pza", "Frijoles refritos: 1 lata", "Tortillas de maíz", "Aceite vegetal", "Sal"],
+   "pasos": "Corta el bistec en tiras y dóralo. Añade cebolla, chile y jitomate picados y cocina 10 min. Sirve con frijoles y tortillas."
+  },
+  {
+   "id": "carne-en-su-jugo",
+   "nombre": "Carne en su jugo",
+   "tipo": "comida",
+   "minutos": 60,
+   "ingredientes": ["Bistec de res: 400 g", "Tocino: 100 g", "Frijol pinto: 200 g", "Tomate verde: 300 g", "Chile serrano: 1 pza", "Cebolla blanca: 1 pza", "Cilantro: 1 manojo", "Limones", "Sal"],
+   "pasos": "Fríe el tocino picado y dora la carne en trozos pequeños. Licúa tomate y chile, añádelo con 500 ml de agua y cuece 20 min. Sirve con los frijoles cocidos, cebolla, cilantro y limón."
+  },
+  {
+   "id": "pozole-rojo-sencillo",
+   "nombre": "Pozole rojo sencillo",
+   "tipo": "comida",
+   "minutos": 60,
+   "ingredientes": ["Pierna de cerdo: 500 g", "Maíz pozolero: 800 g", "Chile guajillo: 4 pza", "Chile ancho: 2 pza", "Ajo: 3 dientes", "Cebolla blanca: 1 pza", "Lechuga", "Rábanos", "Orégano", "Limones", "Tostadas", "Sal"],
+   "pasos": "Cuece el cerdo con cebolla y ajo 40 min. Remoja y licúa los chiles con ajo y cuélalos. Añade el maíz y la salsa al caldo y cuece 20 min. Sirve con lechuga, rábano, orégano, limón y tostadas."
+  },
+  {
+   "id": "caldo-de-res",
+   "nombre": "Caldo de res",
+   "tipo": "comida",
+   "minutos": 75,
+   "ingredientes": ["Chambarete de res: 600 g", "Elote: 2 pza", "Papa: 2 pza", "Zanahoria: 2 pza", "Calabacita: 2 pza", "Col: 0.25 pza", "Ejotes: 100 g", "Cebolla blanca: 1 pza", "Ajo: 2 dientes", "Cilantro", "Limones", "Sal"],
+   "pasos": "Cuece la carne con cebolla y ajo 45 min, espumando. Añade elote en trozos, papa y zanahoria y cuece 15 min. Agrega calabacita, ejotes y col 10 min más. Sirve con cilantro y limón."
+  },
+  {
+   "id": "caldo-de-pollo-con-verduras",
+   "nombre": "Caldo de pollo con verduras",
+   "tipo": "comida",
+   "minutos": 50,
+   "ingredientes": ["Pierna y muslo de pollo: 600 g", "Zanahoria: 2 pza", "Papa: 2 pza", "Calabacita: 1 pza", "Chayote: 1 pza", "Arroz: 80 g", "Cebolla blanca: 1 pza", "Ajo: 2 dientes", "Cilantro", "Limones", "Sal"],
+   "pasos": "Cuece el pollo con cebolla y ajo 25 min. Añade las verduras en trozos y el arroz y cuece 20 min. Sirve con cilantro, cebolla picada y limón."
+  },
+  {
+   "id": "tacos-de-carne-asada",
+   "nombre": "Tacos de carne asada",
+   "tipo": "comida",
+   "minutos": 30,
+   "ingredientes": ["Arrachera: 400 g", "Tortillas de maíz: 10 pza", "Cebolla blanca: 1 pza", "Cilantro: 1 manojo", "Limones", "Aguacate: 1 pza", "Salsa verde", "Sal"],
+   "pasos": "Sazona la arrachera con sal y limón y ásala en un sartén muy caliente. Pícala y sírvela en tortillas calientes con cebolla, cilantro, aguacate y salsa."
+  },
+  {
+   "id": "tacos-al-pastor-caseros",
+   "nombre": "Tacos al pastor caseros",
+   "tipo": "comida",
+   "minutos": 40,
+   "ingredientes": ["Carne al pastor: 400 g", "Piña: 2 rebanadas", "Tortillas de maíz: 10 pza", "Cebolla blanca: 1 pza", "Cilantro: 1 manojo", "Limones", "Salsa roja"],
+   "pasos": "Dora la carne al pastor en un sartén con la piña en trocitos. Sirve en tortillas con cebolla, cilantro, limón y salsa."
+  },
+  {
+   "id": "cochinita-pibil",
+   "nombre": "Cochinita pibil",
+   "tipo": "comida",
+   "minutos": 120,
+   "ingredientes": ["Pierna de cerdo: 600 g", "Achiote: 50 g", "Naranja: 3 pza", "Vinagre blanco: 2 cda", "Cebolla morada: 1 pza", "Chile habanero: 1 pza", "Limones", "Comino", "Orégano", "Tortillas de maíz", "Sal"],
+   "pasos": "Deshaz el achiote en el jugo de naranja con vinagre, comino, orégano y sal y marina la carne. Hornea tapada a 170 °C 1 h 30 min y deshebra. Sirve con cebolla morada curtida en limón con habanero."
+  },
+  {
+   "id": "carnitas-caseras",
+   "nombre": "Carnitas caseras",
+   "tipo": "comida",
+   "minutos": 90,
+   "ingredientes": ["Pierna de cerdo: 600 g", "Manteca de cerdo: 150 g", "Naranja: 1 pza", "Leche: 100 ml", "Ajo: 3 dientes", "Tortillas de maíz", "Cebolla blanca", "Cilantro", "Salsa verde", "Sal"],
+   "pasos": "Cuece la carne en trozos en la manteca con ajo, sal, el jugo de naranja y la leche a fuego bajo 1 h 15 min, hasta que dore. Pica y sirve en tacos con cebolla, cilantro y salsa."
+  },
+  {
+   "id": "enchiladas-verdes",
+   "nombre": "Enchiladas verdes",
+   "tipo": "comida",
+   "minutos": 35,
+   "ingredientes": ["Pechuga de pollo: 300 g", "Tortillas de maíz: 10 pza", "Tomate verde: 500 g", "Chile serrano: 2 pza", "Ajo: 1 diente", "Cebolla blanca: 0.5 pza", "Crema", "Queso fresco: 100 g", "Aceite vegetal", "Sal"],
+   "pasos": "Cuece y deshebra el pollo. Hierve tomates y chiles y lícualos con ajo y cebolla; fríe la salsa. Pasa las tortillas por aceite y salsa, rellénalas de pollo y enróllalas. Baña con salsa, crema y queso."
+  },
+  {
+   "id": "enchiladas-rojas",
+   "nombre": "Enchiladas rojas",
+   "tipo": "comida",
+   "minutos": 35,
+   "ingredientes": ["Tortillas de maíz: 10 pza", "Chile guajillo: 5 pza", "Jitomate: 2 pza", "Ajo: 1 diente", "Queso fresco: 200 g", "Cebolla blanca: 0.5 pza", "Lechuga", "Papa: 2 pza", "Zanahoria: 2 pza", "Aceite vegetal", "Sal"],
+   "pasos": "Remoja y licúa los chiles con jitomate y ajo; cuela y sazona. Pasa las tortillas por la salsa y fríelas un poco, rellénalas de queso y cebolla. Sirve con papa y zanahoria cocidas y lechuga."
+  },
+  {
+   "id": "enmoladas",
+   "nombre": "Enmoladas",
+   "tipo": "comida",
+   "minutos": 30,
+   "ingredientes": ["Tortillas de maíz: 10 pza", "Mole en pasta: 100 g", "Consomé de pollo en polvo: 1 cda", "Pechuga de pollo: 300 g", "Ajonjolí", "Cebolla morada: 0.5 pza", "Crema"],
+   "pasos": "Cuece y deshebra el pollo. Deshaz el mole en 400 ml de caldo con consomé. Pasa las tortillas calientes por el mole, rellénalas de pollo y dóblalas. Termina con crema, cebolla y ajonjolí."
+  },
+  {
+   "id": "enfrijoladas",
+   "nombre": "Enfrijoladas",
+   "tipo": "comida",
+   "minutos": 25,
+   "ingredientes": ["Tortillas de maíz: 10 pza", "Frijol negro: 400 g", "Chile chipotle seco: 1 pza", "Queso fresco: 100 g", "Crema", "Cebolla blanca: 0.5 pza", "Huevo: 4 pza", "Aceite vegetal", "Sal"],
+   "pasos": "Licúa los frijoles cocidos con su caldo y el chile y caliéntalos hasta que espesen. Pasa las tortillas por los frijoles, dóblalas y rellénalas de huevo revuelto. Sirve con crema, queso y cebolla."
+  },
+  {
+   "id": "sopa-de-fideo",
+   "nombre": "Sopa de fideo",
+   "tipo": "comida",
+   "minutos": 30,
+   "ingredientes": ["Sopa de fideo: 200 g", "Jitomate: 3 pza", "Cebolla blanca: 0.25 pza", "Ajo: 1 diente", "Consomé de pollo en polvo: 1 cda", "Aceite vegetal", "Crema", "Sal"],
+   "pasos": "Dora el fideo en aceite. Licúa jitomate, cebolla y ajo, cuélalo y añádelo al fideo. Agrega 1 l de agua con el consomé y cuece 10 min. Sirve con crema."
+  },
+  {
+   "id": "sopa-de-tortilla",
+   "nombre": "Sopa de tortilla",
+   "tipo": "comida",
+   "minutos": 35,
+   "ingredientes": ["Tortillas de maíz: 8 pza", "Jitomate: 4 pza", "Cebolla blanca: 0.5 pza", "Ajo: 2 dientes", "Chile pasilla: 2 pza", "Consomé de pollo en polvo: 1 cda", "Epazote", "Aguacate: 1 pza", "Queso fresco: 100 g", "Crema", "Aceite vegetal"],
+   "pasos": "Corta las tortillas en tiras y fríelas. Licúa jitomate, cebolla y ajo, fríe la salsa y añade 1 l de agua con consomé y epazote; cuece 10 min. Sirve sobre las tiras con chile pasilla frito, aguacate, queso y crema."
+  },
+  {
+   "id": "crema-de-elote",
+   "nombre": "Crema de elote",
+   "tipo": "comida",
+   "minutos": 30,
+   "ingredientes": ["Elote en lata: 2 lata", "Leche: 500 ml", "Mantequilla: 30 g", "Cebolla blanca: 0.5 pza", "Chile poblano: 1 pza", "Queso panela: 100 g", "Sal"],
+   "pasos": "Sofríe la cebolla en mantequilla. Licúa con el elote y la leche y cuece 15 min a fuego bajo. Sirve con rajas de poblano asado y queso en cubos."
+  },
+  {
+   "id": "crema-de-poblano",
+   "nombre": "Crema de poblano",
+   "tipo": "comida",
+   "minutos": 35,
+   "ingredientes": ["Chile poblano: 3 pza", "Elote en lata: 1 lata", "Leche: 500 ml", "Crema: 100 ml", "Cebolla blanca: 0.5 pza", "Mantequilla: 30 g", "Consomé de pollo en polvo: 1 cda", "Sal"],
+   "pasos": "Asa, pela y desvena los chiles. Sofríe la cebolla en mantequilla y licúala con los chiles, la leche y el consomé. Cuece 10 min, añade el elote y la crema y sirve."
+  },
+  {
+   "id": "calabacitas-a-la-mexicana-con-elote",
+   "nombre": "Calabacitas a la mexicana con elote",
+   "tipo": "comida",
+   "minutos": 30,
+   "ingredientes": ["Calabacita: 4 pza", "Elote en lata: 1 lata", "Jitomate: 2 pza", "Cebolla blanca: 0.5 pza", "Chile serrano: 1 pza", "Queso fresco: 100 g", "Aceite vegetal", "Sal"],
+   "pasos": "Sofríe cebolla y chile, añade jitomate picado y luego la calabacita en cubos y el elote. Tapa y cuece 12 min. Sirve con queso desmoronado."
+  },
+  {
+   "id": "frijoles-charros",
+   "nombre": "Frijoles charros",
+   "tipo": "comida",
+   "minutos": 30,
+   "ingredientes": ["Frijol pinto: 500 g", "Tocino: 100 g", "Chorizo: 100 g", "Salchicha: 2 pza", "Jitomate: 2 pza", "Cebolla blanca: 0.5 pza", "Chile serrano: 1 pza", "Cilantro", "Sal"],
+   "pasos": "Fríe el tocino, el chorizo y la salchicha en trozos. Añade cebolla, chile y jitomate picados. Agrega los frijoles cocidos con su caldo y cuece 15 min con cilantro."
+  },
+  {
+   "id": "arroz-con-pollo-a-la-mexicana",
+   "nombre": "Arroz con pollo a la mexicana",
+   "tipo": "comida",
+   "minutos": 35,
+   "ingredientes": ["Arroz: 200 g", "Pierna y muslo de pollo: 500 g", "Jitomate: 2 pza", "Cebolla blanca: 0.5 pza", "Ajo: 1 diente", "Chícharos y zanahorias: 1 lata", "Consomé de pollo en polvo: 1 cda", "Aceite vegetal", "Sal"],
+   "pasos": "Dora el pollo y resérvalo. Fríe el arroz, añade el jitomate licuado con cebolla y ajo, el pollo y 500 ml de agua con consomé. Cuece tapado 20 min y añade las verduras al final."
+  },
+  {
+   "id": "pescado-a-la-veracruzana",
+   "nombre": "Pescado a la veracruzana",
+   "tipo": "comida",
+   "minutos": 40,
+   "ingredientes": ["Filete de pescado blanco: 400 g", "Jitomate: 4 pza", "Cebolla blanca: 1 pza", "Ajo: 2 dientes", "Aceitunas: 12 pza", "Alcaparras: 1 cda", "Chiles jalapeños en escabeche: 4 pza", "Laurel", "Aceite de oliva", "Sal"],
+   "pasos": "Sofríe cebolla y ajo en aceite de oliva, añade el jitomate picado, laurel, aceitunas, alcaparras y chiles y cuece 10 min. Coloca el pescado encima, tapa y cuece 10 min."
+  },
+  {
+   "id": "camarones-a-la-diabla",
+   "nombre": "Camarones a la diabla",
+   "tipo": "comida",
+   "minutos": 25,
+   "ingredientes": ["Camarón: 400 g", "Chile guajillo: 4 pza", "Chile de árbol: 4 pza", "Jitomate: 2 pza", "Ajo: 2 dientes", "Cebolla blanca: 0.5 pza", "Mantequilla: 30 g", "Arroz", "Sal"],
+   "pasos": "Remoja y licúa los chiles con jitomate, ajo y cebolla. Saltea los camarones en mantequilla, añade la salsa y cuece 5 min. Sirve con arroz."
+  },
+  {
+   "id": "camarones-al-mojo-de-ajo",
+   "nombre": "Camarones al mojo de ajo",
+   "tipo": "comida",
+   "minutos": 20,
+   "ingredientes": ["Camarón: 400 g", "Ajo: 6 dientes", "Mantequilla: 40 g", "Limones: 2 pza", "Perejil", "Arroz", "Sal"],
+   "pasos": "Dora el ajo picado en mantequilla sin que se queme. Añade los camarones y saltéalos 4 min. Termina con jugo de limón y perejil y sirve con arroz."
+  },
+  {
+   "id": "tilapia-al-mojo-de-ajo",
+   "nombre": "Tilapia al mojo de ajo",
+   "tipo": "comida",
+   "minutos": 25,
+   "ingredientes": ["Filete de tilapia: 400 g", "Ajo: 5 dientes", "Mantequilla: 30 g", "Limones: 2 pza", "Perejil", "Lechuga", "Sal"],
+   "pasos": "Sazona el pescado con sal y limón. Dora el ajo picado en mantequilla, añade el pescado y cocina 3 min por lado. Sirve con perejil y ensalada."
+  },
+  {
+   "id": "filete-de-pescado-empanizado",
+   "nombre": "Filete de pescado empanizado",
+   "tipo": "comida",
+   "minutos": 30,
+   "ingredientes": ["Filete de tilapia: 400 g", "Huevo: 1 pza", "Pan molido: 100 g", "Limones", "Mayonesa", "Lechuga", "Jitomate: 1 pza", "Aceite vegetal", "Sal"],
+   "pasos": "Sazona los filetes, pásalos por huevo batido y pan molido y fríelos 3 min por lado. Sirve con limón, ensalada y mayonesa."
+  },
+  {
+   "id": "sopa-de-lentejas",
+   "nombre": "Sopa de lentejas",
+   "tipo": "comida",
+   "minutos": 30,
+   "ingredientes": ["Lentejas: 200 g", "Jitomate: 2 pza", "Cebolla blanca: 0.5 pza", "Ajo: 1 diente", "Zanahoria: 1 pza", "Plátano macho: 1 pza", "Tocino: 50 g", "Sal"],
+   "pasos": "Cuece las lentejas 25 min. Fríe el tocino con cebolla, ajo y jitomate picados y añádelo con la zanahoria y el plátano macho en rodajas. Cuece 10 min más."
+  },
+  {
+   "id": "sopa-de-habas",
+   "nombre": "Sopa de habas",
+   "tipo": "comida",
+   "minutos": 50,
+   "ingredientes": ["Habas secas: 250 g", "Jitomate: 2 pza", "Cebolla blanca: 0.5 pza", "Ajo: 2 dientes", "Cilantro", "Comino", "Chile pasilla: 1 pza", "Aceite de oliva", "Sal"],
+   "pasos": "Cuece las habas peladas 40 min. Fríe jitomate, cebolla y ajo licuados y añádelos con comino y cilantro. Cuece 10 min y sirve con chile pasilla frito."
+  },
+  {
+   "id": "costillas-de-cerdo-en-salsa-verde",
+   "nombre": "Costillas de cerdo en salsa verde",
+   "tipo": "comida",
+   "minutos": 40,
+   "ingredientes": ["Costilla de cerdo: 600 g", "Tomate verde: 500 g", "Chile serrano: 2 pza", "Ajo: 2 dientes", "Cebolla blanca: 0.5 pza", "Cilantro", "Papa: 2 pza", "Aceite vegetal", "Sal"],
+   "pasos": "Cuece las costillas con sal 25 min y dóralas. Licúa tomates y chiles cocidos con ajo, cebolla y cilantro y añádelo con la papa en cubos. Cuece 15 min."
+  },
+  {
+   "id": "chuletas-de-cerdo-en-salsa-roja",
+   "nombre": "Chuletas de cerdo en salsa roja",
+   "tipo": "comida",
+   "minutos": 35,
+   "ingredientes": ["Chuleta de cerdo: 4 pza", "Jitomate: 3 pza", "Chile guajillo: 3 pza", "Ajo: 1 diente", "Cebolla blanca: 0.5 pza", "Arroz", "Aceite vegetal", "Sal"],
+   "pasos": "Dora las chuletas. Licúa jitomate, chiles remojados, ajo y cebolla, cuela la salsa y añádela. Cuece 15 min tapado y sirve con arroz."
+  },
+  {
+   "id": "milanesa-de-res-con-ensalada",
+   "nombre": "Milanesa de res con ensalada",
+   "tipo": "comida",
+   "minutos": 30,
+   "ingredientes": ["Bistec de res: 4 pza", "Huevo: 1 pza", "Pan molido: 120 g", "Lechuga", "Jitomate: 2 pza", "Aguacate: 1 pza", "Limones", "Aceite vegetal", "Sal"],
+   "pasos": "Aplana los bisteces, sazónalos, pásalos por huevo y pan molido y fríelos 2 min por lado. Sirve con ensalada de lechuga, jitomate y aguacate con limón."
+  },
+  {
+   "id": "milanesa-de-pollo-con-papas",
+   "nombre": "Milanesa de pollo con papas",
+   "tipo": "comida",
+   "minutos": 30,
+   "ingredientes": ["Pechuga de pollo: 2 pza", "Huevo: 1 pza", "Pan molido: 120 g", "Papa: 3 pza", "Limones", "Aceite vegetal", "Sal"],
+   "pasos": "Abre las pechugas en filetes, empanízalas con huevo y pan molido y fríelas. Sirve con papas cocidas y doradas y limón."
+  },
+  {
+   "id": "pollo-pibil",
+   "nombre": "Pollo pibil",
+   "tipo": "comida",
+   "minutos": 45,
+   "ingredientes": ["Pierna y muslo de pollo: 600 g", "Achiote: 50 g", "Naranja: 2 pza", "Vinagre blanco: 1 cda", "Cebolla morada: 1 pza", "Ajo: 2 dientes", "Orégano", "Tortillas de maíz", "Sal"],
+   "pasos": "Deshaz el achiote en el jugo de naranja con vinagre, ajo, orégano y sal y marina el pollo 20 min. Hornea tapado a 190 °C 35 min. Sirve con cebolla morada y tortillas."
+  },
+  {
+   "id": "pipian-verde-de-pollo",
+   "nombre": "Pipián verde de pollo",
+   "tipo": "comida",
+   "minutos": 45,
+   "ingredientes": ["Pierna y muslo de pollo: 600 g", "Pepitas de calabaza: 120 g", "Tomate verde: 300 g", "Chile serrano: 2 pza", "Cebolla blanca: 0.5 pza", "Ajo: 1 diente", "Cilantro", "Consomé de pollo en polvo: 1 cda", "Sal"],
+   "pasos": "Cuece el pollo. Tuesta las pepitas y lícualas con los tomates cocidos, chiles, cebolla, ajo, cilantro y caldo. Cuece la salsa 10 min a fuego bajo y añade el pollo."
+  },
+  {
+   "id": "tinga-de-res",
+   "nombre": "Tinga de res",
+   "tipo": "comida",
+   "minutos": 30,
+   "ingredientes": ["Falda de res: 400 g", "Jitomate: 3 pza", "Cebolla blanca: 1 pza", "Chiles chipotles adobados: 2 pza", "Ajo: 1 diente", "Tostadas: 6 pza", "Frijoles refritos: 1 lata", "Crema", "Sal"],
+   "pasos": "Cuece y deshebra la carne. Fríe la cebolla en rajas, añade jitomate y chipotle licuados y la carne. Sirve en tostadas untadas de frijoles con crema."
+  },
+  {
+   "id": "salpicon-de-res",
+   "nombre": "Salpicón de res",
+   "tipo": "comida",
+   "minutos": 30,
+   "ingredientes": ["Falda de res: 400 g", "Jitomate: 2 pza", "Cebolla morada: 0.5 pza", "Lechuga", "Aguacate: 1 pza", "Rábanos: 4 pza", "Chiles jalapeños en escabeche: 3 pza", "Limones: 2 pza", "Aceite de oliva", "Sal"],
+   "pasos": "Cuece y deshebra la carne. Mézclala con jitomate, cebolla, rábano y jalapeños picados, limón, aceite y sal. Sirve sobre lechuga con aguacate."
+  },
+  {
+   "id": "puntas-de-res-a-la-mexicana",
+   "nombre": "Puntas de res a la mexicana",
+   "tipo": "comida",
+   "minutos": 30,
+   "ingredientes": ["Bistec de res: 400 g", "Jitomate: 3 pza", "Cebolla blanca: 1 pza", "Chile jalapeño: 2 pza", "Ajo: 1 diente", "Frijol negro: 300 g", "Tortillas de maíz", "Aceite vegetal", "Sal"],
+   "pasos": "Corta la carne en cubos y dórala a fuego alto. Añade cebolla, chile, ajo y jitomate picados y cuece 10 min. Sirve con frijoles de la olla y tortillas."
+  },
+  {
+   "id": "puerco-con-verdolagas",
+   "nombre": "Puerco con verdolagas",
+   "tipo": "comida",
+   "minutos": 45,
+   "ingredientes": ["Lomo de cerdo: 500 g", "Verdolagas: 300 g", "Tomate verde: 400 g", "Chile serrano: 2 pza", "Ajo: 2 dientes", "Cebolla blanca: 0.5 pza", "Aceite vegetal", "Sal"],
+   "pasos": "Cuece la carne en trozos 20 min y dórala. Licúa tomates y chiles cocidos con ajo y cebolla y añade la salsa. Agrega las verdolagas limpias y cuece 10 min."
+  },
+  {
+   "id": "calabacitas-con-carne-de-cerdo",
+   "nombre": "Calabacitas con carne de cerdo",
+   "tipo": "comida",
+   "minutos": 35,
+   "ingredientes": ["Lomo de cerdo: 400 g", "Calabacita: 4 pza", "Elote: 1 pza", "Jitomate: 3 pza", "Cebolla blanca: 0.5 pza", "Ajo: 1 diente", "Comino", "Aceite vegetal", "Sal"],
+   "pasos": "Dora la carne en cubos. Añade cebolla, ajo y jitomate licuados con comino. Agrega la calabacita en cubos y los granos de elote y cuece tapado 15 min."
+  },
+  {
+   "id": "entomatadas",
+   "nombre": "Entomatadas",
+   "tipo": "comida",
+   "minutos": 30,
+   "ingredientes": ["Tortillas de maíz: 10 pza", "Jitomate: 5 pza", "Cebolla blanca: 0.5 pza", "Ajo: 1 diente", "Chile serrano: 1 pza", "Queso fresco: 150 g", "Crema", "Aceite vegetal", "Sal"],
+   "pasos": "Asa jitomates, chile, cebolla y ajo y lícualos; fríe la salsa 5 min. Pasa las tortillas fritas por la salsa, rellénalas de queso y dóblalas. Sirve con crema y más queso."
+  },
+  {
+   "id": "flautas-de-pollo",
+   "nombre": "Flautas de pollo",
+   "tipo": "comida",
+   "minutos": 35,
+   "ingredientes": ["Pechuga de pollo: 300 g", "Tortillas de maíz: 12 pza", "Lechuga", "Crema", "Queso fresco: 80 g", "Salsa verde", "Aguacate: 1 pza", "Aceite vegetal", "Sal"],
+   "pasos": "Cuece y deshebra el pollo. Rellena las tortillas calientes, enróllalas apretadas y fríelas hasta que estén doradas. Sirve con lechuga, crema, queso, aguacate y salsa."
+  },
+  {
+   "id": "sopes-de-frijol-con-chorizo",
+   "nombre": "Sopes de frijol con chorizo",
+   "tipo": "comida",
+   "minutos": 40,
+   "ingredientes": ["Masa de maíz: 400 g", "Frijoles refritos: 1 lata", "Chorizo: 150 g", "Lechuga", "Queso fresco: 80 g", "Crema", "Salsa roja", "Aceite vegetal", "Sal"],
+   "pasos": "Forma discos gruesos con la masa y cuécelos en el comal; pellizca el borde. Fríelos un poco y úntalos con frijoles. Cubre con chorizo frito, lechuga, queso, crema y salsa."
+  },
+  {
+   "id": "enchiladas-suizas",
+   "nombre": "Enchiladas suizas",
+   "tipo": "comida",
+   "minutos": 35,
+   "ingredientes": ["Pechuga de pollo: 300 g", "Tortillas de maíz: 10 pza", "Tomate verde: 400 g", "Chile serrano: 2 pza", "Crema: 200 ml", "Queso Chihuahua: 150 g", "Cebolla blanca: 0.5 pza", "Ajo: 1 diente", "Aceite vegetal", "Sal"],
+   "pasos": "Cuece y deshebra el pollo. Licúa los tomates y chiles cocidos con cebolla, ajo y la crema. Rellena las tortillas fritas, ponlas en un refractario, baña con la salsa, cubre de queso y gratina 10 min."
+  },
+  {
+   "id": "espagueti-verde",
+   "nombre": "Espagueti verde",
+   "tipo": "comida",
+   "minutos": 25,
+   "ingredientes": ["Espagueti: 200 g", "Chile poblano: 2 pza", "Crema: 150 ml", "Queso crema: 90 g", "Cilantro", "Ajo: 1 diente", "Cebolla blanca: 0.25 pza", "Mantequilla: 20 g", "Sal"],
+   "pasos": "Cuece la pasta. Asa y pela los chiles y lícualos con crema, queso crema, cilantro, ajo y cebolla. Calienta la salsa con la mantequilla y mezcla con la pasta."
+  },
+  {
+   "id": "espagueti-rojo",
+   "nombre": "Espagueti rojo",
+   "tipo": "comida",
+   "minutos": 25,
+   "ingredientes": ["Espagueti: 200 g", "Jitomate: 4 pza", "Crema: 100 ml", "Cebolla blanca: 0.25 pza", "Ajo: 1 diente", "Mantequilla: 20 g", "Queso manchego: 60 g", "Sal"],
+   "pasos": "Cuece la pasta. Licúa jitomate, cebolla, ajo y crema y fríelo en mantequilla 10 min. Mezcla con la pasta y sirve con queso rallado."
+  },
+  {
+   "id": "sopa-fria-de-coditos",
+   "nombre": "Sopa fría de coditos",
+   "tipo": "comida",
+   "minutos": 30,
+   "ingredientes": ["Codito: 200 g", "Jamón: 150 g", "Mayonesa: 4 cda", "Crema: 100 ml", "Elote en lata: 1 lata", "Chiles jalapeños en escabeche: 2 pza", "Queso manchego: 80 g", "Sal"],
+   "pasos": "Cuece la pasta, escúrrela y enfríala. Mézclala con jamón y queso en cubos, elote, jalapeño picado, mayonesa y crema. Sirve fría."
+  },
+  {
+   "id": "tortitas-de-papa-en-caldillo",
+   "nombre": "Tortitas de papa en caldillo",
+   "tipo": "comida",
+   "minutos": 45,
+   "ingredientes": ["Papa: 4 pza", "Queso fresco: 150 g", "Huevo: 2 pza", "Pan molido: 3 cda", "Jitomate: 3 pza", "Cebolla blanca: 0.5 pza", "Ajo: 1 diente", "Aceite vegetal", "Sal"],
+   "pasos": "Cuece las papas, hazlas puré y mézclalas con queso, un huevo y pan molido. Forma tortitas, pásalas por huevo batido y fríelas. Sírvelas en caldillo de jitomate licuado con cebolla y ajo."
+  },
+  {
+   "id": "tortitas-de-coliflor-en-caldillo",
+   "nombre": "Tortitas de coliflor en caldillo",
+   "tipo": "comida",
+   "minutos": 40,
+   "ingredientes": ["Coliflor: 1 pza", "Queso fresco: 150 g", "Huevo: 3 pza", "Harina de trigo: 3 cda", "Jitomate: 3 pza", "Cebolla blanca: 0.5 pza", "Ajo: 1 diente", "Aceite vegetal", "Sal"],
+   "pasos": "Cuece la coliflor en ramitos. Rellena pares de ramitos con queso, enharínalos, pásalos por huevo batido y fríelos. Sírvelos en caldillo de jitomate."
+  },
+  {
+   "id": "arroz-rojo-con-huevo-estrellado",
+   "nombre": "Arroz rojo con huevo estrellado",
+   "tipo": "comida",
+   "minutos": 40,
+   "ingredientes": ["Arroz: 200 g", "Jitomate: 2 pza", "Cebolla blanca: 0.25 pza", "Ajo: 1 diente", "Zanahoria: 1 pza", "Consomé de pollo en polvo: 1 cda", "Huevo: 4 pza", "Aceite vegetal", "Sal"],
+   "pasos": "Fríe el arroz hasta que dore. Añade jitomate, cebolla y ajo licuados y colados, la zanahoria y 500 ml de agua con consomé. Cuece tapado 20 min. Sirve con huevos estrellados."
+  },
+  {
+   "id": "birria-de-res-sencilla",
+   "nombre": "Birria de res sencilla",
+   "tipo": "comida",
+   "minutos": 60,
+   "ingredientes": ["Chambarete de res: 600 g", "Chile guajillo: 5 pza", "Chile ancho: 2 pza", "Jitomate: 2 pza", "Ajo: 4 dientes", "Vinagre blanco: 1 cda", "Comino", "Clavo", "Laurel", "Cebolla blanca", "Cilantro", "Limones", "Tortillas de maíz", "Sal"],
+   "pasos": "Licúa los chiles remojados con jitomate, ajo, vinagre, comino y clavo. Cuece la carne en trozos con la salsa, laurel y 1 l de agua 1 h, hasta que se deshaga. Sirve el consomé con cebolla, cilantro, limón y tortillas."
+  },
+  {
+   "id": "pollo-en-jitomate-con-papas",
+   "nombre": "Pollo en jitomate con papas",
+   "tipo": "comida",
+   "minutos": 45,
+   "ingredientes": ["Pierna y muslo de pollo: 600 g", "Jitomate: 4 pza", "Papa: 3 pza", "Cebolla blanca: 0.5 pza", "Ajo: 2 dientes", "Chile serrano: 1 pza", "Laurel", "Aceite vegetal", "Sal"],
+   "pasos": "Dora el pollo. Licúa jitomate, cebolla, ajo y chile y añádelo con laurel. Agrega la papa en cubos y 250 ml de agua y cuece tapado 30 min."
+  },
+  {
+   "id": "pescado-zarandeado-al-horno",
+   "nombre": "Pescado zarandeado al horno",
+   "tipo": "comida",
+   "minutos": 35,
+   "ingredientes": ["Filete de pescado blanco: 500 g", "Chiles chipotles adobados: 2 pza", "Mayonesa: 3 cda", "Salsa inglesa: 1 cda", "Ajo: 1 diente", "Limones: 2 pza", "Cebolla morada: 0.5 pza", "Pepino: 1 pza", "Tortillas de maíz", "Sal"],
+   "pasos": "Mezcla chipotle, mayonesa, salsa inglesa, ajo y limón y unta el pescado. Hornea a 200 °C 15 min. Sirve con cebolla, pepino y tortillas."
+  },
+  {
+   "id": "mojarra-frita",
+   "nombre": "Mojarra frita",
+   "tipo": "comida",
+   "minutos": 20,
+   "ingredientes": ["Mojarra: 2 pza", "Limones: 2 pza", "Ajo: 2 dientes", "Lechuga", "Jitomate: 1 pza", "Arroz", "Aceite vegetal", "Sal"],
+   "pasos": "Haz cortes a las mojarras, úntalas con ajo machacado, sal y limón y fríelas en aceite bien caliente 5 min por lado. Sirve con ensalada, arroz y limón."
+  },
+  {
+   "id": "ceviche-de-pescado",
+   "nombre": "Ceviche de pescado",
+   "tipo": "comida",
+   "minutos": 25,
+   "ingredientes": ["Filete de pescado blanco: 400 g", "Limones: 8 pza", "Jitomate: 2 pza", "Cebolla morada: 0.5 pza", "Chile serrano: 1 pza", "Cilantro: 1 manojo", "Pepino: 1 pza", "Aguacate: 1 pza", "Tostadas", "Sal"],
+   "pasos": "Corta el pescado en cubos y cúbrelo de jugo de limón 15 min en el refrigerador. Escurre y mezcla con jitomate, cebolla, chile, pepino y cilantro picados. Sirve en tostadas con aguacate."
+  },
+  {
+   "id": "coctel-de-camaron",
+   "nombre": "Coctel de camarón",
+   "tipo": "comida",
+   "minutos": 20,
+   "ingredientes": ["Camarón: 400 g", "Cátsup: 150 ml", "Jitomate: 2 pza", "Cebolla morada: 0.5 pza", "Aguacate: 1 pza", "Cilantro", "Limones: 3 pza", "Salsa picante", "Galletas saladas", "Sal"],
+   "pasos": "Cuece los camarones 2 min y enfríalos en su agua. Mezcla 200 ml de esa agua con cátsup, limón y salsa. Añade los camarones con jitomate, cebolla, cilantro y aguacate picados. Sirve con galletas."
+  },
+  {
+   "id": "asado-de-puerco",
+   "nombre": "Asado de puerco",
+   "tipo": "comida",
+   "minutos": 35,
+   "ingredientes": ["Lomo de cerdo: 500 g", "Chile ancho: 3 pza", "Chile guajillo: 2 pza", "Ajo: 2 dientes", "Naranja: 1 pza", "Comino", "Orégano", "Clavo", "Arroz", "Sal"],
+   "pasos": "Dora la carne en cubos. Licúa los chiles remojados con ajo, jugo de naranja y especias, cuela y añade la salsa con 250 ml de agua. Cuece 20 min y sirve con arroz."
+  },
+  {
+   "id": "barbacoa-de-res-en-olla",
+   "nombre": "Barbacoa de res en olla",
+   "tipo": "comida",
+   "minutos": 40,
+   "ingredientes": ["Falda de res: 600 g", "Chile guajillo: 4 pza", "Chile ancho: 1 pza", "Ajo: 3 dientes", "Vinagre de manzana: 2 cda", "Comino", "Laurel", "Cebolla blanca", "Cilantro", "Tortillas de maíz", "Sal"],
+   "pasos": "Licúa los chiles remojados con ajo, vinagre y comino. Cuece la carne con la salsa y laurel en olla exprés 35 min. Deshebra y sirve en tacos con cebolla y cilantro."
+  },
+  {
+   "id": "albondigas-de-pollo-en-caldillo",
+   "nombre": "Albóndigas de pollo en caldillo",
+   "tipo": "comida",
+   "minutos": 30,
+   "ingredientes": ["Carne molida de pollo: 400 g", "Huevo: 1 pza", "Pan molido: 3 cda", "Jitomate: 3 pza", "Cebolla blanca: 0.5 pza", "Ajo: 1 diente", "Calabacita: 1 pza", "Zanahoria: 1 pza", "Sal"],
+   "pasos": "Mezcla el pollo con huevo, pan molido y sal y forma albóndigas. Licúa jitomate, cebolla y ajo, fríe la salsa con 600 ml de agua y cuece las albóndigas con las verduras 20 min."
+  },
+  {
+   "id": "frijoles-de-la-olla",
+   "nombre": "Frijoles de la olla",
+   "tipo": "ambas",
+   "minutos": 30,
+   "ingredientes": ["Frijol negro: 250 g", "Cebolla blanca: 0.5 pza", "Ajo: 2 dientes", "Epazote", "Queso fresco: 80 g", "Tortillas de maíz", "Sal"],
+   "pasos": "Cuece los frijoles remojados con cebolla y ajo en olla exprés 30 min. Añade sal y epazote y hierve 5 min. Sirve en su caldo con queso y tortillas."
+  },
+  {
+   "id": "arroz-blanco-con-platano-macho",
+   "nombre": "Arroz blanco con plátano macho",
+   "tipo": "ambas",
+   "minutos": 20,
+   "ingredientes": ["Arroz: 200 g", "Cebolla blanca: 0.25 pza", "Ajo: 1 diente", "Chícharos y zanahorias: 1 lata", "Plátano macho: 1 pza", "Aceite vegetal", "Sal"],
+   "pasos": "Fríe el arroz con cebolla y ajo sin dorar. Añade 500 ml de agua con sal y las verduras y cuece tapado 18 min. Sirve con plátano macho frito."
+  },
+  {
+   "id": "sopa-de-verduras",
+   "nombre": "Sopa de verduras",
+   "tipo": "ambas",
+   "minutos": 30,
+   "ingredientes": ["Papa: 2 pza", "Zanahoria: 2 pza", "Calabacita: 2 pza", "Chayote: 1 pza", "Ejotes: 100 g", "Jitomate: 2 pza", "Cebolla blanca: 0.5 pza", "Ajo: 1 diente", "Consomé de pollo en polvo: 1 cda", "Sal"],
+   "pasos": "Licúa jitomate, cebolla y ajo y fríelo. Añade 1 l de agua con consomé y las verduras en cubos y cuece 20 min."
+  },
+  {
+   "id": "crema-de-calabacita",
+   "nombre": "Crema de calabacita",
+   "tipo": "ambas",
+   "minutos": 25,
+   "ingredientes": ["Calabacita: 4 pza", "Papa: 1 pza", "Cebolla blanca: 0.5 pza", "Leche: 300 ml", "Mantequilla: 20 g", "Consomé de pollo en polvo: 1 cda", "Queso panela: 80 g", "Sal"],
+   "pasos": "Sofríe la cebolla en mantequilla, añade calabacita y papa en trozos y 400 ml de agua con consomé. Cuece 15 min, licúa con la leche y sirve con queso en cubos."
+  },
+  {
+   "id": "crema-de-champinones",
+   "nombre": "Crema de champiñones",
+   "tipo": "ambas",
+   "minutos": 25,
+   "ingredientes": ["Champiñones: 300 g", "Cebolla blanca: 0.5 pza", "Ajo: 1 diente", "Leche: 500 ml", "Mantequilla: 30 g", "Harina de trigo: 1 cda", "Consomé de pollo en polvo: 1 cda", "Sal"],
+   "pasos": "Saltea champiñones, cebolla y ajo en mantequilla. Añade la harina, la leche y el consomé, cuece 10 min y licúa la mitad."
+  },
+  {
+   "id": "ensalada-de-nopales",
+   "nombre": "Ensalada de nopales",
+   "tipo": "ambas",
+   "minutos": 20,
+   "ingredientes": ["Nopales: 400 g", "Jitomate: 2 pza", "Cebolla blanca: 0.5 pza", "Cilantro", "Chile serrano: 1 pza", "Queso fresco: 100 g", "Orégano", "Limones", "Aceite de oliva", "Sal"],
+   "pasos": "Cuece los nopales en tiras 10 min y enjuágalos. Mezcla con jitomate, cebolla, chile y cilantro picados, limón, aceite, orégano y sal. Sirve con queso."
+  },
+  {
+   "id": "esquites",
+   "nombre": "Esquites",
+   "tipo": "ambas",
+   "minutos": 15,
+   "ingredientes": ["Elote en lata: 2 lata", "Mantequilla: 20 g", "Epazote", "Chile serrano: 1 pza", "Mayonesa: 3 cda", "Queso cotija: 60 g", "Limones", "Chile en polvo", "Sal"],
+   "pasos": "Saltea el elote en mantequilla con chile picado, epazote y sal 5 min. Sirve en vasos con mayonesa, queso, limón y chile en polvo."
+  },
+  {
+   "id": "calabacitas-rellenas-de-queso",
+   "nombre": "Calabacitas rellenas de queso",
+   "tipo": "ambas",
+   "minutos": 25,
+   "ingredientes": ["Calabacita: 4 pza", "Queso panela: 150 g", "Elote en lata: 1 lata", "Jitomate: 1 pza", "Cebolla blanca: 0.25 pza", "Queso Chihuahua: 80 g", "Sal"],
+   "pasos": "Parte las calabacitas a lo largo, vacíalas y pica la pulpa. Sofríela con cebolla, jitomate y elote, mezcla con panela y rellena. Cubre con queso y hornea 15 min a 200 °C."
+  },
+  {
+   "id": "ensalada-de-pollo",
+   "nombre": "Ensalada de pollo",
+   "tipo": "ambas",
+   "minutos": 25,
+   "ingredientes": ["Pechuga de pollo: 300 g", "Papa: 2 pza", "Zanahoria: 1 pza", "Chícharos y zanahorias: 1 lata", "Mayonesa: 4 cda", "Lechuga", "Tostadas", "Sal"],
+   "pasos": "Cuece y deshebra el pollo. Cuece papa y zanahoria en cubos. Mezcla todo con las verduras y la mayonesa. Sirve sobre lechuga o en tostadas."
+  },
+  {
+   "id": "salpicon-de-pollo",
+   "nombre": "Salpicón de pollo",
+   "tipo": "ambas",
+   "minutos": 20,
+   "ingredientes": ["Pechuga de pollo: 300 g", "Jitomate: 2 pza", "Cebolla morada: 0.5 pza", "Chiles jalapeños en escabeche: 2 pza", "Aguacate: 1 pza", "Lechuga", "Limones", "Tostadas", "Sal"],
+   "pasos": "Cuece y deshebra el pollo. Mézclalo con jitomate, cebolla y jalapeño picados, lechuga y limón. Sirve en tostadas con aguacate."
+  },
+  {
+   "id": "arroz-a-la-tumbada-sencillo",
+   "nombre": "Arroz a la tumbada sencillo",
+   "tipo": "ambas",
+   "minutos": 30,
+   "ingredientes": ["Arroz: 200 g", "Camarón: 250 g", "Filete de pescado blanco: 200 g", "Jitomate: 3 pza", "Cebolla blanca: 0.5 pza", "Ajo: 2 dientes", "Chile jalapeño: 1 pza", "Epazote", "Consomé de pollo en polvo: 1 cda", "Aceite vegetal", "Sal"],
+   "pasos": "Fríe el arroz, añade jitomate, cebolla y ajo licuados y 800 ml de agua con consomé. Cuece 15 min, agrega mariscos, chile y epazote y cuece 5 min más. Debe quedar caldoso."
+  },
+  {
+   "id": "chiles-poblanos-rellenos-de-picadillo",
+   "nombre": "Chiles poblanos rellenos de picadillo",
+   "tipo": "ambas",
+   "minutos": 30,
+   "ingredientes": ["Chile poblano: 4 pza", "Carne molida de res: 300 g", "Papa: 1 pza", "Zanahoria: 1 pza", "Jitomate: 3 pza", "Cebolla blanca: 0.5 pza", "Ajo: 1 diente", "Crema", "Queso fresco: 60 g", "Sal"],
+   "pasos": "Asa y pela los chiles. Prepara un picadillo con la carne, papa, zanahoria, jitomate, cebolla y ajo. Rellena los chiles y sírvelos con crema y queso."
+  },
+  {
+   "id": "pollo-a-la-naranja-con-achiote",
+   "nombre": "Pollo a la naranja con achiote",
+   "tipo": "ambas",
+   "minutos": 30,
+   "ingredientes": ["Pechuga de pollo: 2 pza", "Naranja: 2 pza", "Achiote: 20 g", "Ajo: 1 diente", "Cebolla morada: 0.5 pza", "Arroz", "Aceite vegetal", "Sal"],
+   "pasos": "Deshaz el achiote en el jugo de naranja con ajo y sal y marina el pollo 15 min. Cocínalo a la plancha con la marinada. Sirve con arroz y cebolla morada."
+  },
+  {
+   "id": "quesadillas-de-flor-de-calabaza",
+   "nombre": "Quesadillas de flor de calabaza",
+   "tipo": "cena",
+   "minutos": 15,
+   "ingredientes": ["Tortillas de maíz: 8 pza", "Flor de calabaza: 1 manojo", "Queso Oaxaca: 200 g", "Cebolla blanca: 0.25 pza", "Chile serrano: 1 pza", "Epazote", "Salsa verde", "Sal"],
+   "pasos": "Saltea la flor de calabaza picada con cebolla, chile y epazote. Rellena las tortillas con queso deshebrado y la flor y cuécelas en el comal hasta que se derrita el queso."
+  },
+  {
+   "id": "quesadillas-de-champinones",
+   "nombre": "Quesadillas de champiñones",
+   "tipo": "cena",
+   "minutos": 15,
+   "ingredientes": ["Tortillas de maíz: 8 pza", "Champiñones: 250 g", "Queso Oaxaca: 200 g", "Ajo: 1 diente", "Epazote", "Chile serrano: 1 pza", "Salsa roja", "Sal"],
+   "pasos": "Saltea los champiñones rebanados con ajo, chile y epazote. Rellena las tortillas con queso y champiñones y dóralas en el comal."
+  },
+  {
+   "id": "quesadillas-de-queso",
+   "nombre": "Quesadillas de queso",
+   "tipo": "cena",
+   "minutos": 10,
+   "ingredientes": ["Tortillas de maíz: 8 pza", "Queso Oaxaca: 200 g", "Aguacate: 1 pza", "Salsa verde"],
+   "pasos": "Rellena las tortillas con el queso deshebrado y cuécelas en el comal hasta que se derrita. Sirve con aguacate y salsa."
+  },
+  {
+   "id": "molletes",
+   "nombre": "Molletes",
+   "tipo": "cena",
+   "minutos": 15,
+   "ingredientes": ["Bolillo: 2 pza", "Frijoles refritos: 1 lata", "Queso Chihuahua: 150 g", "Jitomate: 2 pza", "Cebolla blanca: 0.25 pza", "Cilantro", "Chile serrano: 1 pza", "Limones", "Sal"],
+   "pasos": "Parte los bolillos, úntalos con frijoles, cúbrelos de queso y gratínalos 8 min. Sirve con pico de gallo de jitomate, cebolla, chile, cilantro y limón."
+  },
+  {
+   "id": "huevos-a-la-mexicana",
+   "nombre": "Huevos a la mexicana",
+   "tipo": "cena",
+   "minutos": 15,
+   "ingredientes": ["Huevo: 4 pza", "Jitomate: 2 pza", "Cebolla blanca: 0.25 pza", "Chile serrano: 1 pza", "Frijoles refritos: 1 lata", "Tortillas de maíz", "Aceite vegetal", "Sal"],
+   "pasos": "Sofríe cebolla, chile y jitomate picados. Añade los huevos batidos y revuelve hasta que cuajen. Sirve con frijoles y tortillas."
+  },
+  {
+   "id": "huevos-rancheros",
+   "nombre": "Huevos rancheros",
+   "tipo": "cena",
+   "minutos": 20,
+   "ingredientes": ["Huevo: 4 pza", "Tortillas de maíz: 4 pza", "Jitomate: 3 pza", "Chile serrano: 1 pza", "Cebolla blanca: 0.25 pza", "Ajo: 1 diente", "Frijoles refritos: 1 lata", "Aceite vegetal", "Sal"],
+   "pasos": "Fríe un poco las tortillas y pon encima un huevo estrellado. Baña con salsa de jitomate, chile, cebolla y ajo asados y licuados. Sirve con frijoles."
+  },
+  {
+   "id": "huevos-divorciados",
+   "nombre": "Huevos divorciados",
+   "tipo": "cena",
+   "minutos": 20,
+   "ingredientes": ["Huevo: 4 pza", "Tortillas de maíz: 4 pza", "Salsa verde: 150 ml", "Salsa roja: 150 ml", "Frijoles refritos: 1 lata", "Queso fresco: 60 g", "Aceite vegetal", "Sal"],
+   "pasos": "Fríe un poco las tortillas y pon dos huevos estrellados sobre cada una. Baña uno con salsa verde y otro con roja y sepáralos con frijoles. Termina con queso."
+  },
+  {
+   "id": "huevos-con-chorizo",
+   "nombre": "Huevos con chorizo",
+   "tipo": "cena",
+   "minutos": 15,
+   "ingredientes": ["Huevo: 4 pza", "Chorizo: 150 g", "Frijoles refritos: 1 lata", "Tortillas de maíz", "Salsa verde"],
+   "pasos": "Fríe el chorizo desmoronado, añade los huevos batidos y revuelve hasta que cuajen. Sirve con frijoles, tortillas y salsa."
+  },
+  {
+   "id": "huevos-con-nopales",
+   "nombre": "Huevos con nopales",
+   "tipo": "cena",
+   "minutos": 20,
+   "ingredientes": ["Huevo: 4 pza", "Nopales: 250 g", "Jitomate: 1 pza", "Cebolla blanca: 0.25 pza", "Chile serrano: 1 pza", "Tortillas de maíz", "Aceite vegetal", "Sal"],
+   "pasos": "Cuece los nopales en tiras y escúrrelos. Sofríe cebolla, chile y jitomate, añade los nopales y los huevos batidos y revuelve."
+  },
+  {
+   "id": "chilaquiles-verdes",
+   "nombre": "Chilaquiles verdes",
+   "tipo": "cena",
+   "minutos": 20,
+   "ingredientes": ["Totopos: 200 g", "Tomate verde: 400 g", "Chile serrano: 2 pza", "Ajo: 1 diente", "Cebolla blanca: 0.5 pza", "Crema", "Queso fresco: 80 g", "Huevo: 2 pza", "Sal"],
+   "pasos": "Licúa tomates y chiles cocidos con ajo y cebolla y hierve la salsa 5 min. Añade los totopos y mezcla. Sirve al momento con crema, queso, cebolla y huevo estrellado."
+  },
+  {
+   "id": "chilaquiles-rojos",
+   "nombre": "Chilaquiles rojos",
+   "tipo": "cena",
+   "minutos": 20,
+   "ingredientes": ["Totopos: 200 g", "Jitomate: 3 pza", "Chile guajillo: 3 pza", "Ajo: 1 diente", "Cebolla blanca: 0.5 pza", "Crema", "Queso fresco: 80 g", "Pechuga de pollo: 200 g", "Sal"],
+   "pasos": "Licúa jitomate, chiles remojados, ajo y cebolla y hierve la salsa 5 min. Añade los totopos y mezcla. Sirve con pollo deshebrado, crema, queso y cebolla."
+  },
+  {
+   "id": "tacos-dorados-de-papa",
+   "nombre": "Tacos dorados de papa",
+   "tipo": "cena",
+   "minutos": 30,
+   "ingredientes": ["Papa: 3 pza", "Tortillas de maíz: 12 pza", "Lechuga", "Crema", "Queso fresco: 80 g", "Salsa roja", "Aceite vegetal", "Sal"],
+   "pasos": "Cuece las papas, hazlas puré con sal y rellena las tortillas. Dóblalas o enróllalas, sujétalas con un palillo y fríelas. Sirve con lechuga, crema, queso y salsa."
+  },
+  {
+   "id": "tacos-de-frijol-con-queso",
+   "nombre": "Tacos de frijol con queso",
+   "tipo": "cena",
+   "minutos": 15,
+   "ingredientes": ["Tortillas de maíz: 8 pza", "Frijoles refritos: 1 lata", "Queso fresco: 100 g", "Aguacate: 1 pza", "Salsa verde"],
+   "pasos": "Calienta los frijoles y las tortillas. Rellena con frijoles, queso desmoronado, aguacate y salsa."
+  },
+  {
+   "id": "sincronizadas",
+   "nombre": "Sincronizadas",
+   "tipo": "cena",
+   "minutos": 15,
+   "ingredientes": ["Tortillas de harina: 4 pza", "Jamón: 4 rebanadas", "Queso Chihuahua: 150 g", "Aguacate: 1 pza", "Salsa roja"],
+   "pasos": "Pon jamón y queso entre dos tortillas y dóralas en el comal por ambos lados. Corta en triángulos y sirve con guacamole o salsa."
+  },
+  {
+   "id": "tostadas-de-frijol-con-queso",
+   "nombre": "Tostadas de frijol con queso",
+   "tipo": "cena",
+   "minutos": 15,
+   "ingredientes": ["Tostadas: 6 pza", "Frijoles refritos: 1 lata", "Lechuga", "Queso fresco: 100 g", "Crema", "Jitomate: 1 pza", "Salsa verde"],
+   "pasos": "Unta las tostadas con frijoles calientes y cúbrelas de lechuga, jitomate, queso, crema y salsa."
+  },
+  {
+   "id": "tostadas-de-atun",
+   "nombre": "Tostadas de atún",
+   "tipo": "cena",
+   "minutos": 15,
+   "ingredientes": ["Tostadas: 6 pza", "Atún en lata: 2 lata", "Mayonesa: 2 cda", "Chiles chipotles adobados: 1 pza", "Cebolla morada: 0.25 pza", "Pepino: 1 pza", "Aguacate: 1 pza", "Limones"],
+   "pasos": "Mezcla el atún escurrido con mayonesa, chipotle picado, cebolla y limón. Sirve en tostadas con pepino y aguacate."
+  },
+  {
+   "id": "ensalada-de-atun",
+   "nombre": "Ensalada de atún",
+   "tipo": "cena",
+   "minutos": 15,
+   "ingredientes": ["Atún en lata: 2 lata", "Elote en lata: 1 lata", "Jitomate: 2 pza", "Lechuga", "Pepino: 1 pza", "Mayonesa: 2 cda", "Limones", "Galletas saladas", "Sal"],
+   "pasos": "Mezcla el atún con elote, jitomate y pepino picados, lechuga, mayonesa y limón. Sirve con galletas."
+  },
+  {
+   "id": "tacos-de-pescado",
+   "nombre": "Tacos de pescado",
+   "tipo": "cena",
+   "minutos": 25,
+   "ingredientes": ["Filete de tilapia: 300 g", "Harina de trigo: 60 g", "Huevo: 1 pza", "Tortillas de maíz: 8 pza", "Col: 0.25 pza", "Mayonesa: 2 cda", "Crema: 2 cda", "Limones", "Chile serrano: 1 pza", "Aceite vegetal", "Sal"],
+   "pasos": "Corta el pescado en tiras, pásalo por un capeado de harina, huevo y agua y fríelo. Sirve en tortillas con col fileteada, aderezo de mayonesa y crema, chile y limón."
+  },
+  {
+   "id": "tacos-de-camaron",
+   "nombre": "Tacos de camarón",
+   "tipo": "cena",
+   "minutos": 20,
+   "ingredientes": ["Camarón: 300 g", "Tortillas de maíz: 8 pza", "Ajo: 2 dientes", "Chiles chipotles adobados: 1 pza", "Col: 0.25 pza", "Aguacate: 1 pza", "Limones", "Mantequilla: 20 g", "Sal"],
+   "pasos": "Saltea los camarones en mantequilla con ajo y chipotle picados. Sirve en tortillas con col, aguacate y limón."
+  },
+  {
+   "id": "tacos-de-rajas-con-crema",
+   "nombre": "Tacos de rajas con crema",
+   "tipo": "cena",
+   "minutos": 20,
+   "ingredientes": ["Chile poblano: 4 pza", "Cebolla blanca: 1 pza", "Elote en lata: 1 lata", "Crema: 150 ml", "Queso Oaxaca: 100 g", "Tortillas de maíz: 8 pza", "Aceite vegetal", "Sal"],
+   "pasos": "Asa, pela y corta los chiles en rajas. Sofríe la cebolla, añade rajas y elote y luego la crema y el queso. Sirve en tacos."
+  },
+  {
+   "id": "burritos-de-frijol-y-queso",
+   "nombre": "Burritos de frijol y queso",
+   "tipo": "cena",
+   "minutos": 15,
+   "ingredientes": ["Tortillas de harina: 4 pza", "Frijoles refritos: 1 lata", "Queso Chihuahua: 150 g", "Arroz: 100 g", "Salsa roja", "Aguacate: 1 pza"],
+   "pasos": "Calienta las tortillas, rellénalas de frijoles, arroz cocido y queso y enróllalas. Dóralas en el comal y sirve con salsa y aguacate."
+  },
+  {
+   "id": "tortas-de-jamon",
+   "nombre": "Tortas de jamón",
+   "tipo": "cena",
+   "minutos": 10,
+   "ingredientes": ["Telera: 2 pza", "Jamón: 6 rebanadas", "Queso panela: 100 g", "Aguacate: 1 pza", "Jitomate: 1 pza", "Cebolla blanca: 0.25 pza", "Chiles jalapeños en escabeche: 2 pza", "Mayonesa", "Frijoles refritos"],
+   "pasos": "Parte y dora las teleras. Unta frijoles y mayonesa y rellena con jamón, queso, aguacate, jitomate, cebolla y jalapeños."
+  },
+  {
+   "id": "hot-cakes",
+   "nombre": "Hot cakes",
+   "tipo": "cena",
+   "minutos": 15,
+   "ingredientes": ["Hot cakes harina: 250 g", "Leche: 250 ml", "Huevo: 1 pza", "Mantequilla: 30 g", "Miel", "Fresas"],
+   "pasos": "Bate la harina con leche, huevo y mantequilla derretida. Cuece porciones en un sartén engrasado hasta que salgan burbujas, voltea y dora. Sirve con miel y fresas."
+  },
+  {
+   "id": "pan-tostado-con-frijoles-y-huevo",
+   "nombre": "Pan tostado con frijoles y huevo",
+   "tipo": "cena",
+   "minutos": 10,
+   "ingredientes": ["Pan de caja: 4 rebanadas", "Frijoles refritos: 1 lata", "Huevo: 2 pza", "Aguacate: 1 pza", "Salsa verde", "Sal"],
+   "pasos": "Tuesta el pan, úntalo de frijoles y cúbrelo con huevo estrellado, aguacate y salsa."
+  },
+  {
+   "id": "omelette-de-espinacas-y-queso",
+   "nombre": "Omelette de espinacas y queso",
+   "tipo": "cena",
+   "minutos": 10,
+   "ingredientes": ["Huevo: 4 pza", "Espinaca: 100 g", "Queso panela: 80 g", "Jitomate: 1 pza", "Mantequilla: 15 g", "Sal"],
+   "pasos": "Saltea la espinaca. Bate los huevos con sal, cuájalos en mantequilla y rellena con espinaca, queso y jitomate picado."
+  },
+  {
+   "id": "tacos-de-huevo-con-salsa",
+   "nombre": "Tacos de huevo con salsa",
+   "tipo": "cena",
+   "minutos": 15,
+   "ingredientes": ["Huevo: 4 pza", "Tortillas de maíz: 8 pza", "Salsa verde: 150 ml", "Queso fresco: 60 g", "Aceite vegetal", "Sal"],
+   "pasos": "Haz los huevos revueltos con sal y sírvelos en tortillas calientes con salsa verde y queso."
+  },
+  {
+   "id": "papas-con-chorizo",
+   "nombre": "Papas con chorizo",
+   "tipo": "cena",
+   "minutos": 20,
+   "ingredientes": ["Papa: 3 pza", "Chorizo: 150 g", "Cebolla blanca: 0.25 pza", "Tortillas de maíz", "Salsa verde", "Sal"],
+   "pasos": "Cuece las papas en cubos. Fríe el chorizo con la cebolla y añade las papas hasta que se doren. Sirve en tacos con salsa."
+  },
+  {
+   "id": "frijoles-puercos",
+   "nombre": "Frijoles puercos",
+   "tipo": "cena",
+   "minutos": 30,
+   "ingredientes": ["Frijoles refritos: 2 lata", "Chorizo: 100 g", "Tocino: 60 g", "Chiles jalapeños en escabeche: 2 pza", "Queso Chihuahua: 80 g", "Totopos"],
+   "pasos": "Fríe el tocino y el chorizo, añade los frijoles y los jalapeños y cuece 10 min removiendo. Cubre con queso y sirve con totopos."
+  },
+  {
+   "id": "tacos-de-nopales-con-queso",
+   "nombre": "Tacos de nopales con queso",
+   "tipo": "cena",
+   "minutos": 15,
+   "ingredientes": ["Nopales: 300 g", "Queso panela: 150 g", "Cebolla blanca: 0.25 pza", "Tortillas de maíz: 8 pza", "Salsa roja", "Sal"],
+   "pasos": "Asa los nopales enteros y el queso en rebanadas en el comal. Córtalos en tiras y sirve en tortillas con cebolla y salsa."
+  },
+  {
+   "id": "aguachile-de-camaron",
+   "nombre": "Aguachile de camarón",
+   "tipo": "cena",
+   "minutos": 20,
+   "ingredientes": ["Camarón: 300 g", "Limones: 8 pza", "Chile serrano: 3 pza", "Cilantro: 1 manojo", "Pepino: 1 pza", "Cebolla morada: 0.5 pza", "Tostadas", "Sal"],
+   "pasos": "Abre los camarones en mariposa. Licúa el jugo de limón con chiles, cilantro y sal y báñalos 10 min. Sirve con pepino y cebolla en rodajas y tostadas."
+  },
+  {
+   "id": "elotes-asados",
+   "nombre": "Elotes asados",
+   "tipo": "cena",
+   "minutos": 15,
+   "ingredientes": ["Elote: 4 pza", "Mayonesa: 4 cda", "Queso cotija: 60 g", "Chile en polvo", "Limones"],
+   "pasos": "Asa los elotes en el comal o la parrilla girándolos 15 min. Úntalos de mayonesa, cúbrelos de queso y espolvorea chile y limón."
+  },
+  {
+   "id": "taquitos-de-requeson",
+   "nombre": "Taquitos de requesón",
+   "tipo": "cena",
+   "minutos": 25,
+   "ingredientes": ["Requesón: 200 g", "Tortillas de maíz: 10 pza", "Epazote", "Chile serrano: 1 pza", "Lechuga", "Crema", "Salsa verde", "Aceite vegetal", "Sal"],
+   "pasos": "Mezcla el requesón con epazote y chile picados y sal. Rellena las tortillas, enróllalas y fríelas. Sirve con lechuga, crema y salsa."
+  },
+  {
+   "id": "sandwich-de-pollo",
+   "nombre": "Sándwich de pollo",
+   "tipo": "cena",
+   "minutos": 15,
+   "ingredientes": ["Pan de caja: 4 rebanadas", "Pechuga de pollo: 200 g", "Mayonesa: 2 cda", "Lechuga", "Jitomate: 1 pza", "Aguacate: 1 pza", "Chiles jalapeños en escabeche: 2 pza"],
+   "pasos": "Cuece y deshebra el pollo y mézclalo con mayonesa. Arma los sándwiches con lechuga, jitomate, aguacate y jalapeños."
+  },
+  {
+   "id": "tostadas-de-pollo",
+   "nombre": "Tostadas de pollo",
+   "tipo": "cena",
+   "minutos": 20,
+   "ingredientes": ["Tostadas: 6 pza", "Pechuga de pollo: 250 g", "Frijoles refritos: 1 lata", "Lechuga", "Crema", "Queso fresco: 80 g", "Salsa verde", "Sal"],
+   "pasos": "Cuece y deshebra el pollo. Unta las tostadas de frijoles y cubre con pollo, lechuga, crema, queso y salsa."
+  },
+  {
+   "id": "gorditas-de-queso",
+   "nombre": "Gorditas de queso",
+   "tipo": "cena",
+   "minutos": 20,
+   "ingredientes": ["Masa de maíz: 300 g", "Queso fresco: 100 g", "Frijoles refritos: 1 lata", "Salsa verde", "Sal"],
+   "pasos": "Mezcla la masa con sal, forma bolitas y aplánalas gruesas. Cuécelas en el comal, ábrelas y rellénalas con frijoles, queso y salsa."
+  },
+  {
+   "id": "tacos-de-picadillo",
+   "nombre": "Tacos de picadillo",
+   "tipo": "cena",
+   "minutos": 25,
+   "ingredientes": ["Carne molida de res: 300 g", "Papa: 1 pza", "Jitomate: 2 pza", "Cebolla blanca: 0.25 pza", "Tortillas de maíz: 8 pza", "Salsa verde", "Aceite vegetal", "Sal"],
+   "pasos": "Dora la carne con cebolla, añade la papa en cubos chicos y el jitomate picado y cuece 12 min. Sirve en tacos con salsa."
+  },
+  {
+   "id": "quesadillas-de-tinga",
+   "nombre": "Quesadillas de tinga",
+   "tipo": "cena",
+   "minutos": 25,
+   "ingredientes": ["Tortillas de maíz: 8 pza", "Pechuga de pollo: 200 g", "Jitomate: 2 pza", "Chiles chipotles adobados: 1 pza", "Cebolla blanca: 0.5 pza", "Queso Oaxaca: 150 g", "Sal"],
+   "pasos": "Cuece y deshebra el pollo y guísalo con cebolla, jitomate y chipotle. Rellena las tortillas con tinga y queso y dóralas en el comal."
+  },
+  {
+   "id": "molletes-con-chorizo",
+   "nombre": "Molletes con chorizo",
+   "tipo": "cena",
+   "minutos": 15,
+   "ingredientes": ["Bolillo: 2 pza", "Frijoles refritos: 1 lata", "Chorizo: 100 g", "Queso Chihuahua: 120 g", "Salsa verde"],
+   "pasos": "Fríe el chorizo. Unta los bolillos de frijoles, añade chorizo y queso y gratínalos 8 min. Sirve con salsa."
+  },
+  {
+   "id": "tlacoyos-de-frijol",
+   "nombre": "Tlacoyos de frijol",
+   "tipo": "cena",
+   "minutos": 20,
+   "ingredientes": ["Masa de maíz: 300 g", "Frijoles refritos: 1 lata", "Nopales: 150 g", "Queso fresco: 80 g", "Cebolla blanca: 0.25 pza", "Salsa verde", "Sal"],
+   "pasos": "Rellena bolas de masa con frijoles y dales forma ovalada. Cuécelos en el comal. Cubre con nopales cocidos, queso, cebolla y salsa."
+  },
+  {
+   "id": "avena-con-leche-y-canela",
+   "nombre": "Avena con leche y canela",
+   "tipo": "cena",
+   "minutos": 10,
+   "ingredientes": ["Avena: 80 g", "Leche: 500 ml", "Canela: 1 rama", "Piloncillo: 30 g", "Plátano: 1 pza"],
+   "pasos": "Hierve la leche con canela y piloncillo, añade la avena y cuece 5 min removiendo. Sirve con plátano en rodajas."
+  },
+  {
+   "id": "licuado-de-platano-y-pan-dulce",
+   "nombre": "Licuado de plátano y pan dulce",
+   "tipo": "cena",
+   "minutos": 10,
+   "ingredientes": ["Leche: 500 ml", "Plátano: 2 pza", "Avena: 2 cda", "Canela", "Miel", "Conchas: 2 pza"],
+   "pasos": "Licúa la leche con plátano, avena, canela y miel. Sirve frío acompañado de pan dulce."
+  },
+  {
+   "id": "pozole-verde-de-pollo",
+   "nombre": "Pozole verde de pollo",
+   "tipo": "comida",
+   "minutos": 45,
+   "ingredientes": ["Pechuga de pollo: 400 g", "Maíz pozolero: 800 g", "Tomate verde: 300 g", "Pepitas de calabaza: 60 g", "Chile jalapeño: 2 pza", "Cilantro", "Epazote", "Ajo: 2 dientes", "Cebolla blanca: 1 pza", "Lechuga", "Rábanos", "Aguacate: 1 pza", "Sal"],
+   "pasos": "Cuece el pollo con cebolla y ajo. Licúa tomates cocidos, pepitas tostadas, chiles, cilantro y epazote con caldo y fríe la salsa. Añade caldo, maíz y pollo deshebrado y cuece 15 min. Sirve con lechuga, rábano y aguacate."
+  },
+  {
+   "id": "mole-de-olla",
+   "nombre": "Mole de olla",
+   "tipo": "comida",
+   "minutos": 60,
+   "ingredientes": ["Chambarete de res: 500 g", "Chile guajillo: 3 pza", "Chile ancho: 2 pza", "Elote: 2 pza", "Calabacita: 2 pza", "Ejotes: 100 g", "Papa: 2 pza", "Xoconostle: 2 pza", "Epazote", "Ajo: 2 dientes", "Cebolla blanca: 1 pza", "Limones", "Sal"],
+   "pasos": "Cuece la carne con cebolla y ajo 40 min. Licúa los chiles remojados con ajo, cuela y añade al caldo. Agrega elote, papa, ejotes, calabacita, xoconostle y epazote y cuece 15 min."
+  },
+  {
+   "id": "caldo-tlalpeno",
+   "nombre": "Caldo tlalpeño",
+   "tipo": "comida",
+   "minutos": 35,
+   "ingredientes": ["Pechuga de pollo: 300 g", "Garbanzos: 200 g", "Zanahoria: 2 pza", "Calabacita: 1 pza", "Chiles chipotles adobados: 2 pza", "Jitomate: 2 pza", "Epazote", "Aguacate: 1 pza", "Queso panela: 100 g", "Consomé de pollo en polvo: 1 cda", "Limones", "Sal"],
+   "pasos": "Cuece el pollo en 1.2 l de agua con consomé y deshébralo. Licúa jitomate y chipotle y añádelo al caldo con zanahoria, calabacita, garbanzos y epazote. Cuece 15 min y sirve con aguacate, queso y limón."
+  },
+  {
+   "id": "sopa-de-pescado",
+   "nombre": "Sopa de pescado",
+   "tipo": "comida",
+   "minutos": 30,
+   "ingredientes": ["Filete de pescado blanco: 400 g", "Jitomate: 3 pza", "Cebolla blanca: 0.5 pza", "Ajo: 2 dientes", "Zanahoria: 1 pza", "Papa: 1 pza", "Chile guajillo: 2 pza", "Cilantro", "Limones", "Sal"],
+   "pasos": "Licúa jitomate, chiles remojados, cebolla y ajo y fríe la salsa. Añade 1 l de agua, papa y zanahoria en cubos y cuece 12 min. Agrega el pescado en trozos 6 min. Sirve con cilantro y limón."
+  },
+  {
+   "id": "chicharron-en-salsa-verde",
+   "nombre": "Chicharrón en salsa verde",
+   "tipo": "comida",
+   "minutos": 30,
+   "ingredientes": ["Chicharrón: 150 g", "Tomate verde: 500 g", "Chile serrano: 2 pza", "Ajo: 1 diente", "Cebolla blanca: 0.5 pza", "Cilantro", "Frijol negro: 300 g", "Tortillas de maíz", "Sal"],
+   "pasos": "Licúa tomates y chiles cocidos con ajo, cebolla y cilantro y hierve la salsa 5 min. Añade el chicharrón en trozos y cuece hasta que se ablande. Sirve con frijoles y tortillas."
+  },
+  {
+   "id": "tacos-de-bistec",
+   "nombre": "Tacos de bistec",
+   "tipo": "comida",
+   "minutos": 25,
+   "ingredientes": ["Bistec de res: 400 g", "Cebolla blanca: 1 pza", "Tortillas de maíz: 10 pza", "Cilantro", "Limones", "Salsa verde", "Aceite vegetal", "Sal"],
+   "pasos": "Pica el bistec y fríelo a fuego alto con la mitad de la cebolla en rodajas. Sirve en tortillas con cebolla y cilantro picados, limón y salsa."
+  },
+  {
+   "id": "alambre-de-res",
+   "nombre": "Alambre de res",
+   "tipo": "comida",
+   "minutos": 25,
+   "ingredientes": ["Bistec de res: 400 g", "Tocino: 80 g", "Pimiento morrón: 1 pza", "Cebolla blanca: 1 pza", "Queso Oaxaca: 150 g", "Tortillas de harina: 6 pza", "Salsa roja", "Sal"],
+   "pasos": "Fríe el tocino picado, añade la carne en tiras, la cebolla y el pimiento y saltea 8 min. Cubre con queso, tapa hasta que se derrita y sirve en tortillas."
+  },
+  {
+   "id": "chile-colorado-de-res",
+   "nombre": "Chile colorado de res",
+   "tipo": "comida",
+   "minutos": 40,
+   "ingredientes": ["Falda de res: 500 g", "Chile ancho: 4 pza", "Chile guajillo: 2 pza", "Ajo: 2 dientes", "Comino", "Orégano", "Harina de trigo: 1 cda", "Frijol pinto: 300 g", "Tortillas de harina", "Sal"],
+   "pasos": "Dora la carne en cubos y espolvorea la harina. Licúa los chiles remojados con ajo, comino y orégano, cuela y añade con 300 ml de agua. Cuece 25 min. Sirve con frijoles y tortillas de harina."
+  },
+  {
+   "id": "pollo-con-rajas-y-crema",
+   "nombre": "Pollo con rajas y crema",
+   "tipo": "comida",
+   "minutos": 30,
+   "ingredientes": ["Pechuga de pollo: 2 pza", "Chile poblano: 3 pza", "Cebolla blanca: 1 pza", "Elote en lata: 1 lata", "Crema: 200 ml", "Queso Chihuahua: 80 g", "Arroz", "Sal"],
+   "pasos": "Asa y pela los chiles y córtalos en rajas. Dora el pollo en tiras, añade cebolla, rajas y elote, luego la crema y el queso y cuece 5 min. Sirve con arroz."
+  },
+  {
+   "id": "pechuga-a-la-plancha-con-nopales",
+   "nombre": "Pechuga a la plancha con nopales",
+   "tipo": "comida",
+   "minutos": 25,
+   "ingredientes": ["Pechuga de pollo: 2 pza", "Nopales: 4 pza", "Queso panela: 100 g", "Limones", "Frijol negro: 300 g", "Salsa verde", "Sal"],
+   "pasos": "Sazona y asa las pechugas en el comal. Asa los nopales enteros y el queso. Sirve con frijoles y salsa."
+  },
+  {
+   "id": "atun-a-la-mexicana",
+   "nombre": "Atún a la mexicana",
+   "tipo": "comida",
+   "minutos": 25,
+   "ingredientes": ["Atún en lata: 2 lata", "Jitomate: 2 pza", "Cebolla blanca: 0.5 pza", "Chile serrano: 1 pza", "Papa: 2 pza", "Tortillas de maíz", "Aceite vegetal", "Sal"],
+   "pasos": "Cuece la papa en cubos chicos. Sofríe cebolla, chile y jitomate picados, añade la papa y el atún escurrido y cuece 5 min. Sirve con tortillas."
+  },
+  {
+   "id": "sopa-de-flor-de-calabaza",
+   "nombre": "Sopa de flor de calabaza",
+   "tipo": "comida",
+   "minutos": 30,
+   "ingredientes": ["Flor de calabaza: 2 manojo", "Calabacita: 2 pza", "Elote en lata: 1 lata", "Cebolla blanca: 0.5 pza", "Ajo: 1 diente", "Epazote", "Consomé de pollo en polvo: 1 cda", "Queso panela: 80 g", "Sal"],
+   "pasos": "Sofríe cebolla y ajo, añade la calabacita en cubos, el elote y 1 l de agua con consomé y cuece 10 min. Agrega la flor de calabaza limpia y el epazote 5 min. Sirve con queso."
+  },
+  {
+   "id": "rajas-poblanas-con-papas",
+   "nombre": "Rajas poblanas con papas",
+   "tipo": "comida",
+   "minutos": 30,
+   "ingredientes": ["Chile poblano: 4 pza", "Papa: 3 pza", "Cebolla blanca: 1 pza", "Crema: 150 ml", "Queso fresco: 80 g", "Tortillas de maíz", "Aceite vegetal", "Sal"],
+   "pasos": "Asa, pela y corta los chiles en rajas. Cuece la papa en cubos. Sofríe la cebolla, añade rajas y papa y luego la crema. Sirve con queso y tortillas."
+  },
+  {
+   "id": "hongos-al-ajillo-con-chile-guajillo",
+   "nombre": "Hongos al ajillo con chile guajillo",
+   "tipo": "comida",
+   "minutos": 25,
+   "ingredientes": ["Champiñones: 400 g", "Ajo: 5 dientes", "Chile guajillo: 2 pza", "Mantequilla: 30 g", "Perejil", "Limones", "Arroz", "Sal"],
+   "pasos": "Corta el chile en aros y fríelo poco con el ajo laminado en mantequilla. Añade los champiñones y saltea 8 min. Termina con limón y perejil y sirve con arroz."
+  },
+  {
+   "id": "lentejas-con-chorizo",
+   "nombre": "Lentejas con chorizo",
+   "tipo": "comida",
+   "minutos": 30,
+   "ingredientes": ["Lentejas: 200 g", "Chorizo: 100 g", "Jitomate: 2 pza", "Cebolla blanca: 0.5 pza", "Ajo: 1 diente", "Plátano macho: 1 pza", "Sal"],
+   "pasos": "Cuece las lentejas 25 min. Fríe el chorizo con cebolla, ajo y jitomate picados y añádelo con el plátano macho en rodajas. Cuece 10 min más."
+  },
+  {
+   "id": "pambazos",
+   "nombre": "Pambazos",
+   "tipo": "comida",
+   "minutos": 35,
+   "ingredientes": ["Bolillo: 4 pza", "Chile guajillo: 4 pza", "Ajo: 1 diente", "Papa: 2 pza", "Chorizo: 150 g", "Lechuga", "Crema", "Queso fresco: 80 g", "Aceite vegetal", "Sal"],
+   "pasos": "Cuece la papa en cubos y fríela con el chorizo. Licúa los chiles remojados con ajo y sal. Abre los panes, báñalos por fuera con la salsa, rellénalos y dóralos en el sartén. Termina con lechuga, crema y queso."
+  },
+  {
+   "id": "tortas-ahogadas",
+   "nombre": "Tortas ahogadas",
+   "tipo": "comida",
+   "minutos": 30,
+   "ingredientes": ["Bolillo: 2 pza", "Lomo de cerdo: 300 g", "Frijoles refritos: 1 lata", "Jitomate: 4 pza", "Chile de árbol: 4 pza", "Ajo: 1 diente", "Cebolla morada: 0.5 pza", "Limones", "Vinagre blanco: 1 cda", "Sal"],
+   "pasos": "Cuece y deshebra la carne. Rellena los panes con frijoles y carne. Bañalos con salsa de jitomate y otra picante de chile de árbol con vinagre. Sirve con cebolla curtida en limón."
+  },
+  {
+   "id": "mixiotes-de-pollo",
+   "nombre": "Mixiotes de pollo",
+   "tipo": "comida",
+   "minutos": 40,
+   "ingredientes": ["Pierna y muslo de pollo: 600 g", "Chile guajillo: 3 pza", "Chile ancho: 1 pza", "Ajo: 2 dientes", "Vinagre blanco: 1 cda", "Comino", "Orégano", "Laurel", "Nopales: 200 g", "Papel aluminio", "Tortillas de maíz", "Sal"],
+   "pasos": "Licúa los chiles remojados con ajo, vinagre, comino y orégano. Marina el pollo con nopales en tiras y laurel. Envuelve en paquetes de aluminio y cuécelos al vapor 35 min."
+  },
+  {
+   "id": "ensalada-de-pollo-con-jicama-y-pepino",
+   "nombre": "Ensalada de pollo con jícama y pepino",
+   "tipo": "comida",
+   "minutos": 25,
+   "ingredientes": ["Pechuga de pollo: 300 g", "Jícama: 1 pza", "Pepino: 1 pza", "Mango: 1 pza", "Lechuga", "Limones", "Chile en polvo", "Aceite de oliva", "Sal"],
+   "pasos": "Asa y rebana el pollo. Corta jícama, pepino y mango en bastones. Mezcla con lechuga, limón, aceite, sal y chile en polvo."
+  },
+  {
+   "id": "chayotes-rellenos",
+   "nombre": "Chayotes rellenos",
+   "tipo": "comida",
+   "minutos": 40,
+   "ingredientes": ["Chayote: 2 pza", "Queso fresco: 100 g", "Crema: 80 ml", "Huevo: 1 pza", "Pan molido: 2 cda", "Queso Chihuahua: 60 g", "Sal"],
+   "pasos": "Cuece los chayotes partidos a la mitad 20 min, vacíalos y mezcla la pulpa con queso fresco, crema y huevo. Rellena, cubre con pan molido y queso y hornea 15 min a 200 °C."
+  },
+  {
+   "id": "gringas-al-pastor",
+   "nombre": "Gringas al pastor",
+   "tipo": "cena",
+   "minutos": 15,
+   "ingredientes": ["Tortillas de harina: 4 pza", "Carne al pastor: 250 g", "Queso Oaxaca: 150 g", "Piña: 2 rebanadas", "Cebolla blanca: 0.25 pza", "Cilantro", "Salsa roja"],
+   "pasos": "Dora la carne con la piña picada. Pon queso y carne entre dos tortillas de harina y dóralas en el comal. Sirve con cebolla, cilantro y salsa."
+  },
+  {
+   "id": "tacos-de-chorizo-con-papa",
+   "nombre": "Tacos de chorizo con papa",
+   "tipo": "cena",
+   "minutos": 15,
+   "ingredientes": ["Chorizo: 200 g", "Papa: 2 pza", "Tortillas de maíz: 8 pza", "Cebolla blanca: 0.25 pza", "Cilantro", "Salsa verde"],
+   "pasos": "Cuece la papa en cubos chicos y fríela con el chorizo hasta que dore. Sirve en tacos con cebolla, cilantro y salsa."
+  },
+  {
+   "id": "nachos-con-frijoles-y-queso",
+   "nombre": "Nachos con frijoles y queso",
+   "tipo": "cena",
+   "minutos": 20,
+   "ingredientes": ["Totopos: 200 g", "Frijoles refritos: 1 lata", "Queso Chihuahua: 150 g", "Chiles jalapeños en escabeche: 3 pza", "Jitomate: 1 pza", "Aguacate: 1 pza", "Crema"],
+   "pasos": "Extiende los totopos, cúbrelos con frijoles y queso y hornea 8 min. Añade jalapeños, jitomate picado, aguacate y crema."
+  },
+  {
+   "id": "ensalada-de-jicama-pepino-y-naranja",
+   "nombre": "Ensalada de jícama, pepino y naranja",
+   "tipo": "cena",
+   "minutos": 15,
+   "ingredientes": ["Jícama: 1 pza", "Pepino: 1 pza", "Naranja: 2 pza", "Limones", "Chile en polvo", "Cacahuates: 40 g", "Sal"],
+   "pasos": "Corta jícama y pepino en bastones y la naranja en gajos. Aliña con limón, sal y chile en polvo y espolvorea cacahuates."
+  },
+  {
+   "id": "sopa-de-elote-con-rajas",
+   "nombre": "Sopa de elote con rajas",
+   "tipo": "cena",
+   "minutos": 20,
+   "ingredientes": ["Elote en lata: 2 lata", "Chile poblano: 1 pza", "Cebolla blanca: 0.5 pza", "Leche: 300 ml", "Consomé de pollo en polvo: 1 cda", "Epazote", "Queso panela: 80 g", "Mantequilla: 20 g"],
+   "pasos": "Asa y pela el chile y córtalo en rajas. Sofríe la cebolla en mantequilla, añade elote, rajas, 600 ml de agua con consomé, la leche y el epazote. Cuece 10 min y sirve con queso."
+  },
+  {
+   "id": "tostadas-de-ceviche-de-atun",
+   "nombre": "Tostadas de ceviche de atún",
+   "tipo": "cena",
+   "minutos": 15,
+   "ingredientes": ["Tostadas: 6 pza", "Atún en lata: 2 lata", "Jitomate: 2 pza", "Cebolla morada: 0.25 pza", "Chile serrano: 1 pza", "Cilantro", "Limones: 3 pza", "Aguacate: 1 pza", "Salsa picante"],
+   "pasos": "Mezcla el atún escurrido con jitomate, cebolla, chile y cilantro picados y jugo de limón. Sirve en tostadas con aguacate y salsa picante."
+  },
+  {
+   "id": "tacos-de-coliflor-al-pastor",
+   "nombre": "Tacos de coliflor al pastor",
+   "tipo": "cena",
+   "minutos": 20,
+   "ingredientes": ["Coliflor: 0.5 pza", "Achiote: 20 g", "Chiles chipotles adobados: 1 pza", "Piña: 2 rebanadas", "Naranja: 1 pza", "Tortillas de maíz: 8 pza", "Cebolla blanca", "Cilantro", "Aceite vegetal", "Sal"],
+   "pasos": "Deshaz el achiote con jugo de naranja, chipotle y sal y mezcla con la coliflor en ramitos chicos. Dórala en el sartén con la piña. Sirve en tacos con cebolla y cilantro."
+  },
+  {
+   "id": "calabacitas-con-elote-y-crema",
+   "nombre": "Calabacitas con elote y crema",
+   "tipo": "cena",
+   "minutos": 15,
+   "ingredientes": ["Calabacita: 3 pza", "Elote en lata: 1 lata", "Crema: 120 ml", "Cebolla blanca: 0.25 pza", "Queso Oaxaca: 80 g", "Mantequilla: 15 g", "Tortillas de maíz", "Sal"],
+   "pasos": "Sofríe cebolla en mantequilla, añade la calabacita en cubos y el elote y cuece 8 min. Agrega crema y queso y sirve en tacos o con tortillas."
+  },
+  {
+   "id": "enfrijoladas-con-chorizo",
+   "nombre": "Enfrijoladas con chorizo",
+   "tipo": "cena",
+   "minutos": 20,
+   "ingredientes": ["Tortillas de maíz: 8 pza", "Frijoles refritos: 2 lata", "Chorizo: 100 g", "Leche: 100 ml", "Queso fresco: 80 g", "Crema", "Cebolla morada: 0.25 pza"],
+   "pasos": "Diluye los frijoles con la leche. Fríe el chorizo. Pasa las tortillas por los frijoles calientes, rellénalas de chorizo y dóblalas. Termina con crema, queso y cebolla."
+  },
+  {
+   "id": "quesadillas-de-papa-con-chorizo",
+   "nombre": "Quesadillas de papa con chorizo",
+   "tipo": "cena",
+   "minutos": 15,
+   "ingredientes": ["Tortillas de maíz: 8 pza", "Papa: 2 pza", "Chorizo: 100 g", "Queso Oaxaca: 120 g", "Salsa verde"],
+   "pasos": "Cuece la papa, hazla puré y mézclala con el chorizo frito. Rellena las tortillas con papa y queso y dóralas en el comal."
+  },
+  {
+   "id": "tacos-de-canasta-caseros",
+   "nombre": "Tacos de canasta caseros",
+   "tipo": "cena",
+   "minutos": 25,
+   "ingredientes": ["Tortillas de maíz: 12 pza", "Papa: 2 pza", "Frijoles refritos: 1 lata", "Chile guajillo: 2 pza", "Ajo: 1 diente", "Aceite vegetal", "Cebolla blanca", "Salsa verde", "Sal"],
+   "pasos": "Rellena la mitad de las tortillas con puré de papa y la otra con frijoles y dóblalas. Báñalas con aceite tibio con chile guajillo licuado con ajo y tápalas en un recipiente 15 min para que suden."
+  },
+  {
+   "id": "tortitas-de-atun",
+   "nombre": "Tortitas de atún",
+   "tipo": "ambas",
+   "minutos": 20,
+   "ingredientes": ["Atún en lata: 2 lata", "Huevo: 2 pza", "Pan molido: 4 cda", "Cebolla blanca: 0.25 pza", "Perejil", "Jitomate: 2 pza", "Lechuga", "Aceite vegetal", "Sal"],
+   "pasos": "Mezcla el atún con huevo, pan molido, cebolla y perejil picados. Forma tortitas y fríelas. Sirve con ensalada de lechuga y jitomate."
+  },
+  {
+   "id": "ensalada-de-lentejas-a-la-mexicana",
+   "nombre": "Ensalada de lentejas a la mexicana",
+   "tipo": "ambas",
+   "minutos": 25,
+   "ingredientes": ["Lentejas: 150 g", "Jitomate: 2 pza", "Cebolla morada: 0.25 pza", "Elote en lata: 1 lata", "Aguacate: 1 pza", "Cilantro", "Limones", "Chile serrano: 1 pza", "Aceite de oliva", "Sal"],
+   "pasos": "Cuece las lentejas 20 min y enfríalas. Mézclalas con jitomate, cebolla, chile y cilantro picados, elote, limón, aceite y sal. Sirve con aguacate."
+  },
+  {
+   "id": "arroz-verde-con-pollo",
+   "nombre": "Arroz verde con pollo",
+   "tipo": "ambas",
+   "minutos": 30,
+   "ingredientes": ["Arroz: 200 g", "Pechuga de pollo: 250 g", "Chile poblano: 1 pza", "Cilantro: 1 manojo", "Espinaca: 50 g", "Ajo: 1 diente", "Cebolla blanca: 0.25 pza", "Consomé de pollo en polvo: 1 cda", "Aceite vegetal", "Sal"],
+   "pasos": "Licúa el chile asado, cilantro, espinaca, ajo y cebolla con 500 ml de agua y consomé. Fríe el arroz, añade el licuado y el pollo en cubos y cuece tapado 20 min."
+  },
+  {
+   "id": "tacos-de-pollo-al-chipotle",
+   "nombre": "Tacos de pollo al chipotle",
+   "tipo": "ambas",
+   "minutos": 20,
+   "ingredientes": ["Pechuga de pollo: 300 g", "Chiles chipotles adobados: 2 pza", "Crema: 100 ml", "Cebolla blanca: 0.5 pza", "Tortillas de maíz: 8 pza", "Aguacate: 1 pza", "Sal"],
+   "pasos": "Corta el pollo en tiras y dóralo con la cebolla. Licúa la crema con chipotle y añádelo 5 min. Sirve en tacos con aguacate."
+  },
+  {
+   "id": "huevos-ahogados-en-salsa",
+   "nombre": "Huevos ahogados en salsa",
+   "tipo": "ambas",
+   "minutos": 25,
+   "ingredientes": ["Huevo: 4 pza", "Jitomate: 3 pza", "Tomate verde: 2 pza", "Chile serrano: 1 pza", "Cebolla blanca: 0.25 pza", "Ajo: 1 diente", "Cilantro", "Tortillas de maíz", "Sal"],
+   "pasos": "Licúa jitomates, tomates, chile, cebolla y ajo con 300 ml de agua y hierve la salsa 10 min. Rompe los huevos dentro, tapa y cuece 6 min. Sirve con cilantro y tortillas."
+  },
+  {
+   "id": "frijoles-con-nopales-y-queso",
+   "nombre": "Frijoles con nopales y queso",
+   "tipo": "ambas",
+   "minutos": 20,
+   "ingredientes": ["Frijol negro: 400 g", "Nopales: 200 g", "Cebolla blanca: 0.25 pza", "Chile serrano: 1 pza", "Epazote", "Queso fresco: 80 g", "Tortillas de maíz", "Sal"],
+   "pasos": "Cuece los nopales en tiras y escúrrelos. Sofríe cebolla y chile, añade los frijoles cocidos con su caldo, los nopales y el epazote y cuece 10 min. Sirve con queso."
+  }
+ ]
+}

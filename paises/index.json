@@ -11,6 +11,16 @@
       "id": "es-MX",
       "nombre": "México",
       "idioma": "Español (México)"
+    },
+    {
+      "id": "es-419",
+      "nombre": "Latinoamérica",
+      "idioma": "Español (Latinoamérica)"
+    },
+    {
+      "id": "es-US",
+      "nombre": "Estados Unidos",
+      "idioma": "Español (Estados Unidos)"
     }
   ]
 }

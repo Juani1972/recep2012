@@ -1,0 +1,2370 @@
+{
+ "formato": 1,
+ "version": 1,
+ "id": "en-US",
+ "pais": "US",
+ "idioma": "en-US",
+ "nombre": "United States",
+ "raciones_base": 2,
+ "aviso": "Allergens and diets are a guide, worked out from the ingredients. Always check the label of each product.",
+ "textos": {
+  "tab_menu": "Menu",
+  "tab_compra": "Groceries",
+  "tab_recetas": "Recipes",
+  "sync_aria": "Settings, sync and recipe book",
+  "sync_local": "Only on this phone",
+  "sync_busy": "Syncing…",
+  "sync_ok": "Synced {h}",
+  "sync_perm": "No permission: choose the file again",
+  "sync_nofile": "No Drive file",
+  "sync_err": "Couldn't sync",
+  "sync_connecting": "Connecting to Drive…",
+  "personas": "People",
+  "menos_personas": "Fewer people",
+  "mas_personas": "More people",
+  "rellenar": "Fill the gaps",
+  "vaciar_semana": "Clear week",
+  "pasar_menu": "Add the menu to the grocery list",
+  "dias": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+  "min": "{n} min",
+  "otra_receta": "Another recipe",
+  "elegir_receta": "+ Pick a recipe",
+  "cambiar_receta": "Change recipe",
+  "elige_receta": "Pick a recipe",
+  "para_comida": "For lunch",
+  "para_cena": "For dinner",
+  "personas_n_1": "{n} person",
+  "personas_n_n": "{n} people",
+  "lista1": "Main",
+  "lista2": "Other list",
+  "renombrar": "Rename",
+  "nombre_lista2": "Name of the second list",
+  "anadir_ph": "Add item (e.g. Milk, 1 gal)",
+  "dictar_aria": "Dictate items",
+  "anadir": "Add",
+  "pista_lista": "Tap an item to check it off · press and hold to change amount, icon or list",
+  "compartir_lista": "Share list",
+  "historial": "History",
+  "borrar_comprados": "Clear checked",
+  "vaciar_lista": "Clear list",
+  "todo_comprado": "All done!",
+  "lista_vacia": "The list is empty. Add items above or send this week's menu to the list.",
+  "lista2_vacia": "This list is for shopping apart from the main one (another store, an errand…). Add items above.",
+  "comprado_reciente": "Recently bought",
+  "catalogo_n": "Catalog ({n})",
+  "catalogo": "Catalog",
+  "catalogo_ayuda": "Tap to add to or remove from “{l}”",
+  "buscar_catalogo_ph": "Search the whole catalog",
+  "no_en_catalogo": "Not in the catalog.",
+  "anadir_x": "Add “{x}” to the list",
+  "hecho": "Done",
+  "sugerencias": "You might need",
+  "sugerencia_linea": "You buy it {f} · last time {h}",
+  "ahora_no": "Not now",
+  "ver_sugerencias": "See the {n} suggestions",
+  "historial_titulo": "Shopping history",
+  "historial_ayuda": "After you buy an item twice, the app works out how often you buy it and reminds you when it's time.",
+  "historial_vacio": "No purchases yet. They're recorded when you check items off the list.",
+  "toca": "Due",
+  "compras_1": "{n} purchase",
+  "compras_n": "{n} purchases",
+  "ultima": "last {h}",
+  "olvidar": "Forget",
+  "lo_compras": "You buy it {f}",
+  "freq_diario": "daily",
+  "freq_dias": "every ~{n} days",
+  "freq_semanas": "every ~{n} weeks",
+  "freq_meses": "every ~{n} months",
+  "hace_hoy": "today",
+  "hace_ayer": "yesterday",
+  "hace_dias": "{n} days ago",
+  "cantidad": "Amount",
+  "cantidad_ph": "E.g. 1 gal, 2 lb, 3",
+  "guardar_cantidad": "Save amount",
+  "pasar_a": "Move to “{l}”",
+  "cambiar_icono": "Change icon or aisle",
+  "quitar_lista": "Remove from list",
+  "ingredientes": "Ingredients",
+  "buscar_receta_ph": "Search recipe or ingredient",
+  "buscar_voz": "Voice search",
+  "buscar_ph": "Search…",
+  "f_todas": "All",
+  "f_comida": "Lunch",
+  "f_cena": "Dinner",
+  "f_rapidas": "Quick (≤ 20 min)",
+  "f_mias": "Mine and edited",
+  "tipo_C": "Lunch",
+  "tipo_N": "Dinner",
+  "tipo_A": "Lunch or dinner",
+  "nueva_receta": "+ New recipe",
+  "n_de_recetas": "{n} of {t}",
+  "cantidades_para_1": "amounts for {n} person",
+  "cantidades_para_n": "amounts for {n} people",
+  "anadir_lista": "Add to list",
+  "editar": "Edit",
+  "eliminar": "Delete",
+  "restaurar": "Restore original",
+  "ocultar": "Hide",
+  "sin_recetas": "No matching recipes.",
+  "mia": "Mine",
+  "editada": "Edited",
+  "dieta": "Diet",
+  "solo_recetas": "Only recipes:",
+  "cambiar": "Change",
+  "alergenos": "Allergens",
+  "sin_alergenos": "None of the major food allergens",
+  "aviso_alergenos": "A guide based on the ingredients; always check the labels.",
+  "buscar_ingrediente_ph": "Search ingredient",
+  "nuevo_ingrediente": "+ New ingredient",
+  "ingredientes_n_1": "{n} ingredient",
+  "ingredientes_n_n": "{n} ingredients",
+  "propio": "Custom",
+  "sin_resultados": "No results.",
+  "nuevo_ingrediente_t": "New ingredient",
+  "nuevo_ingrediente_ayuda": "It's saved in the app and you can use it in the list and in your recipes.",
+  "nombre": "Name",
+  "nombre_ing_ph": "E.g. Tofu",
+  "icono": "Icon",
+  "icono_ph": "Type or paste an emoji",
+  "seccion": "Store aisle",
+  "guardar": "Save",
+  "cancelar": "Cancel",
+  "cerrar": "Close",
+  "quitar": "Remove",
+  "volver_icono": "Back to the original icon",
+  "eliminar_ingrediente": "Delete ingredient",
+  "escribe_nombre": "Type the name",
+  "guardado_x": "“{x}” saved",
+  "ingrediente_actualizado": "Ingredient updated",
+  "editar_receta": "Edit recipe",
+  "nueva_receta_t": "New recipe",
+  "editar_base_ayuda": "Your version will be saved and will replace the original recipe in this app.",
+  "para": "For",
+  "minutos": "Minutes",
+  "raciones": "Servings",
+  "cantidades_raciones": "(amounts for those servings)",
+  "ingrediente": "Ingredient",
+  "cantidad_corta_ph": "1 lb",
+  "quitar_ingrediente": "Remove ingredient",
+  "mas_ingrediente": "+ Ingredient",
+  "preparacion": "Directions",
+  "guardar_receta": "Save recipe",
+  "pon_nombre": "Give the recipe a name",
+  "receta_existe": "There's already a recipe with that name",
+  "anade_ingrediente": "Add at least one ingredient",
+  "receta_guardada": "Recipe saved",
+  "receta_eliminada": "Recipe deleted",
+  "receta_restaurada": "Original recipe restored",
+  "receta_oculta": "Recipe hidden",
+  "ajustes": "Settings",
+  "sync_solo_android": "Google Drive sync works in the Android app. Here your data is only saved in this browser.",
+  "sync_archivo": "Your data is saved in the file {f}.",
+  "sincronizar_ahora": "Sync now",
+  "usar_otro_archivo": "Use another file",
+  "dejar_sync": "Stop syncing",
+  "sync_intro": "Right now your data is only on this phone. Save it to a file in your Google Drive to have it on other devices or share it.",
+  "crear_archivo": "Create file in Drive",
+  "abrir_archivo": "Open existing file",
+  "sync_selector_ayuda": "In the picker, choose “Drive” in the side menu and the folder where you want to save it.",
+  "compartir_titulo": "Share with someone else",
+  "compartir_pasos": ["In Google Drive, create a folder (for example “Cook”) and share it with that person as an editor.", "Create the file from the app inside that folder.", "The other person adds the folder to their drive (Organize › Add shortcut to Drive) and taps “Open existing file” in their app."],
+  "pais_recetario": "Country and recipe book",
+  "recetas_n_1": "{n} recipe",
+  "recetas_n_n": "{n} recipes",
+  "version_x": "version {v}",
+  "tuyas_n_1": "{n} yours or edited",
+  "tuyas_n_n": "{n} yours or edited",
+  "buscar_actualizacion": "Check for updates",
+  "exportar": "Export my recipes (JSON)",
+  "mostrar_ocultas": "Show {n} hidden",
+  "actualizado": "Recipe book updated",
+  "al_dia": "You already have the latest version",
+  "sin_conexion": "Offline: using the saved version",
+  "sin_direccion": "No update address set up",
+  "actualiza_app": "There's a new recipe book that needs an app update",
+  "archivo_error": "The downloaded file has an error; keeping the saved version",
+  "voz_prompt_lista": "Say the items, for example: milk, bread and two pounds of potatoes",
+  "voz_prompt_buscar": "What are you looking for?",
+  "voz_nada": "I didn't catch any items",
+  "anadido_x": "Added: {x}",
+  "voz_no": "This phone doesn't have speech recognition",
+  "voz_permiso": "No permission to use the microphone",
+  "huecos_1": "{n} gap filled",
+  "huecos_n": "{n} gaps filled",
+  "semana_completa": "The week is already full",
+  "primero_recetas": "First pick recipes for the week",
+  "productos_menu_1": "{n} item from the menu in the main list",
+  "productos_menu_n": "{n} items from the menu in the main list",
+  "ingredientes_sumados_1": "{n} ingredient added to the main list",
+  "ingredientes_sumados_n": "{n} ingredients added to the main list",
+  "seguro": "Sure? Tap again",
+  "pasado_a": "Moved to “{l}”",
+  "anadido_a": "{x} added to “{l}”",
+  "ya_en_lista": "Already on the list",
+  "sumado_a": "Added to {x}: {q}",
+  "nada_pendiente": "Nothing left to buy",
+  "lista_copiada": "List copied",
+  "no_compartir": "Couldn't share",
+  "no_copiar": "Couldn't copy",
+  "recetas_copiadas": "Recipes copied: paste them into the recipe book file",
+  "sin_permiso_archivo": "Android didn't give permission for that file",
+  "no_abrir_archivo": "Couldn't open the file",
+  "datos_unidos": "Data merged with {f}",
+  "nuestras_apps": "Our apps",
+  "nuestras_apps_sub": "Other apps made with the same care, on Google Play",
+  "compartir_app": "Share Cook",
+  "compartir_app_sub": "Recommend it to your friends and family",
+  "compartir_app_msg": "I use Cook to plan the week's meals and make the grocery list: no accounts, no ads, and it works offline. {url}",
+  "enlace_copiado": "Link copied",
+  "no_play": "Couldn't open Google Play.",
+  "ver_apps": "See our apps",
+  "promo_luego": "Not now",
+  "promo_nunca": "Don't show again",
+  "promo_ayuda_ajustes": "Open Settings (the button at the top right): in “Our apps” you'll find all our apps, and in “Share Cook” you can recommend it to your friends and family.",
+  "promo_ayuda_ajustes_compartir": "Open Settings (the button at the top right): in “Share Cook” you can recommend it to your friends and family.",
+  "f_favoritas": "★ Favorites",
+  "fav_marcar": "Mark as favorite",
+  "fav_quitar": "Remove from favorites",
+  "fav_marcada": "Added to favorites",
+  "fav_quitada": "Removed from favorites",
+  "sin_favoritas": "No favorites yet. Tap the ☆ next to a recipe to mark it.",
+  "anadir_menu": "Add to menu",
+  "elige_dia": "pick a day and lunch or dinner",
+  "libre": "Free",
+  "aqui": "Already here",
+  "anadida_menu": "Added to the menu: {d} · {m}",
+  "act_lista": "A new version of Cook has been downloaded.",
+  "act_reiniciar": "Restart"
+ },
+ "unidades": {
+  "por_defecto": "ea",
+  "quitar_plural": "s",
+  "sufijo_plural": "s",
+  "invariables": ["g", "ml", "lb", "oz", "tbsp", "tsp", "gal", "qt", "pt"],
+  "fracciones": ["lb", "cup", "tbsp", "tsp", "gal"],
+  "plurales": {
+   "bunch": "bunches",
+   "box": "boxes",
+   "loaf": "loaves",
+   "package": "packages"
+  },
+  "mostrar": {
+   "g": "g",
+   "ml": "ml",
+   "kg": "kg",
+   "l": "L",
+   "lb": "lb",
+   "oz": "oz",
+   "cup": "cup",
+   "tbsp": "tbsp",
+   "tsp": "tsp",
+   "gal": "gal",
+   "qt": "qt",
+   "pt": "pt"
+  },
+  "alias": {
+   "lb": ["lb", 1],
+   "lbs": ["lb", 1],
+   "pound": ["lb", 1],
+   "pounds": ["lb", 1],
+   "oz": ["lb", 0.0625],
+   "ounce": ["lb", 0.0625],
+   "ounces": ["lb", 0.0625],
+   "cup": ["cup", 1],
+   "cups": ["cup", 1],
+   "c": ["cup", 1],
+   "tbsp": ["tbsp", 1],
+   "tbs": ["tbsp", 1],
+   "tablespoon": ["tbsp", 1],
+   "tablespoons": ["tbsp", 1],
+   "tsp": ["tsp", 1],
+   "teaspoon": ["tsp", 1],
+   "teaspoons": ["tsp", 1],
+   "gal": ["gal", 1],
+   "gallon": ["gal", 1],
+   "gallons": ["gal", 1],
+   "qt": ["qt", 1],
+   "quart": ["qt", 1],
+   "quarts": ["qt", 1],
+   "pt": ["pt", 1],
+   "pint": ["pt", 1],
+   "pints": ["pt", 1],
+   "ea": ["ea", 1],
+   "each": ["ea", 1],
+   "pc": ["ea", 1],
+   "pcs": ["ea", 1],
+   "piece": ["ea", 1],
+   "pieces": ["ea", 1],
+   "unit": ["ea", 1],
+   "units": ["ea", 1],
+   "whole": ["ea", 1],
+   "dozen": ["ea", 12],
+   "dozens": ["ea", 12],
+   "bunch": ["bunch", 1],
+   "bunches": ["bunch", 1],
+   "box": ["box", 1],
+   "boxes": ["box", 1],
+   "loaf": ["loaf", 1],
+   "loaves": ["loaf", 1],
+   "kg": ["g", 1000],
+   "g": ["g", 1],
+   "gram": ["g", 1],
+   "grams": ["g", 1],
+   "l": ["ml", 1000],
+   "liter": ["ml", 1000],
+   "liters": ["ml", 1000],
+   "ml": ["ml", 1]
+  }
+ },
+ "voz": {
+  "idioma": "en-US",
+  "separadores": ["and"],
+  "de": ["of"],
+  "quitar_inicio": ["some", "a little", "a bit of", "a few"],
+  "numeros": {
+   "a": 1,
+   "an": 1,
+   "one": 1,
+   "two": 2,
+   "three": 3,
+   "four": 4,
+   "five": 5,
+   "six": 6,
+   "seven": 7,
+   "eight": 8,
+   "nine": 9,
+   "ten": 10,
+   "eleven": 11,
+   "twelve": 12,
+   "fifteen": 15,
+   "twenty": 20,
+   "half": 0.5,
+   "half a": 0.5
+  },
+  "unidades": {
+   "pound": "lb",
+   "pounds": "lb",
+   "lb": "lb",
+   "lbs": "lb",
+   "ounce": "oz",
+   "ounces": "oz",
+   "oz": "oz",
+   "half a pound": ["lb", 0.5],
+   "gallon": "gal",
+   "gallons": "gal",
+   "quart": "qt",
+   "quarts": "qt",
+   "pint": "pt",
+   "pints": "pt",
+   "dozen": ["ea", 12],
+   "can": "can",
+   "cans": "cans",
+   "bag": "bag",
+   "bags": "bags",
+   "box": "box",
+   "boxes": "boxes",
+   "bottle": "bottle",
+   "bottles": "bottles",
+   "jar": "jar",
+   "jars": "jars",
+   "pack": "pack",
+   "packs": "packs",
+   "package": "package",
+   "packages": "packages",
+   "loaf": "loaf",
+   "loaves": "loaves",
+   "bunch": "bunch",
+   "bunches": "bunches",
+   "carton": "carton",
+   "cartons": "cartons",
+   "roll": "roll",
+   "rolls": "rolls",
+   "head": "head",
+   "heads": "heads"
+  }
+ },
+ "alergenos": {
+  "lacteos": {
+   "nombre": "Milk",
+   "incluye": ["milk", "cheese", "butter", "cream", "yogurt", "half-and-half", "buttermilk", "parmesan", "mozzarella", "cheddar", "provolone", "ricotta", "feta", "monterey jack", "pepper jack", "whey", "ranch", "alfredo", "queso", "biscuit", "pancake mix", "cornbread mix", "thousand island", "pierogi", "croissant"],
+   "excluye": ["coconut milk", "almond milk", "oat milk", "soy milk", "peanut butter", "butternut", "butter beans", "cream of tartar", "dairy-free", "non-dairy", "ice cream cone", "peanut butter"]
+  },
+  "huevo": {
+   "nombre": "Eggs",
+   "incluye": ["egg", "mayo", "caesar dressing", "meringue", "pancake mix", "cornbread mix", "thousand island", "tartar sauce"],
+   "excluye": ["eggplant"]
+  },
+  "pescado": {
+   "nombre": "Fish",
+   "incluye": ["salmon", "tuna", "cod", "tilapia", "halibut", "catfish", "trout", "sardine", "anchov", "mahi", "haddock", "pollock", "snapper", "flounder", "swordfish", "fish", "worcestershire", "caesar dressing"],
+   "excluye": ["shellfish"]
+  },
+  "crustaceos": {
+   "nombre": "Shellfish",
+   "incluye": ["shrimp", "prawn", "crab", "lobster", "crawfish", "crayfish", "scallop", "clam", "mussel", "oyster", "shellfish"],
+   "excluye": ["oyster crackers", "crab apple"]
+  },
+  "frutos_cascara": {
+   "nombre": "Tree nuts",
+   "incluye": ["almond", "walnut", "pecan", "cashew", "pistachio", "hazelnut", "macadamia", "pine nut", "mixed nuts", "trail mix", "nutella", "pesto"],
+   "excluye": ["nutmeg"]
+  },
+  "cacahuete": {
+   "nombre": "Peanuts",
+   "incluye": ["peanut", "mixed nuts", "trail mix"],
+   "excluye": []
+  },
+  "gluten": {
+   "nombre": "Wheat",
+   "incluye": ["flour", "bread", "bun", "roll", "bagel", "english muffin", "croissant", "pita", "naan", "tortilla", "pasta", "spaghetti", "penne", "macaroni", "rotini", "fettuccine", "linguine", "lasagna", "noodle", "ramen", "couscous", "barley", "cracker", "pretzel", "panko", "crouton", "pie crust", "pizza dough", "biscuit", "pancake", "waffle", "cake mix", "brownie mix", "cookie", "graham", "cereal", "granola", "soy sauce", "teriyaki", "hoisin", "beer", "pierogi", "donut", "muffin", "pop-tart", "taco shells", "cornbread mix", "oatmeal", "oats"],
+   "excluye": ["corn tortilla", "tortilla chips", "rice noodles", "almond flour", "rice flour", "gluten-free", "cauliflower"]
+  },
+  "soja": {
+   "nombre": "Soy",
+   "incluye": ["soy", "tofu", "edamame", "tempeh", "miso", "teriyaki", "hoisin"],
+   "excluye": []
+  },
+  "sesamo": {
+   "nombre": "Sesame",
+   "incluye": ["sesame", "tahini", "hummus"],
+   "excluye": []
+  }
+ },
+ "reglas_dieta": {
+  "cerdo": ["pork", "bacon", "=ham", "ham steak", "deli ham", "prosciutto", "pancetta", "pepperoni", "salami", "chorizo", "sausage", "kielbasa", "bratwurst", "hot dog", "lard", "carnitas"],
+  "carne": ["^chicken", "turkey", "beef", "steak", "brisket", "chuck", "short ribs", "lamb", "veal", "venison", "meatball", "hot dog", "=ham", "jerky", "gelatin", "corned beef", "=wings", "drumstick", "thigh", "bone broth", "canned chili"],
+  "pescado_alergenos": ["pescado", "crustaceos"],
+  "animal_alergenos": ["huevo", "lacteos"],
+  "animal": ["honey", "gelatin"],
+  "sin_gluten": ["gluten"],
+  "sin_lactosa": ["lacteos"]
+ },
+ "dietas": {
+  "vegetariana": "Vegetarian",
+  "vegana": "Vegan",
+  "sin_gluten": "Wheat-free",
+  "sin_lactosa": "Dairy-free",
+  "sin_cerdo": "Pork-free"
+ },
+ "promo": {
+  "desarrollador": "JUAN OROZCO GONZALEZ",
+  "tienda": "https://play.google.com/store/apps/details?id=es.juanorozco.cook",
+  "solo_android_apps": true,
+  "mensajes": [
+   {
+    "id": "gracias-1",
+    "primer_inicio": 5,
+    "cada": 5,
+    "max": 3,
+    "acciones": ["apps", "compartir"],
+    "ayuda_ajustes": true,
+    "titulo": "Thanks for using Cook!",
+    "texto": "Thanks for installing and using Cook. We hope it helps you plan the week's meals and your grocery shopping."
+   }
+  ]
+ },
+ "secciones": [
+  {
+   "id": "fruta",
+   "nombre": "Produce",
+   "claves": ["tomato", "onion", "shallot", "scallion", "garlic", "potato", "carrot", "celery", "pepper", "jalapeño", "jalapeno", "cucumber", "zucchini", "squash", "eggplant", "broccoli", "cauliflower", "green beans", "asparagus", "brussels", "corn on the cob", "lettuce", "romaine", "spring mix", "arugula", "spinach", "kale", "cabbage", "coleslaw", "mushroom", "avocado", "lemon", "lime", "ginger", "cilantro", "parsley", "basil", "rosemary", "thyme", "mint", "dill", "apple", "pear", "orange", "clementine", "grape", "strawberr", "blueberr", "raspberr", "peach", "pineapple", "mango", "melon", "cantaloupe", "kiwi", "banana", "fruit", "salad kit", "herbs"]
+  },
+  {
+   "id": "pan",
+   "nombre": "Bakery & bread",
+   "claves": ["bread", "bun", "roll", "bagel", "english muffin", "croissant", "tortilla", "pita", "naan", "pizza dough", "muffin", "donut", "pie crust", "biscuit", "taco shell", "crouton"]
+  },
+  {
+   "id": "carne",
+   "nombre": "Meat & deli",
+   "claves": ["chicken", "turkey", "beef", "steak", "brisket", "chuck", "short ribs", "pork", "bacon", "=ham", "sausage", "kielbasa", "hot dog", "salami", "pepperoni", "prosciutto", "lamb", "veal", "meatball", "deli", "corned beef", "roast beef"]
+  },
+  {
+   "id": "pescado",
+   "nombre": "Seafood",
+   "claves": ["salmon", "tilapia", "cod", "tuna steak", "catfish", "halibut", "trout", "shrimp", "scallop", "crab", "lobster", "mussel", "clam", "oyster", "fish"]
+  },
+  {
+   "id": "lacteos",
+   "nombre": "Dairy & eggs",
+   "claves": ["milk", "cream", "half-and-half", "buttermilk", "yogurt", "butter", "cheese", "cheddar", "mozzarella", "parmesan", "provolone", "ricotta", "feta", "monterey jack", "pepper jack", "egg", "juice", "tofu", "pie crust"]
+  },
+  {
+   "id": "despensa",
+   "nombre": "Pantry",
+   "claves": ["rice", "pasta", "spaghetti", "penne", "macaroni", "rotini", "fettuccine", "linguine", "noodle", "lasagna", "ramen", "couscous", "quinoa", "barley", "lentil", "split peas", "grits", "flour", "sugar", "baking", "vanilla", "chocolate chips", "cornstarch", "breadcrumbs", "panko", "oil", "cooking spray", "=salt", "black pepper", "powder", "paprika", "cumin", "oregano", "cinnamon", "seasoning", "spice", "pepper flakes", "bay leaves", "broth", "stock", "honey", "syrup", "peanut butter", "jelly", "nuts", "almond", "walnut", "pecan", "seeds", "biscuit mix", "cornbread mix"]
+  },
+  {
+   "id": "conservas",
+   "nombre": "Canned goods & sauces",
+   "claves": ["canned", "soup", "beans", "tomato paste", "tomato sauce", "marinara", "pesto", "green chiles", "salsa", "ketchup", "mustard", "mayo", "dressing", "bbq", "hot sauce", "soy sauce", "teriyaki", "hoisin", "worcestershire", "vinegar", "pickle", "olive", "sauerkraut", "enchilada sauce", "chili", "horseradish", "guacamole"]
+  },
+  {
+   "id": "desayuno",
+   "nombre": "Breakfast & sweets",
+   "claves": ["cereal", "oatmeal", "oats", "granola", "pancake", "waffle", "pop-tart", "cookie", "graham", "cake mix", "brownie", "chocolate", "candy", "=tea", "tea bags", "coffee", "creamer", "cocoa"]
+  },
+  {
+   "id": "aperitivos",
+   "nombre": "Snacks",
+   "claves": ["chips", "pretzel", "popcorn", "cracker", "goldfish", "trail mix", "jerky", "hummus", "snack"]
+  },
+  {
+   "id": "bebidas",
+   "nombre": "Beverages",
+   "claves": ["water", "soda", "lemonade", "iced tea", "sports drink", "energy drink", "beer", "wine", "=ice", "sparkling", "kombucha"]
+  },
+  {
+   "id": "congelados",
+   "nombre": "Frozen",
+   "claves": ["frozen", "ice cream", "tater tots", "fish sticks", "popsicle", "edamame", "pierogi"]
+  },
+  {
+   "id": "limpieza",
+   "nombre": "Household & cleaning",
+   "claves": ["paper towel", "napkin", "detergent", "fabric softener", "dryer sheet", "cleaner", "bleach", "wipes", "sponge", "trash bag", "foil", "plastic wrap", "zip-top", "parchment", "paper plates", "air freshener", "gloves", "broom", "mop", "dish soap", "dishwasher"]
+  },
+  {
+   "id": "higiene",
+   "nombre": "Personal care",
+   "claves": ["shampoo", "conditioner", "body wash", "soap", "deodorant", "toothpaste", "toothbrush", "floss", "mouthwash", "razor", "shaving", "lotion", "sunscreen", "lip balm", "cotton swab", "tissues", "tampon", "=pads", "sanitizer", "toilet paper"]
+  },
+  {
+   "id": "bebe",
+   "nombre": "Baby",
+   "claves": ["diaper", "baby", "formula"]
+  },
+  {
+   "id": "mascotas",
+   "nombre": "Pets",
+   "claves": ["dog food", "dog treats", "=dog", "cat food", "cat litter", "cat treats", "=cat", "pet"]
+  },
+  {
+   "id": "farmacia",
+   "nombre": "Pharmacy",
+   "claves": ["pain reliever", "ibuprofen", "acetaminophen", "allergy", "cold & flu", "cough", "antacid", "vitamin", "band-aid", "first aid", "thermometer", "medicine"]
+  },
+  {
+   "id": "hogar",
+   "nombre": "Home & hardware",
+   "claves": ["batter", "light bulb", "candle", "lighter", "matches", "extension cord", "duct tape", "flowers", "charcoal", "propane"]
+  },
+  {
+   "id": "papeleria",
+   "nombre": "Office & school",
+   "claves": ["printer paper", "notebook", "pens", "pencil", "=tape", "glue", "envelope", "stamps", "card", "gift wrap"]
+  },
+  {
+   "id": "otros",
+   "nombre": "Other",
+   "claves": []
+  }
+ ],
+ "orden_busqueda": ["congelados", "limpieza", "higiene", "bebe", "mascotas", "farmacia", "hogar", "papeleria", "aperitivos", "desayuno", "bebidas", "conservas", "pescado", "carne", "pan", "lacteos", "fruta", "despensa"],
+ "otros": "otros",
+ "iconos": [[
+   "🥩", "corned beef"
+  ], [
+   "🌾", "barley"
+  ], [
+   "🥥", "coconut"
+  ], [
+   "🍔", "burger"
+  ], [
+   "🧊", "=ice"
+  ], [
+   "🍦", "ice cream"
+  ], [
+   "🍟", "french fries", "tater tots", "fries"
+  ], [
+   "🧇", "waffle"
+  ], [
+   "🥞", "pancake"
+  ], [
+   "🍩", "donut"
+  ], [
+   "🪥", "toothpaste", "toothbrush", "floss", "mouthwash"
+  ], [
+   "🧻", "toilet paper", "paper towel", "tissues", "napkin"
+  ], [
+   "🧽", "sponge"
+  ], [
+   "🧹", "broom", "mop"
+  ], [
+   "🧤", "gloves"
+  ], [
+   "🗑️", "trash bag"
+  ], [
+   "🪒", "razor", "shaving"
+  ], [
+   "🩹", "band-aid", "first aid", "tampon", "=pads"
+  ], [
+   "👶", "diaper", "baby wipes"
+  ], [
+   "🍼", "formula", "baby food"
+  ], [
+   "📦", "foil", "plastic wrap", "zip-top", "parchment"
+  ], [
+   "💊", "pain reliever", "ibuprofen", "acetaminophen", "medicine", "vitamin", "antacid", "cough drops", "allergy"
+  ], [
+   "🧴", "detergent", "softener", "bleach", "cleaner", "dish soap", "dishwasher", "wipes", "shampoo", "conditioner", "body wash", "hand soap", "deodorant", "lotion", "sunscreen", "lip balm", "sanitizer", "air freshener", "cotton swab"
+  ], [
+   "🧼", "bar soap"
+  ], [
+   "🥫", "canned", "soup", "tomato paste", "tomato sauce", "marinara", "enchilada sauce", "green chiles", "salsa", "ketchup", "mustard", "mayo", "dressing", "bbq sauce", "hot sauce", "pickle", "sauerkraut", "horseradish", "refried", "chili", "pesto"
+  ], [
+   "🍶", "soy sauce", "teriyaki", "hoisin", "worcestershire", "vinegar", "vanilla", "marsala"
+  ], [
+   "🍝", "pasta", "spaghetti", "penne", "macaroni", "rotini", "fettuccine", "linguine", "lasagna", "egg noodles"
+  ], [
+   "🍜", "ramen", "noodle"
+  ], [
+   "🥟", "pierogi", "dumpling"
+  ], [
+   "🌮", "taco shell"
+  ], [
+   "🫓", "tortilla", "pita", "naan", "pizza dough", "pie crust"
+  ], [
+   "🥯", "bagel"
+  ], [
+   "🥐", "croissant"
+  ], [
+   "🧁", "muffin", "cupcake"
+  ], [
+   "🥨", "pretzel"
+  ], [
+   "🍿", "chips", "popcorn"
+  ], [
+   "🍠", "sweet potato"
+  ], [
+   "🥔", "potato"
+  ], [
+   "🍅", "tomato"
+  ], [
+   "🧅", "onion", "shallot"
+  ], [
+   "🧄", "garlic"
+  ], [
+   "🌶️", "jalapeño", "jalapeno", "chile", "chili powder", "pepper flakes", "cajun", "hot sauce"
+  ], [
+   "🫑", "bell pepper"
+  ], [
+   "🥒", "cucumber", "zucchini", "squash", "pickle"
+  ], [
+   "🍆", "eggplant"
+  ], [
+   "🥕", "carrot"
+  ], [
+   "🥦", "broccoli", "cauliflower"
+  ], [
+   "🎃", "pumpkin", "butternut"
+  ], [
+   "🥬", "lettuce", "romaine", "spring mix", "spinach", "kale", "cabbage", "coleslaw", "arugula", "celery", "brussels"
+  ], [
+   "🍄", "mushroom"
+  ], [
+   "🌽", "corn"
+  ], [
+   "🥑", "avocado", "guacamole"
+  ], [
+   "🍋", "lemon", "lime"
+  ], [
+   "🍊", "orange", "clementine"
+  ], [
+   "🍎", "apple"
+  ], [
+   "🍐", "pear"
+  ], [
+   "🍌", "banana"
+  ], [
+   "🍇", "grape"
+  ], [
+   "🍓", "strawberr", "raspberr", "jelly"
+  ], [
+   "🫐", "blueberr", "berries"
+  ], [
+   "🍑", "peach"
+  ], [
+   "🍍", "pineapple"
+  ], [
+   "🥭", "mango"
+  ], [
+   "🍉", "watermelon"
+  ], [
+   "🍈", "cantaloupe", "melon"
+  ], [
+   "🥝", "kiwi"
+  ], [
+   "🌱", "green beans", "asparagus", "peas", "edamame", "sprouts"
+  ], [
+   "🫘", "beans", "chickpea", "lentil", "hummus"
+  ], [
+   "🧀", "cheese", "cheddar", "mozzarella", "parmesan", "provolone", "ricotta", "feta", "monterey jack"
+  ], [
+   "🫘", "tofu", "edamame"
+  ], [
+   "🌿", "cilantro", "parsley", "basil", "rosemary", "thyme", "oregano", "ginger", "bay leaves", "italian seasoning", "mint", "dill", "arugula"
+  ], [
+   "🫒", "olive", "=oil", "cooking spray"
+  ], [
+   "🥓", "bacon"
+  ], [
+   "🥚", "egg"
+  ], [
+   "🧈", "butter"
+  ], [
+   "🥛", "milk", "cream", "half-and-half", "yogurt", "creamer"
+  ], [
+   "🥖", "french bread", "baguette", "hoagie"
+  ], [
+   "🍞", "bread", "bun", "roll", "breadcrumbs", "panko", "crouton", "english muffin", "biscuit", "toast"
+  ], [
+   "🍚", "rice", "quinoa", "couscous", "barley", "grits"
+  ], [
+   "🌾", "flour", "oat", "cereal", "granola", "cornbread mix", "biscuit mix", "pancake mix"
+  ], [
+   "🍪", "cookie", "cracker", "graham", "pop-tart"
+  ], [
+   "🍰", "cake", "brownie"
+  ], [
+   "🍗", "chicken", "turkey", "wings", "drumstick"
+  ], [
+   "🌭", "sausage", "hot dog", "kielbasa", "bratwurst"
+  ], [
+   "🍕", "pepperoni", "pizza"
+  ], [
+   "🍖", "=ham", "salami", "prosciutto", "ribs"
+  ], [
+   "🦐", "shrimp", "prawn"
+  ], [
+   "🦀", "crab"
+  ], [
+   "🦞", "lobster", "crawfish"
+  ], [
+   "🦪", "scallop", "clam", "mussel", "oyster"
+  ], [
+   "🐟", "salmon", "tuna", "cod", "tilapia", "catfish", "halibut", "trout", "fish"
+  ], [
+   "🥩", "beef", "steak", "brisket", "chuck", "pork", "lamb", "veal", "jerky", "meat", "corned"
+  ], [
+   "🔋", "batter"
+  ], [
+   "💡", "light bulb"
+  ], [
+   "🕯️", "candle", "lighter", "matches"
+  ], [
+   "🔥", "charcoal", "propane"
+  ], [
+   "🐶", "dog food", "dog treats", "=dog"
+  ], [
+   "🐱", "cat food", "cat litter", "cat treats"
+  ], [
+   "🍷", "wine"
+  ], [
+   "🍺", "beer"
+  ], [
+   "🥃", "whiskey", "bourbon", "vodka", "tequila"
+  ], [
+   "☕", "coffee"
+  ], [
+   "🍵", "tea"
+  ], [
+   "🥤", "soda", "sports drink", "energy drink"
+  ], [
+   "🧃", "juice", "lemonade"
+  ], [
+   "💧", "water"
+  ], [
+   "🍯", "honey", "maple syrup", "syrup"
+  ], [
+   "🍫", "chocolate", "cocoa"
+  ], [
+   "🥜", "peanut", "almond", "walnut", "pecan", "cashew", "nuts", "trail mix"
+  ], [
+   "🌰", "sesame", "poppy"
+  ], [
+   "🍬", "sugar", "candy"
+  ], [
+   "🧂", "=salt", "black pepper", "powder", "paprika", "cumin", "cinnamon", "seasoning", "spice", "old bay", "baking soda", "nutmeg", "cornstarch"
+  ], [
+   "🍲", "broth", "stock"
+  ], [
+   "✉️", "envelope", "stamps", "card"
+  ], [
+   "🎁", "gift"
+  ], [
+   "📄", "printer paper"
+  ], [
+   "📓", "notebook"
+  ], [
+   "🖊️", "pens"
+  ], [
+   "✏️", "pencil"
+  ]],
+ "emojis": ["🍅", "🧅", "🧄", "🫑", "🌶️", "🥒", "🍆", "🥔", "🥕", "🥦", "🥬", "🍄", "🌽", "🥑", "🍋", "🍊", "🍎", "🍐", "🍌", "🍇", "🍓", "🍒", "🍑", "🥭", "🍍", "🥝", "🍉", "🍈", "🫐", "🥥", "🎃", "🌱", "🫘", "🌿", "🌰", "🥜", "🫒", "🍞", "🥖", "🥐", "🥯", "🫓", "🥨", "🍝", "🍚", "🍜", "🌾", "🍪", "🧁", "🍰", "🍫", "🍬", "🍯", "🥚", "🥛", "🧀", "🧈", "🍦", "🍗", "🍖", "🥩", "🥓", "🌭", "🍔", "🍕", "🌮", "🌯", "🥪", "🥗", "🍲", "🥘", "🍳", "🐟", "🐠", "🦐", "🦑", "🐙", "🦪", "🦀", "🦞", "🥫", "🧂", "🍶", "🍷", "🍺", "🥃", "🧃", "🥤", "☕", "🍵", "💧", "🧊", "🧴", "🧼", "🧽", "🧻", "🧹", "🧺", "🧤", "🪥", "🪒", "🩹", "💊", "👶", "🐶", "🐱", "🗑️", "📦", "🛒", "🔋", "💡", "🕯️", "🌸", "⭐", "🍠", "🧇", "🥞", "🍩", "🥟", "🍟", "🍿", "🍼", "🔥"],
+ "insignias": {
+  "🥛": [[
+    "🚫", "lactose-free"
+   ], [
+    "0", "skim"
+   ], [
+    "2", "2%"
+   ], [
+    "🌰", "almond"
+   ], [
+    "🌾", "oat milk"
+   ], [
+    "🫘", "soy milk"
+   ], [
+    "🍫", "chocolate"
+   ], [
+    "🧈", "buttermilk"
+   ], [
+    "🍰", "heavy cream", "whipping"
+   ], [
+    "☕", "creamer", "half-and-half"
+   ], [
+    "🥄", "yogurt", "sour cream"
+   ]],
+  "🧀": [[
+    "🍕", "mozzarella", "provolone"
+   ], [
+    "🍝", "parmesan", "ricotta"
+   ], [
+    "🧈", "cream cheese"
+   ], [
+    "🐐", "goat", "feta"
+   ], [
+    "🔵", "blue cheese"
+   ], [
+    "🌶️", "pepper jack"
+   ], [
+    "🥪", "slices", "american", "swiss"
+   ]],
+  "🥫": [[
+    "🫘", "beans", "chickpeas", "refried"
+   ], [
+    "🍅", "tomato", "marinara", "ketchup", "salsa"
+   ], [
+    "🐟", "tuna"
+   ], [
+    "🦪", "clam"
+   ], [
+    "🍄", "mushroom"
+   ], [
+    "🐔", "cream of chicken", "chicken noodle"
+   ], [
+    "🌽", "corn"
+   ], [
+    "🌶️", "chiles", "hot sauce", "enchilada"
+   ], [
+    "🥒", "pickle", "relish"
+   ], [
+    "🥚", "mayo"
+   ], [
+    "🌭", "mustard"
+   ], [
+    "🥗", "dressing", "ranch"
+   ], [
+    "🔥", "bbq"
+   ], [
+    "🌿", "pesto"
+   ], [
+    "🥬", "sauerkraut"
+   ]],
+  "🍗": [[
+    "🦃", "turkey"
+   ], [
+    "🔥", "rotisserie"
+   ], [
+    "🍟", "nugget"
+   ]],
+  "🥩": [[
+    "🐮", "beef", "steak", "brisket", "chuck", "short ribs", "corned"
+   ], [
+    "🐷", "pork"
+   ], [
+    "🐑", "lamb"
+   ], [
+    "🍲", "stew meat"
+   ]],
+  "🍖": [[
+    "🐷", "=ham", "prosciutto"
+   ], [
+    "🔥", "ribs"
+   ]],
+  "🌭": [[
+    "🍳", "breakfast"
+   ], [
+    "🔥", "smoked"
+   ], [
+    "🍝", "italian"
+   ]],
+  "🍞": [[
+    "🌾", "whole wheat"
+   ], [
+    "🍔", "hamburger buns"
+   ], [
+    "🌭", "hot dog buns"
+   ], [
+    "🥪", "sandwich"
+   ], [
+    "🍳", "english muffin"
+   ], [
+    "🧀", "croutons"
+   ], [
+    "🥣", "breadcrumbs", "panko"
+   ]],
+  "🫓": [[
+    "🌽", "corn tortilla"
+   ], [
+    "🌾", "flour tortilla"
+   ], [
+    "🍕", "pizza dough"
+   ], [
+    "🥧", "pie crust"
+   ]],
+  "🍚": [[
+    "🟤", "brown rice"
+   ], [
+    "🌾", "quinoa", "barley"
+   ], [
+    "🌽", "grits"
+   ]],
+  "🌾": [[
+    "🍰", "cake", "pancake mix"
+   ], [
+    "🌽", "cornbread"
+   ], [
+    "🥣", "oat", "granola", "cereal"
+   ]],
+  "🧂": [[
+    "⚫", "black pepper"
+   ], [
+    "🧄", "garlic powder"
+   ], [
+    "🧅", "onion powder"
+   ], [
+    "🌶️", "chili powder", "cajun", "paprika"
+   ], [
+    "🟤", "cinnamon", "cumin"
+   ], [
+    "🌮", "taco", "fajita"
+   ], [
+    "🦀", "old bay"
+   ], [
+    "🧁", "baking"
+   ], [
+    "🌽", "cornstarch"
+   ]],
+  "🍶": [[
+    "🫘", "soy sauce"
+   ], [
+    "🍎", "cider"
+   ], [
+    "🍇", "balsamic"
+   ], [
+    "🍷", "wine vinegar", "marsala"
+   ], [
+    "🍦", "vanilla"
+   ], [
+    "🍯", "teriyaki", "hoisin"
+   ]],
+  "🍲": [[
+    "🐔", "chicken"
+   ], [
+    "🐮", "beef"
+   ], [
+    "🥕", "vegetable"
+   ]],
+  "🧴": [[
+    "🍽️", "dish soap", "dishwasher"
+   ], [
+    "👕", "laundry", "softener"
+   ], [
+    "🦠", "bleach", "disinfect", "sanitizer"
+   ], [
+    "🪟", "glass"
+   ], [
+    "🚽", "toilet"
+   ], [
+    "✨", "all-purpose"
+   ], [
+    "💐", "air freshener"
+   ], [
+    "💇", "shampoo", "conditioner"
+   ], [
+    "🚿", "body wash"
+   ], [
+    "✋", "hand soap", "lotion"
+   ], [
+    "💨", "deodorant"
+   ], [
+    "☀️", "sunscreen"
+   ], [
+    "👄", "lip balm"
+   ], [
+    "☁️", "cotton swab"
+   ], [
+    "👶", "rash", "baby shampoo"
+   ]],
+  "🧻": [[
+    "🍳", "paper towel"
+   ], [
+    "🍽️", "napkin"
+   ], [
+    "🤧", "tissues"
+   ]],
+  "📦": [[
+    "✨", "foil"
+   ], [
+    "🧊", "zip-top", "plastic wrap"
+   ], [
+    "🧁", "parchment"
+   ]],
+  "🩹": [[
+    "🚺", "tampon", "=pads"
+   ], [
+    "➕", "first aid"
+   ]],
+  "💊": [[
+    "🤧", "allergy", "cold & flu", "cough"
+   ], [
+    "🔥", "antacid"
+   ], [
+    "🍊", "vitamin"
+   ], [
+    "🌡️", "thermometer"
+   ]],
+  "🫒": [[
+    "🫒", "olive oil"
+   ], [
+    "🌻", "vegetable oil", "canola"
+   ], [
+    "💨", "cooking spray"
+   ]],
+  "🍯": [[
+    "🍁", "maple"
+   ]],
+  "🥜": [[
+    "🥪", "peanut butter"
+   ], [
+    "🌰", "almond", "walnut", "pecan"
+   ], [
+    "🍫", "trail mix"
+   ]],
+  "🍿": [[
+    "🥔", "potato chips"
+   ], [
+    "🌽", "tortilla chips"
+   ]],
+  "🐶": [[
+    "🥫", "wet"
+   ], [
+    "🦴", "treats"
+   ]],
+  "🐱": [[
+    "🥫", "wet"
+   ], [
+    "🏖️", "litter"
+   ], [
+    "🦴", "treats"
+   ]],
+  "🥤": [[
+    "0", "diet"
+   ], [
+    "⚡", "energy"
+   ]],
+  "💧": [[
+    "💨", "sparkling"
+   ]],
+  "🍷": [[
+    "⚪", "white"
+   ], [
+    "🔴", "red"
+   ]],
+  "☕": [[
+    "🫘", "ground"
+   ], [
+    "📦", "pods"
+   ]],
+  "🍓": [[
+    "🍯", "jelly"
+   ]],
+  "🥬": [[
+    "🍃", "spinach", "kale", "spring mix"
+   ], [
+    "🥗", "coleslaw"
+   ], [
+    "🌿", "celery"
+   ], [
+    "🟢", "brussels"
+   ]],
+  "🌱": [[
+    "🧊", "frozen"
+   ]],
+  "🥦": [[
+    "🧊", "frozen"
+   ]],
+  "🍝": [[
+    "🥚", "egg noodles"
+   ], [
+    "🧀", "lasagna"
+   ]]
+ },
+ "catalogo": [
+  {
+   "id": "basicos",
+   "nombre": "Staples",
+   "corto": "Staples",
+   "items": ["Milk|🥛", "Eggs|🥚", "Bread|🍞", "Butter|🧈", "Bananas|🍌", "Yellow onion|🧅", "Garlic|🧄", "Chicken breasts|🍗", "Ground beef|🥩", "Cheddar cheese|🧀", "Rice|🍚", "Pasta|🍝", "Coffee|☕", "Bottled water|💧", "Toilet paper|🧻", "Dish soap|🧴"]
+  },
+  {
+   "id": "fruta",
+   "nombre": "Produce",
+   "items": ["Arugula|🥬", "Thyme|🌿", "Guacamole|🥑", "Tomatoes|🍅", "Roma tomatoes|🍅", "Cherry tomatoes|🍅", "Red onion|🧅", "Green onions|🧅", "Shallots|🧅", "Russet potatoes|🥔", "Red potatoes|🥔", "Yukon Gold potatoes|🥔", "Sweet potatoes|🍠", "Carrots|🥕", "Baby carrots|🥕", "Celery|🥬", "Bell pepper|🫑", "Jalapeño|🌶️", "Cucumber|🥒", "Zucchini|🥒", "Yellow squash|🥒", "Butternut squash|🎃", "Eggplant|🍆", "Broccoli|🥦", "Cauliflower|🥦", "Green beans|🌱", "Asparagus|🌱", "Brussels sprouts|🥬", "Corn on the cob|🌽", "Romaine lettuce|🥬", "Iceberg lettuce|🥬", "Spring mix|🥬", "Baby spinach|🥬", "Kale|🥬", "Cabbage|🥬", "Coleslaw mix|🥬", "Mushrooms|🍄", "Avocados|🥑", "Lemons|🍋", "Limes|🍋", "Fresh ginger|🌿", "Cilantro|🌿", "Parsley|🌿", "Basil|🌿", "Rosemary|🌿", "Apples|🍎", "Pears|🍐", "Oranges|🍊", "Clementines|🍊", "Grapes|🍇", "Strawberries|🍓", "Blueberries|🫐", "Raspberries|🍓", "Peaches|🍑", "Pineapple|🍍", "Mango|🥭", "Watermelon|🍉", "Cantaloupe|🍈", "Kiwi|🥝"]
+  },
+  {
+   "id": "pan",
+   "nombre": "Bakery & bread",
+   "items": ["Rye bread|🍞", "Hoagie rolls|🥖", "Taco shells|🌮", "Croutons|🍞", "Pie crust|🫓", "Sandwich bread|🍞", "Whole wheat bread|🍞", "Sourdough bread|🍞", "French bread|🥖", "Hamburger buns|🍞", "Hot dog buns|🍞", "Dinner rolls|🍞", "Bagels|🥯", "English muffins|🍞", "Croissants|🥐", "Flour tortillas|🫓", "Corn tortillas|🫓", "Pita bread|🫓", "Naan|🫓", "Pizza dough|🫓", "Muffins|🧁", "Donuts|🍩"]
+  },
+  {
+   "id": "carne",
+   "nombre": "Meat & deli",
+   "items": ["Kielbasa|🌭", "Corned beef|🥩", "Deli roast beef|🥩", "Chicken thighs|🍗", "Chicken drumsticks|🍗", "Chicken wings|🍗", "Whole chicken|🍗", "Rotisserie chicken|🍗", "Ground turkey|🍗", "Turkey breast|🍗", "Lean ground beef|🥩", "Beef stew meat|🥩", "Chuck roast|🥩", "Flank steak|🥩", "Sirloin steak|🥩", "Ribeye steak|🥩", "Brisket|🥩", "Short ribs|🥩", "Pork chops|🥩", "Pork tenderloin|🥩", "Pork shoulder|🥩", "Pork ribs|🥩", "Ground pork|🥩", "Bacon|🥓", "Italian sausage|🌭", "Breakfast sausage|🌭", "Smoked sausage|🌭", "Hot dogs|🌭", "Ham|🍖", "Deli turkey|🍗", "Deli ham|🍖", "Salami|🍖", "Pepperoni|🍕", "Lamb chops|🥩"]
+  },
+  {
+   "id": "pescado",
+   "nombre": "Seafood",
+   "items": ["Salmon fillets|🐟", "Tilapia fillets|🐟", "Cod fillets|🐟", "Tuna steaks|🐟", "Catfish fillets|🐟", "Shrimp|🦐", "Scallops|🦪", "Crab meat|🦀", "Lobster tails|🦞", "Mussels|🦪", "Clams|🦪", "Smoked salmon|🐟"]
+  },
+  {
+   "id": "lacteos",
+   "nombre": "Dairy & eggs",
+   "items": ["Pepper jack cheese|🧀", "Blue cheese|🧀", "Whole milk|🥛", "2% milk|🥛", "Skim milk|🥛", "Lactose-free milk|🥛", "Almond milk|🥛", "Oat milk|🥛", "Half-and-half|🥛", "Heavy cream|🥛", "Buttermilk|🥛", "Sour cream|🥛", "Greek yogurt|🥛", "Yogurt|🥛", "Unsalted butter|🧈", "Cream cheese|🧀", "Shredded cheddar|🧀", "Monterey Jack|🧀", "Mozzarella|🧀", "Parmesan|🧀", "American cheese|🧀", "Swiss cheese|🧀", "Provolone|🧀", "Feta|🧀", "Ricotta|🧀", "Cottage cheese|🧀", "Large eggs|🥚", "Egg whites|🥚", "Orange juice|🧃", "Tofu|🫘"]
+  },
+  {
+   "id": "despensa",
+   "nombre": "Pantry",
+   "items": ["Fettuccine|🍝", "Linguine|🍝", "Rotini|🍝", "Couscous|🍚", "Wild rice blend|🍚", "Pearl barley|🌾", "Lentils|🫘", "Split peas|🫘", "Grits|🍚", "Biscuit mix|🌾", "Cornbread mix|🌽", "Smoked paprika|🧂", "Cajun seasoning|🧂", "Fajita seasoning|🧂", "Old Bay seasoning|🧂", "Bay leaves|🌿", "Sesame seeds|🌰", "Poppy seeds|🌰", "Sesame oil|🫒", "Long-grain white rice|🍚", "Brown rice|🍚", "Spaghetti|🍝", "Penne|🍝", "Elbow macaroni|🍝", "Egg noodles|🍝", "Lasagna noodles|🍝", "Ramen noodles|🍜", "Quinoa|🍚", "All-purpose flour|🌾", "Sugar|🍬", "Brown sugar|🍬", "Powdered sugar|🍬", "Baking soda|🧂", "Baking powder|🧂", "Vanilla extract|🍶", "Chocolate chips|🍫", "Cornstarch|🌽", "Breadcrumbs|🍞", "Panko|🍞", "Olive oil|🫒", "Vegetable oil|🫒", "Cooking spray|🫒", "Salt|🧂", "Black pepper|🧂", "Garlic powder|🧂", "Onion powder|🧂", "Paprika|🧂", "Chili powder|🧂", "Ground cumin|🧂", "Italian seasoning|🌿", "Dried oregano|🌿", "Cinnamon|🧂", "Taco seasoning|🧂", "Red pepper flakes|🌶️", "Chicken broth|🍲", "Beef broth|🍲", "Vegetable broth|🍲", "Honey|🍯", "Maple syrup|🍯", "Peanut butter|🥜", "Jelly|🍓", "Almonds|🥜", "Walnuts|🥜", "Pecans|🥜"]
+  },
+  {
+   "id": "conservas",
+   "nombre": "Canned goods & sauces",
+   "items": ["Canned chili|🥫", "Enchilada sauce|🥫", "Pesto|🥫", "Caesar dressing|🥫", "Thousand Island dressing|🥫", "Honey mustard|🥫", "Horseradish sauce|🥫", "Hoisin sauce|🍶", "Rice vinegar|🍶", "Red wine vinegar|🍶", "Sauerkraut|🥫", "Marsala wine|🍷", "Canned black beans|🥫", "Canned pinto beans|🥫", "Canned kidney beans|🥫", "Canned chickpeas|🥫", "Refried beans|🥫", "Canned diced tomatoes|🥫", "Canned crushed tomatoes|🥫", "Tomato paste|🥫", "Tomato sauce|🥫", "Marinara sauce|🥫", "Canned corn|🥫", "Canned tuna|🥫", "Cream of mushroom soup|🥫", "Cream of chicken soup|🥫", "Chicken noodle soup|🥫", "Green chiles|🥫", "Salsa|🥫", "Ketchup|🥫", "Yellow mustard|🥫", "Dijon mustard|🥫", "Mayonnaise|🥫", "Ranch dressing|🥫", "Italian dressing|🥫", "BBQ sauce|🥫", "Hot sauce|🥫", "Soy sauce|🍶", "Teriyaki sauce|🍶", "Worcestershire sauce|🍶", "Apple cider vinegar|🍶", "White vinegar|🍶", "Balsamic vinegar|🍶", "Pickles|🥫", "Olives|🫒"]
+  },
+  {
+   "id": "desayuno",
+   "nombre": "Breakfast & sweets",
+   "items": ["Cereal|🥣", "Oatmeal|🥣", "Granola|🥣", "Pancake mix|🥞", "Waffles|🧇", "Pop-Tarts|🍪", "Granola bars|🍫", "Cookies|🍪", "Graham crackers|🍪", "Cake mix|🍰", "Brownie mix|🍫", "Chocolate|🍫", "Candy|🍬", "Tea bags|🍵", "Ground coffee|☕", "Coffee pods|☕", "Coffee creamer|🥛", "Hot cocoa mix|🍫"]
+  },
+  {
+   "id": "aperitivos",
+   "nombre": "Snacks",
+   "items": ["Oyster crackers|🍪", "Potato chips|🍿", "Tortilla chips|🍿", "Pretzels|🥨", "Popcorn|🍿", "Crackers|🍪", "Goldfish crackers|🍪", "Mixed nuts|🥜", "Peanuts|🥜", "Trail mix|🥜", "Beef jerky|🥩", "Salsa con queso|🥫", "Hummus|🫘"]
+  },
+  {
+   "id": "bebidas",
+   "nombre": "Beverages",
+   "items": ["Sparkling water|💧", "Soda|🥤", "Diet soda|🥤", "Apple juice|🧃", "Lemonade|🧃", "Iced tea|🍵", "Sports drink|🥤", "Energy drinks|🥤", "Beer|🍺", "Red wine|🍷", "White wine|🍷", "Ice|🧊"]
+  },
+  {
+   "id": "congelados",
+   "nombre": "Frozen",
+   "items": ["Edamame|🌱", "Frozen pierogi|🥟", "Frozen pizza|🍕", "Frozen vegetables|🥦", "Frozen peas|🌱", "Frozen corn|🌽", "Frozen broccoli|🥦", "Frozen mixed berries|🫐", "Frozen french fries|🍟", "Tater tots|🍟", "Frozen chicken nuggets|🍗", "Frozen fish sticks|🐟", "Frozen burritos|🌯", "Frozen meals|🍲", "Ice cream|🍦", "Frozen waffles|🧇", "Frozen shrimp|🦐"]
+  },
+  {
+   "id": "limpieza",
+   "nombre": "Household & cleaning",
+   "corto": "Cleaning",
+   "items": ["Paper towels|🧻", "Napkins|🧻", "Laundry detergent|🧴", "Fabric softener|🧴", "Dryer sheets|🧺", "Dishwasher detergent|🧴", "All-purpose cleaner|🧴", "Glass cleaner|🧴", "Bleach|🧴", "Disinfecting wipes|🧴", "Toilet bowl cleaner|🧴", "Sponges|🧽", "Trash bags|🗑️", "Aluminum foil|📦", "Plastic wrap|📦", "Zip-top bags|📦", "Parchment paper|📦", "Paper plates|🍽️", "Air freshener|🧴", "Rubber gloves|🧤", "Broom|🧹", "Mop|🧹"]
+  },
+  {
+   "id": "higiene",
+   "nombre": "Personal care",
+   "corto": "Personal care",
+   "items": ["Shampoo|🧴", "Conditioner|🧴", "Body wash|🧴", "Bar soap|🧼", "Hand soap|🧴", "Deodorant|🧴", "Toothpaste|🪥", "Toothbrushes|🪥", "Dental floss|🪥", "Mouthwash|🪥", "Razors|🪒", "Shaving cream|🪒", "Lotion|🧴", "Sunscreen|🧴", "Lip balm|🧴", "Cotton swabs|🧴", "Facial tissues|🧻", "Tampons|🩹", "Pads|🩹", "Hand sanitizer|🧴"]
+  },
+  {
+   "id": "bebe",
+   "nombre": "Baby",
+   "items": ["Diapers|👶", "Baby wipes|👶", "Baby formula|🍼", "Baby food|🍼", "Diaper rash cream|🧴", "Baby shampoo|🧴"]
+  },
+  {
+   "id": "mascotas",
+   "nombre": "Pets",
+   "items": ["Dog food|🐶", "Wet dog food|🐶", "Dog treats|🐶", "Cat food|🐱", "Wet cat food|🐱", "Cat litter|🐱", "Cat treats|🐱"]
+  },
+  {
+   "id": "farmacia",
+   "nombre": "Pharmacy",
+   "items": ["Pain reliever|💊", "Ibuprofen|💊", "Acetaminophen|💊", "Allergy medicine|💊", "Cold & flu medicine|💊", "Cough drops|💊", "Antacid|💊", "Vitamins|💊", "Band-Aids|🩹", "First aid kit|🩹", "Thermometer|💊"]
+  },
+  {
+   "id": "hogar",
+   "nombre": "Home & hardware",
+   "items": ["Batteries|🔋", "Light bulbs|💡", "Candles|🕯️", "Lighter|🕯️", "Matches|🕯️", "Extension cord|🔌", "Duct tape|📦", "Flowers|🌸", "Charcoal|🔥", "Propane|🔥"]
+  },
+  {
+   "id": "papeleria",
+   "nombre": "Office & school",
+   "items": ["Printer paper|📄", "Notebooks|📓", "Pens|🖊️", "Pencils|✏️", "Tape|📎", "Glue sticks|📎", "Envelopes|✉️", "Stamps|✉️", "Birthday card|✉️", "Gift wrap|🎁"]
+  }
+ ],
+ "catalogo_rapido": ["basicos", "limpieza", "higiene"],
+ "recetas": [
+  {
+   "id": "lemon-garlic-roast-chicken-thighs",
+   "nombre": "Lemon garlic roast chicken thighs",
+   "tipo": "ambas",
+   "minutos": 35,
+   "ingredientes": ["Chicken thighs: 1 lb", "Lemons: 1", "Garlic: 3 cloves", "Red potatoes: ¾ lb", "Rosemary", "Olive oil", "Salt", "Black pepper"],
+   "pasos": "Heat the oven to 425°F. Toss the halved potatoes with oil, salt and pepper on a sheet pan. Rub the chicken with garlic, lemon zest, rosemary, oil and salt and add it to the pan. Roast 30 min, until the chicken reaches 165°F. Squeeze lemon over the top."
+  },
+  {
+   "id": "chicken-and-broccoli-stir-fry",
+   "nombre": "Chicken and broccoli stir-fry",
+   "tipo": "ambas",
+   "minutos": 30,
+   "ingredientes": ["Chicken breasts: ¾ lb", "Broccoli: ¾ lb", "Garlic: 2 cloves", "Fresh ginger", "Soy sauce: 3 tbsp", "Honey: 1 tbsp", "Cornstarch: 1 tsp", "Long-grain white rice: ¾ cup", "Vegetable oil"],
+   "pasos": "Cook the rice. Slice the chicken and brown it in a hot skillet with oil. Add broccoli, garlic and grated ginger and stir-fry 4 min. Mix soy sauce, honey, cornstarch and 3 tbsp water, pour it in and cook until glossy. Serve over rice."
+  },
+  {
+   "id": "chicken-pot-pie",
+   "nombre": "Chicken pot pie",
+   "tipo": "cena",
+   "minutos": 45,
+   "ingredientes": ["Chicken breasts: ½ lb", "Frozen peas: ½ cup", "Carrots: 1", "Celery: 1", "Yellow onion: ½", "Butter: 3 tbsp", "All-purpose flour: 3 tbsp", "Chicken broth: 1 cup", "Milk: ½ cup", "Pie crust: 1", "Salt", "Black pepper"],
+   "pasos": "Heat the oven to 400°F. Simmer the diced chicken in the broth 10 min. Soften onion, carrot and celery in butter, stir in the flour, then the broth with the chicken, the milk and the peas, and season. Pour into a baking dish, cover with the crust, cut a few slits and bake 25 min until golden."
+  },
+  {
+   "id": "bbq-chicken-drumsticks",
+   "nombre": "BBQ chicken drumsticks",
+   "tipo": "ambas",
+   "minutos": 40,
+   "ingredientes": ["Chicken drumsticks: 1 ½ lb", "BBQ sauce: ½ cup", "Garlic powder", "Paprika", "Corn on the cob: 2", "Coleslaw mix: ½ lb", "Mayonnaise: 3 tbsp", "Apple cider vinegar: 1 tbsp", "Salt"],
+   "pasos": "Heat the oven to 425°F. Season the drumsticks with paprika, garlic powder and salt and roast 30 min. Brush with BBQ sauce and roast 10 min more. Boil the corn 6 min. Toss the coleslaw mix with mayo, vinegar and a pinch of salt."
+  },
+  {
+   "id": "chicken-fajitas",
+   "nombre": "Chicken fajitas",
+   "tipo": "cena",
+   "minutos": 30,
+   "ingredientes": ["Chicken breasts: ¾ lb", "Bell pepper: 2", "Yellow onion: 1", "Taco seasoning: 1 tbsp", "Flour tortillas: 6", "Limes: 1", "Sour cream", "Salsa", "Vegetable oil"],
+   "pasos": "Slice the chicken, peppers and onion into strips. Brown the chicken with oil and taco seasoning, then add the vegetables and cook until tender-crisp. Squeeze lime over it and serve in warm tortillas with sour cream and salsa."
+  },
+  {
+   "id": "chicken-caesar-salad",
+   "nombre": "Chicken Caesar salad",
+   "tipo": "comida",
+   "minutos": 15,
+   "ingredientes": ["Rotisserie chicken: ½ lb", "Romaine lettuce: 1", "Parmesan: ¼ cup", "Croutons: 1 cup", "Caesar dressing: ¼ cup", "Lemons: ½"],
+   "pasos": "Chop the romaine and shred the chicken. Toss with dressing and a squeeze of lemon, then top with croutons and shaved Parmesan."
+  },
+  {
+   "id": "honey-mustard-chicken",
+   "nombre": "Honey mustard chicken",
+   "tipo": "ambas",
+   "minutos": 30,
+   "ingredientes": ["Chicken breasts: ¾ lb", "Dijon mustard: 2 tbsp", "Honey: 2 tbsp", "Garlic: 1 clove", "Green beans: ½ lb", "Butter: 1 tbsp", "Olive oil", "Salt", "Black pepper"],
+   "pasos": "Season the chicken and brown it in oil 5 min per side. Add mustard, honey, garlic and 3 tbsp water and simmer until the chicken is cooked through and glazed. Steam the green beans and toss them with butter and salt."
+  },
+  {
+   "id": "chicken-parmesan",
+   "nombre": "Chicken parmesan",
+   "tipo": "cena",
+   "minutos": 35,
+   "ingredientes": ["Chicken breasts: ¾ lb", "Eggs: 1", "Panko: ½ cup", "Parmesan: ¼ cup", "Marinara sauce: 1 cup", "Mozzarella: 1 cup", "Spaghetti: ¼ lb", "Olive oil", "Salt"],
+   "pasos": "Pound the chicken thin, dip it in beaten egg, then in panko mixed with Parmesan. Pan-fry in oil until golden on both sides. Top with marinara and mozzarella and broil until bubbly. Serve with spaghetti and the rest of the sauce."
+  },
+  {
+   "id": "chicken-quesadillas",
+   "nombre": "Chicken quesadillas",
+   "tipo": "ambas",
+   "minutos": 25,
+   "ingredientes": ["Rotisserie chicken: ½ lb", "Flour tortillas: 4", "Monterey Jack: 1 cup", "Canned black beans: ½ can", "Green onions: 2", "Salsa", "Sour cream"],
+   "pasos": "Fill half of each tortilla with chicken, beans, cheese and green onion, fold and cook in a dry skillet 3 min per side until crisp and melted. Cut into wedges and serve with salsa and sour cream."
+  },
+  {
+   "id": "buffalo-chicken-wraps",
+   "nombre": "Buffalo chicken wraps",
+   "tipo": "comida",
+   "minutos": 20,
+   "ingredientes": ["Chicken breasts: ½ lb", "Hot sauce: 3 tbsp", "Butter: 1 tbsp", "Flour tortillas: 2", "Romaine lettuce: ½", "Celery: 1", "Ranch dressing: 3 tbsp", "Shredded cheddar: ¼ cup"],
+   "pasos": "Cook the chicken in a skillet, slice it and toss it with hot sauce and melted butter. Fill the tortillas with lettuce, sliced celery, chicken, cheese and ranch, and roll them up."
+  },
+  {
+   "id": "chicken-and-dumplings",
+   "nombre": "Chicken and dumplings",
+   "tipo": "cena",
+   "minutos": 60,
+   "ingredientes": ["Chicken thighs: ¾ lb", "Carrots: 2", "Celery: 2", "Yellow onion: 1", "Chicken broth: 4 cup", "Biscuit mix: 1 cup", "Milk: ⅓ cup", "Frozen peas: ½ cup", "Black pepper", "Salt"],
+   "pasos": "Simmer the chicken in the broth with the diced onion, carrot and celery for 25 min, then shred the meat back in. Stir the biscuit mix with the milk, drop spoonfuls on the simmering soup with the peas, cover and cook 15 min without lifting the lid."
+  },
+  {
+   "id": "teriyaki-chicken-bowls",
+   "nombre": "Teriyaki chicken bowls",
+   "tipo": "ambas",
+   "minutos": 30,
+   "ingredientes": ["Chicken thighs: ¾ lb", "Teriyaki sauce: ⅓ cup", "Long-grain white rice: ¾ cup", "Broccoli: ½ lb", "Carrots: 1", "Green onions: 2", "Sesame seeds"],
+   "pasos": "Cook the rice. Cut the chicken into bites, brown it and add the teriyaki sauce until sticky. Steam broccoli and sliced carrots. Serve everything over rice with green onion and sesame seeds."
+  },
+  {
+   "id": "chicken-tacos",
+   "nombre": "Chicken tacos",
+   "tipo": "cena",
+   "minutos": 25,
+   "ingredientes": ["Chicken thighs: ¾ lb", "Taco seasoning: 1 tbsp", "Corn tortillas: 8", "Red onion: ½", "Cilantro", "Limes: 1", "Avocados: 1", "Salsa"],
+   "pasos": "Cook the chicken with taco seasoning and a splash of water, then chop it. Warm the tortillas and fill them with chicken, diced onion, cilantro, avocado and salsa. Serve with lime wedges."
+  },
+  {
+   "id": "chicken-and-rice-casserole",
+   "nombre": "Chicken and rice casserole",
+   "tipo": "ambas",
+   "minutos": 40,
+   "ingredientes": ["Chicken breasts: ¾ lb", "Long-grain white rice: ¾ cup", "Cream of chicken soup: 1 can", "Chicken broth: 1 cup", "Broccoli: ½ lb", "Shredded cheddar: ½ cup", "Garlic powder"],
+   "pasos": "Heat the oven to 375°F. Stir rice, soup, broth and garlic powder in a baking dish, lay the chicken and broccoli on top, cover with foil and bake 35 min. Sprinkle with cheddar and bake uncovered 5 min more."
+  },
+  {
+   "id": "chicken-salad-sandwiches",
+   "nombre": "Chicken salad sandwiches",
+   "tipo": "comida",
+   "minutos": 15,
+   "ingredientes": ["Rotisserie chicken: ½ lb", "Mayonnaise: ¼ cup", "Celery: 1", "Grapes: ½ cup", "Pecans: 2 tbsp", "Sandwich bread: 4", "Lettuce", "Salt", "Black pepper"],
+   "pasos": "Chop the chicken and mix it with mayo, diced celery, halved grapes, chopped pecans, salt and pepper. Pile it on bread with lettuce."
+  },
+  {
+   "id": "crispy-oven-chicken-tenders",
+   "nombre": "Crispy oven chicken tenders",
+   "tipo": "cena",
+   "minutos": 30,
+   "ingredientes": ["Chicken breasts: ¾ lb", "Eggs: 1", "Panko: 1 cup", "Paprika", "Garlic powder", "Russet potatoes: 1 lb", "Ketchup", "Honey mustard", "Olive oil", "Salt"],
+   "pasos": "Heat the oven to 425°F. Cut the potatoes into wedges, toss with oil and salt and roast 15 min. Cut the chicken into strips, dip in egg, then panko seasoned with paprika, garlic powder and salt. Add them to the pan and roast 15 min more, turning once."
+  },
+  {
+   "id": "chicken-tortilla-soup",
+   "nombre": "Chicken tortilla soup",
+   "tipo": "ambas",
+   "minutos": 35,
+   "ingredientes": ["Chicken breasts: ½ lb", "Chicken broth: 3 cup", "Canned diced tomatoes: 1 can", "Canned black beans: 1 can", "Frozen corn: ½ cup", "Yellow onion: ½", "Garlic: 2 cloves", "Chili powder: 1 tsp", "Ground cumin: 1 tsp", "Tortilla chips", "Avocados: 1", "Limes: 1"],
+   "pasos": "Soften the onion and garlic, add spices, broth, tomatoes and the whole chicken breasts and simmer 20 min. Shred the chicken, add the beans and corn and heat through. Serve with crushed chips, avocado and lime."
+  },
+  {
+   "id": "cajun-chicken-pasta",
+   "nombre": "Cajun chicken pasta",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Chicken breasts: ½ lb", "Penne: ½ lb", "Cajun seasoning: 2 tsp", "Bell pepper: 1", "Garlic: 2 cloves", "Heavy cream: ¾ cup", "Parmesan: ¼ cup", "Butter: 1 tbsp", "Parsley"],
+   "pasos": "Boil the penne. Season the sliced chicken with Cajun seasoning and brown it in butter, then add the pepper and garlic. Pour in the cream, simmer 3 min, stir in Parmesan and the drained pasta and sprinkle with parsley."
+  },
+  {
+   "id": "turkey-burgers",
+   "nombre": "Turkey burgers",
+   "tipo": "ambas",
+   "minutos": 30,
+   "ingredientes": ["Ground turkey: ¾ lb", "Green onions: 2", "Worcestershire sauce: 1 tsp", "Hamburger buns: 2", "Swiss cheese: 2 slices", "Tomatoes: 1", "Lettuce", "Sweet potatoes: 1 lb", "Olive oil", "Salt", "Black pepper"],
+   "pasos": "Heat the oven to 425°F and roast the sweet potato fries with oil and salt for 25 min. Mix the turkey with green onion, Worcestershire, salt and pepper, shape 2 patties and cook 5 min per side to 165°F. Top with cheese and serve on buns with lettuce and tomato."
+  },
+  {
+   "id": "turkey-chili",
+   "nombre": "Turkey chili",
+   "tipo": "cena",
+   "minutos": 45,
+   "ingredientes": ["Ground turkey: ¾ lb", "Canned kidney beans: 1 can", "Canned crushed tomatoes: 1 can", "Yellow onion: 1", "Bell pepper: 1", "Garlic: 2 cloves", "Chili powder: 1 tbsp", "Ground cumin: 1 tsp", "Shredded cheddar", "Sour cream", "Olive oil"],
+   "pasos": "Brown the turkey with the onion and pepper in oil. Add garlic and spices, then the tomatoes and beans, and simmer 30 min. Serve with cheddar and sour cream."
+  },
+  {
+   "id": "turkey-taco-lettuce-wraps",
+   "nombre": "Turkey taco lettuce wraps",
+   "tipo": "ambas",
+   "minutos": 30,
+   "ingredientes": ["Ground turkey: ¾ lb", "Taco seasoning: 1 tbsp", "Iceberg lettuce: 1", "Tomatoes: 1", "Shredded cheddar: ½ cup", "Salsa", "Sour cream"],
+   "pasos": "Brown the turkey, add the seasoning and a splash of water and simmer 5 min. Spoon it into lettuce leaves and top with diced tomato, cheese, salsa and sour cream."
+  },
+  {
+   "id": "turkey-club-sandwich",
+   "nombre": "Turkey club sandwich",
+   "tipo": "comida",
+   "minutos": 10,
+   "ingredientes": ["Deli turkey: ¼ lb", "Bacon: 4 slices", "Sandwich bread: 3", "Tomatoes: 1", "Lettuce", "Mayonnaise"],
+   "pasos": "Cook the bacon until crisp and toast the bread. Spread with mayo and stack two layers of turkey, bacon, lettuce and tomato. Cut into quarters and hold with toothpicks."
+  },
+  {
+   "id": "roast-chicken-with-vegetables",
+   "nombre": "Roast chicken with vegetables",
+   "tipo": "cena",
+   "minutos": 50,
+   "ingredientes": ["Whole chicken: 3 lb", "Carrots: 3", "Yukon Gold potatoes: 1 lb", "Yellow onion: 1", "Lemons: 1", "Garlic: 4 cloves", "Rosemary", "Butter: 2 tbsp", "Salt", "Black pepper"],
+   "pasos": "Heat the oven to 425°F. Put the cut vegetables in a roasting pan. Rub the chicken with butter, salt and pepper and stuff it with lemon, garlic and rosemary. Roast about 1 hour, until the thigh reaches 165°F. Rest 10 min before carving; leftovers make great sandwiches."
+  },
+  {
+   "id": "chicken-fried-rice",
+   "nombre": "Chicken fried rice",
+   "tipo": "ambas",
+   "minutos": 25,
+   "ingredientes": ["Rotisserie chicken: ½ lb", "Rice: 2 cup", "Eggs: 2", "Frozen peas: ½ cup", "Carrots: 1", "Green onions: 3", "Soy sauce: 3 tbsp", "Vegetable oil"],
+   "pasos": "Use cold cooked rice. Scramble the eggs in oil and set aside. Stir-fry diced carrot, then add rice, peas, chicken and soy sauce and fry until hot and a little crispy. Fold in the egg and green onion."
+  },
+  {
+   "id": "chicken-enchiladas",
+   "nombre": "Chicken enchiladas",
+   "tipo": "cena",
+   "minutos": 35,
+   "ingredientes": ["Rotisserie chicken: ½ lb", "Flour tortillas: 4", "Enchilada sauce: 1 can", "Monterey Jack: 1 cup", "Green chiles: 1 can", "Sour cream: ¼ cup", "Cilantro"],
+   "pasos": "Heat the oven to 375°F. Mix the chicken with chiles, sour cream and half the cheese. Roll it in the tortillas, place them in a dish, cover with sauce and the rest of the cheese and bake 20 min. Top with cilantro."
+  },
+  {
+   "id": "greek-chicken-sheet-pan",
+   "nombre": "Greek chicken sheet pan",
+   "tipo": "ambas",
+   "minutos": 30,
+   "ingredientes": ["Chicken thighs: 1 lb", "Zucchini: 1", "Red onion: 1", "Cherry tomatoes: 1 cup", "Feta: ¼ cup", "Lemons: 1", "Dried oregano", "Garlic: 2 cloves", "Olive oil", "Salt"],
+   "pasos": "Heat the oven to 425°F. Toss the chicken and chopped vegetables with oil, lemon juice, garlic, oregano and salt on a sheet pan. Roast 25 min. Scatter feta on top before serving."
+  },
+  {
+   "id": "chicken-noodle-soup",
+   "nombre": "Chicken noodle soup",
+   "tipo": "comida",
+   "minutos": 20,
+   "ingredientes": ["Chicken breasts: ½ lb", "Chicken broth: 4 cup", "Egg noodles: 1 ½ cup", "Carrots: 2", "Celery: 2", "Yellow onion: ½", "Parsley", "Salt", "Black pepper"],
+   "pasos": "Simmer the chicken in the broth with the diced vegetables for 15 min. Remove and shred the chicken, add the noodles and cook 6 min. Return the chicken, season and finish with parsley."
+  },
+  {
+   "id": "orange-chicken",
+   "nombre": "Orange chicken",
+   "tipo": "cena",
+   "minutos": 30,
+   "ingredientes": ["Chicken breasts: ¾ lb", "Cornstarch: ¼ cup", "Orange juice: ½ cup", "Soy sauce: 2 tbsp", "Brown sugar: 2 tbsp", "Garlic: 1 clove", "Fresh ginger", "Long-grain white rice: ¾ cup", "Green onions", "Vegetable oil"],
+   "pasos": "Cook the rice. Toss the chicken bites in cornstarch and fry them in oil until crisp. In another pan simmer juice, soy sauce, sugar, garlic and ginger until thick, then toss the chicken in it. Serve over rice with green onion."
+  },
+  {
+   "id": "chicken-and-sweet-potato-hash",
+   "nombre": "Chicken and sweet potato hash",
+   "tipo": "ambas",
+   "minutos": 35,
+   "ingredientes": ["Chicken thighs: ½ lb", "Sweet potatoes: 1 lb", "Bell pepper: 1", "Red onion: ½", "Eggs: 2", "Smoked paprika", "Olive oil", "Salt"],
+   "pasos": "Dice the sweet potatoes and cook them covered in oil 10 min. Add the diced chicken, pepper, onion and paprika and cook until browned. Make two wells, crack in the eggs, cover and cook until set."
+  },
+  {
+   "id": "stuffed-bell-peppers",
+   "nombre": "Stuffed bell peppers",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Ground turkey: ½ lb", "Bell pepper: 4", "Long-grain white rice: ⅓ cup", "Canned diced tomatoes: 1 can", "Yellow onion: ½", "Italian seasoning", "Shredded cheddar: ½ cup", "Salt"],
+   "pasos": "Heat the oven to 375°F. Cook the rice. Brown the turkey with the onion, add the tomatoes, rice and seasoning. Fill the halved peppers, top with cheese and bake 25 min."
+  },
+  {
+   "id": "chicken-pesto-paninis",
+   "nombre": "Chicken pesto paninis",
+   "tipo": "comida",
+   "minutos": 15,
+   "ingredientes": ["Rotisserie chicken: ¼ lb", "Sourdough bread: 4", "Pesto: 2 tbsp", "Mozzarella: 4 slices", "Tomatoes: 1", "Butter"],
+   "pasos": "Spread pesto on the bread and fill it with chicken, mozzarella and tomato. Butter the outside and cook in a skillet pressed with a pan, 3 min per side."
+  },
+  {
+   "id": "sesame-chicken-noodles",
+   "nombre": "Sesame chicken noodles",
+   "tipo": "cena",
+   "minutos": 30,
+   "ingredientes": ["Chicken breasts: ½ lb", "Spaghetti: ¼ lb", "Peanut butter: 2 tbsp", "Soy sauce: 2 tbsp", "Honey: 1 tbsp", "Rice vinegar: 1 tbsp", "Cucumber: 1", "Carrots: 1", "Green onions: 2", "Sesame seeds"],
+   "pasos": "Cook the chicken and the spaghetti. Whisk peanut butter, soy sauce, honey, vinegar and a little hot water. Toss with the noodles, sliced chicken, cucumber and shredded carrot, and top with green onion and sesame."
+  },
+  {
+   "id": "southern-fried-chicken",
+   "nombre": "Southern fried chicken",
+   "tipo": "ambas",
+   "minutos": 45,
+   "ingredientes": ["Chicken drumsticks: 1 ½ lb", "Buttermilk: 1 cup", "All-purpose flour: 1 cup", "Paprika: 1 tsp", "Garlic powder: 1 tsp", "Vegetable oil", "Salt", "Black pepper"],
+   "pasos": "Soak the chicken in buttermilk with salt for at least 15 min. Dredge it in flour seasoned with paprika, garlic powder, salt and pepper. Fry in 1 inch of oil at 325°F, about 12 min per side, until it reaches 165°F. Drain on a rack."
+  },
+  {
+   "id": "cobb-salad",
+   "nombre": "Cobb salad",
+   "tipo": "comida",
+   "minutos": 25,
+   "ingredientes": ["Chicken breasts: ½ lb", "Bacon: 4 slices", "Eggs: 2", "Avocados: 1", "Cherry tomatoes: 1 cup", "Romaine lettuce: 1", "Blue cheese: ¼ cup", "Ranch dressing"],
+   "pasos": "Hard-boil the eggs 10 min. Cook the chicken and the bacon. Arrange chopped lettuce with rows of chicken, bacon, egg, avocado, tomato and blue cheese and serve with dressing."
+  },
+  {
+   "id": "chicken-marsala",
+   "nombre": "Chicken marsala",
+   "tipo": "cena",
+   "minutos": 30,
+   "ingredientes": ["Chicken breasts: ¾ lb", "Mushrooms: ½ lb", "All-purpose flour: 2 tbsp", "Marsala wine: ½ cup", "Chicken broth: ½ cup", "Butter: 2 tbsp", "Garlic: 1 clove", "Egg noodles: ¼ lb", "Parsley", "Salt"],
+   "pasos": "Pound the chicken thin, dust with flour and salt and brown in butter. Set aside, cook the mushrooms and garlic, add the wine and broth and reduce by half. Return the chicken for 5 min. Serve over buttered noodles with parsley."
+  },
+  {
+   "id": "sausage-and-peppers-hoagies",
+   "nombre": "Sausage and peppers hoagies",
+   "tipo": "ambas",
+   "minutos": 20,
+   "ingredientes": ["Smoked sausage: ½ lb", "Bell pepper: 2", "Yellow onion: 1", "Garlic: 2 cloves", "Hoagie rolls: 2", "Olive oil", "Italian seasoning"],
+   "pasos": "Slice the sausage and brown it in oil. Add sliced peppers, onion, garlic and seasoning and cook until soft. Pile into toasted rolls."
+  },
+  {
+   "id": "chicken-alfredo",
+   "nombre": "Chicken alfredo",
+   "tipo": "cena",
+   "minutos": 35,
+   "ingredientes": ["Chicken breasts: ½ lb", "Fettuccine: ½ lb", "Heavy cream: ¾ cup", "Butter: 2 tbsp", "Parmesan: ½ cup", "Garlic: 2 cloves", "Broccoli: ½ lb", "Salt", "Black pepper"],
+   "pasos": "Boil the fettuccine, adding the broccoli for the last 3 min. Brown the sliced chicken in butter, add garlic and cream and simmer 3 min. Stir in Parmesan, toss with pasta and broccoli and season."
+  },
+  {
+   "id": "chicken-burrito-bowls",
+   "nombre": "Chicken burrito bowls",
+   "tipo": "comida",
+   "minutos": 20,
+   "ingredientes": ["Rotisserie chicken: ½ lb", "Long-grain white rice: ½ cup", "Canned black beans: 1 can", "Frozen corn: ½ cup", "Salsa: ½ cup", "Avocados: 1", "Limes: 1", "Cilantro", "Shredded cheddar"],
+   "pasos": "Cook the rice and stir in lime juice and cilantro. Warm the beans and corn. Build bowls with rice, beans, corn, chicken, salsa, avocado and cheese."
+  },
+  {
+   "id": "classic-cheeseburgers",
+   "nombre": "Classic cheeseburgers",
+   "tipo": "ambas",
+   "minutos": 30,
+   "ingredientes": ["Ground beef: ¾ lb", "Hamburger buns: 2", "American cheese: 2 slices", "Tomatoes: 1", "Red onion: ½", "Lettuce", "Pickles", "Ketchup", "Yellow mustard", "Frozen french fries: ¾ lb", "Salt", "Black pepper"],
+   "pasos": "Bake the fries as the package says. Shape the beef into 2 patties a little wider than the buns, salt and pepper them and cook in a hot skillet 4 min per side. Add the cheese for the last minute. Serve on toasted buns with the toppings."
+  },
+  {
+   "id": "spaghetti-and-meatballs",
+   "nombre": "Spaghetti and meatballs",
+   "tipo": "cena",
+   "minutos": 30,
+   "ingredientes": ["Ground beef: ½ lb", "Breadcrumbs: ¼ cup", "Eggs: 1", "Parmesan: ¼ cup", "Garlic: 1 clove", "Marinara sauce: 1 ½ cup", "Spaghetti: ½ lb", "Italian seasoning", "Olive oil", "Salt"],
+   "pasos": "Mix the beef with breadcrumbs, egg, Parmesan, garlic, seasoning and salt and roll into 10 meatballs. Brown them in oil, add the marinara and simmer 15 min. Toss with the cooked spaghetti."
+  },
+  {
+   "id": "classic-meatloaf",
+   "nombre": "Classic meatloaf",
+   "tipo": "cena",
+   "minutos": 75,
+   "ingredientes": ["Ground beef: 1 lb", "Breadcrumbs: ½ cup", "Milk: ¼ cup", "Eggs: 1", "Yellow onion: ½", "Ketchup: ⅓ cup", "Brown sugar: 1 tbsp", "Worcestershire sauce: 1 tbsp", "Russet potatoes: 1 lb", "Butter: 2 tbsp", "Salt", "Black pepper"],
+   "pasos": "Heat the oven to 350°F. Mix beef, breadcrumbs, milk, egg, grated onion, Worcestershire, salt and pepper and shape a loaf. Glaze with ketchup mixed with brown sugar and bake 1 hour. Boil the potatoes and mash them with butter, milk and salt. Leftovers make a great sandwich."
+  },
+  {
+   "id": "beef-tacos",
+   "nombre": "Beef tacos",
+   "tipo": "ambas",
+   "minutos": 25,
+   "ingredientes": ["Ground beef: ¾ lb", "Taco seasoning: 1 tbsp", "Taco shells: 6", "Iceberg lettuce: ¼", "Tomatoes: 1", "Shredded cheddar: ½ cup", "Sour cream", "Salsa"],
+   "pasos": "Brown the beef, drain the fat, add the seasoning and ⅓ cup water and simmer 5 min. Warm the shells and fill them with beef, lettuce, tomato, cheese, sour cream and salsa."
+  },
+  {
+   "id": "beef-chili",
+   "nombre": "Beef chili",
+   "tipo": "cena",
+   "minutos": 60,
+   "ingredientes": ["Ground beef: ¾ lb", "Canned kidney beans: 1 can", "Canned crushed tomatoes: 1 can", "Yellow onion: 1", "Bell pepper: 1", "Garlic: 2 cloves", "Chili powder: 1 tbsp", "Ground cumin: 1 tsp", "Shredded cheddar", "Sour cream", "Green onions"],
+   "pasos": "Brown the beef with the onion and pepper and drain. Add garlic and spices, then the tomatoes, beans and ½ cup water, and simmer 45 min. Serve with cheddar, sour cream and green onion."
+  },
+  {
+   "id": "slow-cooker-pot-roast",
+   "nombre": "Slow cooker pot roast",
+   "tipo": "cena",
+   "minutos": 180,
+   "ingredientes": ["Chuck roast: 2 lb", "Carrots: 3", "Yukon Gold potatoes: 1 lb", "Yellow onion: 1", "Beef broth: 1 cup", "Garlic: 3 cloves", "Worcestershire sauce: 1 tbsp", "Rosemary", "Salt", "Black pepper"],
+   "pasos": "Season and sear the roast on all sides. Put the vegetables in a slow cooker, set the roast on top, add broth, garlic, Worcestershire and rosemary. Cook on low 8 hours (or 3 hours in a Dutch oven at 325°F) until it falls apart. Leftovers keep for sandwiches."
+  },
+  {
+   "id": "philly-cheesesteaks",
+   "nombre": "Philly cheesesteaks",
+   "tipo": "ambas",
+   "minutos": 25,
+   "ingredientes": ["Ribeye steak: ½ lb", "Green bell pepper: 1", "Yellow onion: 1", "Provolone: 4 slices", "Hoagie rolls: 2", "Vegetable oil", "Salt", "Black pepper"],
+   "pasos": "Freeze the steak 20 min and slice it paper thin. Cook the sliced onion and pepper in oil until soft. Add the steak, season and cook 2 min, chopping it with the spatula. Lay the provolone on top to melt and scoop it into the rolls."
+  },
+  {
+   "id": "steak-with-garlic-butter",
+   "nombre": "Steak with garlic butter",
+   "tipo": "cena",
+   "minutos": 30,
+   "ingredientes": ["Sirloin steak: ¾ lb", "Butter: 2 tbsp", "Garlic: 2 cloves", "Asparagus: 1 bunch", "Russet potatoes: 2", "Sour cream", "Olive oil", "Salt", "Black pepper"],
+   "pasos": "Microwave the potatoes 8 min, then crisp them in the oven. Salt the steak and sear it in a very hot pan 4 min per side. Add butter and garlic and baste. Rest 5 min. Roast the asparagus with oil and salt. Serve the potatoes with sour cream."
+  },
+  {
+   "id": "beef-and-broccoli",
+   "nombre": "Beef and broccoli",
+   "tipo": "ambas",
+   "minutos": 30,
+   "ingredientes": ["Flank steak: ¾ lb", "Broccoli: ¾ lb", "Soy sauce: 3 tbsp", "Brown sugar: 1 tbsp", "Garlic: 2 cloves", "Fresh ginger", "Cornstarch: 2 tsp", "Long-grain white rice: ¾ cup", "Vegetable oil"],
+   "pasos": "Cook the rice. Slice the beef thin and toss with 1 tsp cornstarch. Sear it in a hot pan and set aside. Stir-fry the broccoli with a splash of water, add garlic, ginger, soy sauce, sugar and the rest of the cornstarch in ¼ cup water, return the beef and cook until glossy."
+  },
+  {
+   "id": "sloppy-joes",
+   "nombre": "Sloppy joes",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Ground beef: ¾ lb", "Yellow onion: ½", "Bell pepper: ½", "Ketchup: ½ cup", "Tomato sauce: ½ can", "Brown sugar: 1 tbsp", "Worcestershire sauce: 1 tsp", "Yellow mustard: 1 tsp", "Hamburger buns: 2", "Coleslaw mix"],
+   "pasos": "Brown the beef with the onion and pepper and drain. Stir in ketchup, tomato sauce, sugar, Worcestershire and mustard and simmer 15 min. Spoon onto buns and serve with coleslaw."
+  },
+  {
+   "id": "shepherd-s-pie",
+   "nombre": "Shepherd's pie",
+   "tipo": "cena",
+   "minutos": 50,
+   "ingredientes": ["Ground beef: ¾ lb", "Yellow onion: 1", "Carrots: 2", "Frozen peas: ½ cup", "Tomato paste: 1 tbsp", "Beef broth: ½ cup", "Worcestershire sauce: 1 tbsp", "Russet potatoes: 1 ½ lb", "Butter: 2 tbsp", "Milk: ¼ cup", "Salt"],
+   "pasos": "Heat the oven to 400°F. Boil the potatoes and mash them with butter, milk and salt. Brown the beef with onion and carrot, add tomato paste, broth, Worcestershire and peas and simmer 10 min. Spread in a dish, cover with the mash and bake 20 min."
+  },
+  {
+   "id": "cheeseburger-macaroni",
+   "nombre": "Cheeseburger macaroni",
+   "tipo": "ambas",
+   "minutos": 25,
+   "ingredientes": ["Ground beef: ½ lb", "Elbow macaroni: ½ lb", "Beef broth: 2 cup", "Shredded cheddar: 1 cup", "Milk: ½ cup", "Yellow onion: ½", "Ketchup: 1 tbsp", "Yellow mustard: 1 tsp", "Salt"],
+   "pasos": "Brown the beef with the onion. Add the macaroni, broth and milk, cover and simmer 10 min, stirring, until the pasta is tender. Stir in cheddar, ketchup and mustard."
+  },
+  {
+   "id": "beef-stew",
+   "nombre": "Beef stew",
+   "tipo": "cena",
+   "minutos": 120,
+   "ingredientes": ["Beef stew meat: 1 lb", "Yukon Gold potatoes: ¾ lb", "Carrots: 3", "Celery: 2", "Yellow onion: 1", "Tomato paste: 2 tbsp", "Beef broth: 3 cup", "All-purpose flour: 2 tbsp", "Garlic: 2 cloves", "Thyme", "Vegetable oil", "Salt", "Black pepper"],
+   "pasos": "Toss the beef in flour, salt and pepper and brown it in batches. Soften the onion and garlic, stir in tomato paste, add the broth, thyme and beef and simmer covered 1 hour. Add the chopped potatoes, carrots and celery and cook 40 min more."
+  },
+  {
+   "id": "korean-beef-rice-bowls",
+   "nombre": "Korean beef rice bowls",
+   "tipo": "ambas",
+   "minutos": 30,
+   "ingredientes": ["Ground beef: ¾ lb", "Soy sauce: 3 tbsp", "Brown sugar: 2 tbsp", "Garlic: 3 cloves", "Fresh ginger", "Sesame oil: 1 tsp", "Long-grain white rice: ¾ cup", "Cucumber: 1", "Green onions: 3", "Sesame seeds"],
+   "pasos": "Cook the rice. Brown the beef, add garlic and ginger, then soy sauce, sugar and sesame oil and simmer 3 min. Serve over rice with sliced cucumber, green onion and sesame seeds."
+  },
+  {
+   "id": "baked-ziti",
+   "nombre": "Baked ziti",
+   "tipo": "cena",
+   "minutos": 45,
+   "ingredientes": ["Ground beef: ½ lb", "Penne: ½ lb", "Marinara sauce: 2 cup", "Ricotta: ½ cup", "Mozzarella: 1 cup", "Parmesan: ¼ cup", "Italian seasoning", "Garlic: 1 clove"],
+   "pasos": "Heat the oven to 375°F. Boil the pasta 2 min less than the package says. Brown the beef with garlic and add the sauce. Mix with the pasta and dollops of ricotta, top with mozzarella and Parmesan and bake 20 min."
+  },
+  {
+   "id": "roast-beef-sandwiches",
+   "nombre": "Roast beef sandwiches",
+   "tipo": "comida",
+   "minutos": 15,
+   "ingredientes": ["Deli roast beef: ¼ lb", "French bread: 1", "Provolone: 2 slices", "Horseradish sauce: 2 tbsp", "Red onion: ¼", "Arugula"],
+   "pasos": "Split the bread, spread with horseradish sauce, layer roast beef, provolone, onion and arugula and toast until the cheese melts."
+  },
+  {
+   "id": "steak-fajitas",
+   "nombre": "Steak fajitas",
+   "tipo": "cena",
+   "minutos": 35,
+   "ingredientes": ["Flank steak: ¾ lb", "Bell pepper: 2", "Yellow onion: 1", "Limes: 1", "Fajita seasoning: 1 tbsp", "Flour tortillas: 6", "Guacamole", "Sour cream", "Vegetable oil"],
+   "pasos": "Rub the steak with seasoning and lime juice and sear it 4 min per side. Rest and slice against the grain. Cook the sliced peppers and onion until charred and serve everything in tortillas with guacamole and sour cream."
+  },
+  {
+   "id": "beef-enchilada-casserole",
+   "nombre": "Beef enchilada casserole",
+   "tipo": "ambas",
+   "minutos": 40,
+   "ingredientes": ["Ground beef: ½ lb", "Corn tortillas: 6", "Enchilada sauce: 1 can", "Canned black beans: 1 can", "Shredded cheddar: 1 cup", "Yellow onion: ½", "Green onions"],
+   "pasos": "Heat the oven to 375°F. Brown the beef with the onion and stir in the beans. Layer tortillas, beef, sauce and cheese twice in a baking dish and bake 20 min. Top with green onion."
+  },
+  {
+   "id": "salisbury-steak",
+   "nombre": "Salisbury steak",
+   "tipo": "cena",
+   "minutos": 30,
+   "ingredientes": ["Ground beef: ¾ lb", "Breadcrumbs: ¼ cup", "Eggs: 1", "Mushrooms: ½ lb", "Yellow onion: 1", "Beef broth: 1 cup", "All-purpose flour: 1 tbsp", "Butter: 1 tbsp", "Egg noodles: ¼ lb", "Salt", "Black pepper"],
+   "pasos": "Mix the beef, breadcrumbs, egg, salt and pepper into 2 oval patties and brown them. Cook the sliced onion and mushrooms in butter, stir in the flour, then the broth. Return the patties and simmer 10 min. Serve over noodles."
+  },
+  {
+   "id": "pork-chops-with-apples",
+   "nombre": "Pork chops with apples",
+   "tipo": "ambas",
+   "minutos": 30,
+   "ingredientes": ["Pork chops: 2", "Apples: 2", "Yellow onion: ½", "Apple cider vinegar: 1 tbsp", "Brown sugar: 1 tbsp", "Butter: 1 tbsp", "Green beans: ½ lb", "Thyme", "Salt", "Black pepper"],
+   "pasos": "Season and sear the chops 4 min per side and set aside. Cook the sliced apples and onion in butter with thyme, sugar and vinegar until soft. Return the chops for 3 min. Serve with steamed green beans."
+  },
+  {
+   "id": "pulled-pork-sandwiches",
+   "nombre": "Pulled pork sandwiches",
+   "tipo": "cena",
+   "minutos": 240,
+   "ingredientes": ["Pork shoulder: 2 lb", "BBQ sauce: 1 cup", "Brown sugar: 2 tbsp", "Paprika: 1 tbsp", "Garlic powder: 1 tsp", "Hamburger buns: 4", "Coleslaw mix: ½ lb", "Mayonnaise: 3 tbsp", "Apple cider vinegar: 2 tbsp", "Salt"],
+   "pasos": "Rub the pork with sugar, paprika, garlic powder and salt. Cook it in a slow cooker with ½ cup vinegar and water on low 8 hours (or covered at 300°F for 4 hours). Shred and mix with BBQ sauce. Serve on buns with coleslaw; it makes enough for leftovers."
+  },
+  {
+   "id": "pork-tenderloin-with-sweet-potatoes",
+   "nombre": "Pork tenderloin with sweet potatoes",
+   "tipo": "ambas",
+   "minutos": 35,
+   "ingredientes": ["Pork tenderloin: 1 lb", "Sweet potatoes: 1 lb", "Dijon mustard: 1 tbsp", "Honey: 1 tbsp", "Garlic: 2 cloves", "Rosemary", "Olive oil", "Salt", "Black pepper"],
+   "pasos": "Heat the oven to 425°F. Roast the cubed sweet potatoes with oil and salt 10 min. Brown the tenderloin in a skillet, brush with mustard, honey and garlic and add it to the pan. Roast 15–20 min, to 145°F. Rest 5 min and slice."
+  },
+  {
+   "id": "baby-back-ribs",
+   "nombre": "Baby back ribs",
+   "tipo": "cena",
+   "minutos": 60,
+   "ingredientes": ["Pork ribs: 2 lb", "BBQ sauce: ¾ cup", "Brown sugar: 2 tbsp", "Paprika: 1 tbsp", "Garlic powder: 1 tsp", "Corn on the cob: 2", "Butter", "Salt"],
+   "pasos": "Rub the ribs with sugar, paprika, garlic powder and salt, wrap them in foil and bake at 300°F for 2 ½ hours. Unwrap, brush with BBQ sauce and broil or grill a few minutes until sticky. Serve with buttered corn."
+  },
+  {
+   "id": "ham-and-cheese-sliders",
+   "nombre": "Ham and cheese sliders",
+   "tipo": "ambas",
+   "minutos": 25,
+   "ingredientes": ["Deli ham: ¼ lb", "Swiss cheese: 4 slices", "Dinner rolls: 6", "Butter: 2 tbsp", "Dijon mustard: 1 tsp", "Poppy seeds"],
+   "pasos": "Heat the oven to 350°F. Split the rolls in one block, fill with ham and cheese and put the tops back. Brush with butter mixed with mustard and poppy seeds and bake covered 15 min, then uncovered 5 min."
+  },
+  {
+   "id": "blt-sandwiches",
+   "nombre": "BLT sandwiches",
+   "tipo": "comida",
+   "minutos": 20,
+   "ingredientes": ["Bacon: 6 slices", "Sandwich bread: 4", "Tomatoes: 1", "Lettuce", "Mayonnaise"],
+   "pasos": "Cook the bacon until crisp and toast the bread. Spread with mayo and layer lettuce, thick tomato slices and bacon."
+  },
+  {
+   "id": "sausage-and-peppers-with-rice",
+   "nombre": "Sausage and peppers with rice",
+   "tipo": "cena",
+   "minutos": 35,
+   "ingredientes": ["Italian sausage: ¾ lb", "Bell pepper: 2", "Yellow onion: 1", "Canned diced tomatoes: 1 can", "Garlic: 2 cloves", "Long-grain white rice: ¾ cup", "Olive oil"],
+   "pasos": "Cook the rice. Brown the sausages, then slice them. Cook the peppers, onion and garlic in the same pan, add the tomatoes and the sausage and simmer 10 min. Serve over rice."
+  },
+  {
+   "id": "ham-and-potato-soup",
+   "nombre": "Ham and potato soup",
+   "tipo": "ambas",
+   "minutos": 35,
+   "ingredientes": ["Ham: ½ lb", "Russet potatoes: 1 lb", "Yellow onion: 1", "Celery: 1", "Chicken broth: 2 cup", "Milk: 1 cup", "Butter: 2 tbsp", "All-purpose flour: 2 tbsp", "Shredded cheddar", "Green onions"],
+   "pasos": "Soften onion and celery in butter, stir in flour, then broth and milk. Add cubed potatoes and simmer 15 min, then the diced ham. Mash a few potatoes to thicken. Top with cheddar and green onion."
+  },
+  {
+   "id": "breakfast-for-dinner-sausage-and-pancakes",
+   "nombre": "Breakfast for dinner: sausage and pancakes",
+   "tipo": "cena",
+   "minutos": 30,
+   "ingredientes": ["Breakfast sausage: ½ lb", "Pancake mix: 1 ½ cup", "Milk: 1 cup", "Eggs: 3", "Maple syrup", "Butter", "Strawberries: 1 cup"],
+   "pasos": "Make the pancake batter with mix, milk and 1 egg and cook pancakes on a buttered griddle. Brown the sausage links and scramble the remaining eggs. Serve with syrup and strawberries."
+  },
+  {
+   "id": "pork-fried-rice",
+   "nombre": "Pork fried rice",
+   "tipo": "ambas",
+   "minutos": 25,
+   "ingredientes": ["Ham: ¼ lb", "Rice: 2 cup", "Eggs: 2", "Frozen peas: ½ cup", "Carrots: 1", "Green onions: 2", "Soy sauce: 3 tbsp", "Vegetable oil"],
+   "pasos": "Use cold cooked rice. Scramble the eggs and set aside. Fry diced ham and carrot, add rice, peas and soy sauce and stir-fry until hot. Fold in the egg and green onion."
+  },
+  {
+   "id": "smoked-sausage-skillet",
+   "nombre": "Smoked sausage skillet",
+   "tipo": "cena",
+   "minutos": 30,
+   "ingredientes": ["Smoked sausage: ½ lb", "Red potatoes: 1 lb", "Green beans: ½ lb", "Yellow onion: ½", "Garlic powder", "Paprika", "Olive oil", "Salt"],
+   "pasos": "Microwave the cubed potatoes 5 min. Brown the sliced sausage, add potatoes, onion and spices and cook until crispy. Add the green beans with a splash of water, cover and cook 5 min."
+  },
+  {
+   "id": "hot-dogs-with-chili",
+   "nombre": "Hot dogs with chili",
+   "tipo": "ambas",
+   "minutos": 25,
+   "ingredientes": ["Hot dogs: 4", "Hot dog buns: 4", "Canned chili: 1 can", "Yellow onion: ½", "Shredded cheddar: ½ cup", "Yellow mustard"],
+   "pasos": "Grill or pan-fry the hot dogs. Warm the chili. Put the hot dogs in toasted buns and top with chili, diced onion, cheddar and mustard."
+  },
+  {
+   "id": "pork-carnitas-tacos",
+   "nombre": "Pork carnitas tacos",
+   "tipo": "cena",
+   "minutos": 45,
+   "ingredientes": ["Pork shoulder: 1 ½ lb", "Oranges: 1", "Limes: 1", "Garlic: 3 cloves", "Ground cumin: 1 tsp", "Dried oregano", "Corn tortillas: 8", "Red onion: ½", "Cilantro", "Salsa", "Salt"],
+   "pasos": "Cut the pork into chunks and simmer in a covered pot with orange and lime juice, garlic, cumin, oregano, salt and water to cover for 1 ½ hours. Uncover, boil off the liquid and let the pork crisp in its fat. Shred and serve in tortillas with onion, cilantro and salsa."
+  },
+  {
+   "id": "steak-salad",
+   "nombre": "Steak salad",
+   "tipo": "ambas",
+   "minutos": 20,
+   "ingredientes": ["Sirloin steak: ½ lb", "Spring mix: 4 cup", "Cherry tomatoes: 1 cup", "Red onion: ¼", "Blue cheese: ¼ cup", "Balsamic vinegar: 2 tbsp", "Olive oil", "Salt", "Black pepper"],
+   "pasos": "Season and sear the steak 4 min per side, rest and slice it thin. Toss greens, tomatoes and onion with oil, balsamic and salt. Top with steak and blue cheese."
+  },
+  {
+   "id": "pork-chops-with-mashed-potatoes-and-gravy",
+   "nombre": "Pork chops with mashed potatoes and gravy",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Pork chops: 2", "Russet potatoes: 1 lb", "Butter: 3 tbsp", "Milk: ¼ cup", "All-purpose flour: 1 tbsp", "Chicken broth: 1 cup", "Frozen corn: 1 cup", "Salt", "Black pepper"],
+   "pasos": "Boil and mash the potatoes with butter and milk. Season and pan-fry the chops 4 min per side. Stir flour into the drippings, whisk in broth and simmer to a gravy. Heat the corn and serve."
+  },
+  {
+   "id": "mini-meatloaves-with-green-beans",
+   "nombre": "Mini meatloaves with green beans",
+   "tipo": "ambas",
+   "minutos": 30,
+   "ingredientes": ["Ground beef: ¾ lb", "Breadcrumbs: ¼ cup", "Eggs: 1", "Ketchup: ¼ cup", "Yellow onion: ¼", "Green beans: ½ lb", "Olive oil", "Salt", "Black pepper"],
+   "pasos": "Heat the oven to 425°F. Mix beef, breadcrumbs, egg, grated onion, salt and pepper, shape 4 small loaves on a sheet pan and top with ketchup. Add the green beans tossed with oil and salt and bake 20 min."
+  },
+  {
+   "id": "baked-mac-and-cheese",
+   "nombre": "Baked mac and cheese",
+   "tipo": "ambas",
+   "minutos": 30,
+   "ingredientes": ["Elbow macaroni: ½ lb", "Shredded cheddar: 2 cup", "Milk: 1 ½ cup", "Butter: 2 tbsp", "All-purpose flour: 2 tbsp", "Panko: ¼ cup", "Yellow mustard: 1 tsp", "Salt"],
+   "pasos": "Heat the oven to 375°F. Boil the macaroni 2 min less than the package says. Melt the butter, whisk in the flour, then the milk, and cook until thick. Stir in mustard, salt and most of the cheese, then the pasta. Top with the rest of the cheese and the panko and bake 15 min."
+  },
+  {
+   "id": "shrimp-scampi",
+   "nombre": "Shrimp scampi",
+   "tipo": "cena",
+   "minutos": 25,
+   "ingredientes": ["Shrimp: ¾ lb", "Spaghetti: ½ lb", "Garlic: 4 cloves", "Butter: 3 tbsp", "White wine: ⅓ cup", "Lemons: 1", "Red pepper flakes", "Parsley", "Olive oil", "Salt"],
+   "pasos": "Boil the spaghetti. Cook the garlic and pepper flakes in butter and oil, add the shrimp and cook 2 min. Pour in the wine and lemon juice and simmer 2 min. Toss with the pasta and parsley."
+  },
+  {
+   "id": "garlic-butter-salmon",
+   "nombre": "Garlic butter salmon",
+   "tipo": "ambas",
+   "minutos": 25,
+   "ingredientes": ["Salmon fillets: ¾ lb", "Butter: 2 tbsp", "Garlic: 2 cloves", "Lemons: 1", "Asparagus: 1 bunch", "Brown rice: ½ cup", "Olive oil", "Salt", "Black pepper"],
+   "pasos": "Cook the rice. Heat the oven to 400°F. Put the salmon and asparagus on a sheet pan, season, top the salmon with garlic butter and lemon slices and roast 12–15 min."
+  },
+  {
+   "id": "fish-tacos",
+   "nombre": "Fish tacos",
+   "tipo": "cena",
+   "minutos": 25,
+   "ingredientes": ["Tilapia fillets: ¾ lb", "Chili powder: 1 tsp", "Corn tortillas: 6", "Coleslaw mix: 2 cup", "Sour cream: ¼ cup", "Limes: 1", "Avocados: 1", "Cilantro", "Hot sauce", "Vegetable oil", "Salt"],
+   "pasos": "Season the fish with chili powder and salt and pan-fry 3 min per side. Mix sour cream with lime juice and hot sauce. Fill warm tortillas with flaked fish, slaw, avocado, cilantro and the sauce."
+  },
+  {
+   "id": "tuna-salad-sandwiches",
+   "nombre": "Tuna salad sandwiches",
+   "tipo": "comida",
+   "minutos": 15,
+   "ingredientes": ["Canned tuna: 2 can", "Mayonnaise: ¼ cup", "Celery: 1", "Pickles: 2", "Lemons: ½", "Sandwich bread: 4", "Lettuce", "Salt", "Black pepper"],
+   "pasos": "Drain the tuna and mix it with mayo, diced celery and pickle, lemon juice, salt and pepper. Make sandwiches with lettuce."
+  },
+  {
+   "id": "shrimp-and-grits",
+   "nombre": "Shrimp and grits",
+   "tipo": "cena",
+   "minutos": 30,
+   "ingredientes": ["Shrimp: ¾ lb", "Grits: ½ cup", "Shredded cheddar: ½ cup", "Butter: 2 tbsp", "Bacon: 3 slices", "Green onions: 2", "Garlic: 1 clove", "Lemons: ½", "Cajun seasoning: 1 tsp", "Salt"],
+   "pasos": "Cook the grits in 2 cups water with salt for 15 min and stir in butter and cheddar. Cook the bacon, then sauté the shrimp with Cajun seasoning and garlic in the fat. Add lemon juice, the crumbled bacon and green onion and spoon over the grits."
+  },
+  {
+   "id": "baked-cod-with-lemon-and-herbs",
+   "nombre": "Baked cod with lemon and herbs",
+   "tipo": "ambas",
+   "minutos": 30,
+   "ingredientes": ["Cod fillets: ¾ lb", "Lemons: 1", "Butter: 2 tbsp", "Panko: ¼ cup", "Parsley", "Green beans: ½ lb", "Red potatoes: ¾ lb", "Olive oil", "Salt"],
+   "pasos": "Heat the oven to 400°F. Roast the halved potatoes with oil and salt 15 min. Add the cod topped with panko, parsley, melted butter and lemon zest and the green beans, and roast 12 min more."
+  },
+  {
+   "id": "salmon-teriyaki-bowls",
+   "nombre": "Salmon teriyaki bowls",
+   "tipo": "cena",
+   "minutos": 30,
+   "ingredientes": ["Salmon fillets: ¾ lb", "Teriyaki sauce: ¼ cup", "Long-grain white rice: ¾ cup", "Edamame: 1 cup", "Cucumber: 1", "Avocados: 1", "Sesame seeds"],
+   "pasos": "Cook the rice. Brush the salmon with teriyaki and bake at 400°F for 12 min, brushing once more. Cook the edamame. Serve over rice with cucumber, avocado and sesame seeds."
+  },
+  {
+   "id": "crab-cakes",
+   "nombre": "Crab cakes",
+   "tipo": "ambas",
+   "minutos": 20,
+   "ingredientes": ["Crab meat: ½ lb", "Mayonnaise: 2 tbsp", "Eggs: 1", "Panko: ⅓ cup", "Dijon mustard: 1 tsp", "Old Bay seasoning: 1 tsp", "Lemons: 1", "Spring mix: 3 cup", "Butter"],
+   "pasos": "Gently mix crab, mayo, egg, panko, mustard and Old Bay and shape 4 cakes. Chill 10 min, then cook in butter 4 min per side. Serve with lemon wedges and a green salad."
+  },
+  {
+   "id": "shrimp-boil",
+   "nombre": "Shrimp boil",
+   "tipo": "cena",
+   "minutos": 35,
+   "ingredientes": ["Shrimp: ¾ lb", "Smoked sausage: ¼ lb", "Red potatoes: ¾ lb", "Corn on the cob: 2", "Old Bay seasoning: 2 tbsp", "Lemons: 1", "Butter: 3 tbsp", "Garlic: 2 cloves"],
+   "pasos": "Boil the potatoes in water with Old Bay and lemon for 12 min. Add the sausage and corn for 6 min, then the shrimp for 3 min. Drain and toss with garlic butter."
+  },
+  {
+   "id": "pasta-primavera",
+   "nombre": "Pasta primavera",
+   "tipo": "ambas",
+   "minutos": 25,
+   "ingredientes": ["Penne: ½ lb", "Zucchini: 1", "Bell pepper: 1", "Cherry tomatoes: 1 cup", "Broccoli: ½ lb", "Garlic: 2 cloves", "Parmesan: ¼ cup", "Olive oil", "Basil", "Salt"],
+   "pasos": "Boil the pasta, adding the broccoli for the last 3 min. Sauté zucchini, pepper and garlic in oil, then the tomatoes. Toss with the pasta, Parmesan and basil."
+  },
+  {
+   "id": "vegetable-lasagna",
+   "nombre": "Vegetable lasagna",
+   "tipo": "cena",
+   "minutos": 60,
+   "ingredientes": ["Lasagna noodles: 6", "Ricotta: 1 cup", "Mozzarella: 1 ½ cup", "Parmesan: ¼ cup", "Marinara sauce: 2 cup", "Baby spinach: 4 cup", "Zucchini: 1", "Mushrooms: ½ lb", "Eggs: 1"],
+   "pasos": "Heat the oven to 375°F. Sauté the zucchini, mushrooms and spinach. Mix ricotta with egg and Parmesan. Layer sauce, noodles, ricotta, vegetables and mozzarella three times. Cover with foil and bake 35 min, then uncovered 10 min. Makes leftovers."
+  },
+  {
+   "id": "fettuccine-alfredo",
+   "nombre": "Fettuccine alfredo",
+   "tipo": "ambas",
+   "minutos": 20,
+   "ingredientes": ["Fettuccine: ½ lb", "Butter: 3 tbsp", "Heavy cream: ¾ cup", "Parmesan: ¾ cup", "Garlic: 1 clove", "Parsley", "Black pepper", "Salt"],
+   "pasos": "Boil the pasta. Melt the butter with garlic, add the cream and simmer 3 min. Stir in Parmesan and toss with the pasta and a splash of the cooking water. Finish with pepper and parsley."
+  },
+  {
+   "id": "black-bean-burgers",
+   "nombre": "Black bean burgers",
+   "tipo": "cena",
+   "minutos": 30,
+   "ingredientes": ["Canned black beans: 1 can", "Breadcrumbs: ½ cup", "Eggs: 1", "Ground cumin: 1 tsp", "Garlic powder", "Hamburger buns: 2", "Avocados: 1", "Pepper jack cheese: 2 slices", "Salsa", "Olive oil"],
+   "pasos": "Mash the drained beans and mix with breadcrumbs, egg and spices. Shape 2 patties and pan-fry 5 min per side, adding the cheese at the end. Serve on buns with avocado and salsa."
+  },
+  {
+   "id": "veggie-fried-rice",
+   "nombre": "Veggie fried rice",
+   "tipo": "ambas",
+   "minutos": 25,
+   "ingredientes": ["Rice: 2 cup", "Eggs: 3", "Frozen vegetables: 1 ½ cup", "Green onions: 3", "Soy sauce: 3 tbsp", "Sesame oil: 1 tsp", "Garlic: 1 clove", "Vegetable oil"],
+   "pasos": "Use cold cooked rice. Scramble the eggs and set aside. Stir-fry the vegetables and garlic, add the rice and soy sauce and fry until hot. Fold in the eggs, sesame oil and green onion."
+  },
+  {
+   "id": "pesto-pasta-with-sausage",
+   "nombre": "Pesto pasta with sausage",
+   "tipo": "cena",
+   "minutos": 25,
+   "ingredientes": ["Penne: ½ lb", "Pesto: ⅓ cup", "Smoked sausage: ½ lb", "Cherry tomatoes: 1 cup", "Baby spinach: 2 cup", "Parmesan"],
+   "pasos": "Boil the pasta. Brown the sliced sausage, add the tomatoes and spinach until wilted. Toss with the pasta and pesto and top with Parmesan."
+  },
+  {
+   "id": "cheese-pizza-night",
+   "nombre": "Cheese pizza night",
+   "tipo": "ambas",
+   "minutos": 30,
+   "ingredientes": ["Pizza dough: 1 lb", "Marinara sauce: ½ cup", "Mozzarella: 1 ½ cup", "Pepperoni: 2 oz", "Italian seasoning", "Olive oil"],
+   "pasos": "Heat the oven to 475°F. Stretch the dough on an oiled sheet pan, spread the sauce, cover with mozzarella and pepperoni and sprinkle with seasoning. Bake 12–15 min until golden."
+  },
+  {
+   "id": "caprese-salad-with-grilled-bread",
+   "nombre": "Caprese salad with grilled bread",
+   "tipo": "comida",
+   "minutos": 20,
+   "ingredientes": ["Tomatoes: 3", "Mozzarella: ½ lb", "Basil", "Sourdough bread: 4", "Balsamic vinegar", "Olive oil", "Salt"],
+   "pasos": "Slice the tomatoes and mozzarella and alternate them with basil. Drizzle with oil and balsamic and sprinkle with salt. Grill the bread with oil."
+  },
+  {
+   "id": "eggplant-parmesan",
+   "nombre": "Eggplant parmesan",
+   "tipo": "cena",
+   "minutos": 35,
+   "ingredientes": ["Eggplant: 1", "Eggs: 1", "Breadcrumbs: ¾ cup", "Parmesan: ½ cup", "Marinara sauce: 1 ½ cup", "Mozzarella: 1 cup", "Spaghetti: ¼ lb", "Olive oil", "Salt"],
+   "pasos": "Heat the oven to 400°F. Slice the eggplant, dip in egg and breadcrumbs mixed with Parmesan and bake on an oiled pan 20 min, turning once. Layer with sauce and mozzarella and bake 15 min. Serve with spaghetti."
+  },
+  {
+   "id": "grilled-cheese-and-tomato-soup",
+   "nombre": "Grilled cheese and tomato soup",
+   "tipo": "ambas",
+   "minutos": 20,
+   "ingredientes": ["Sandwich bread: 4", "American cheese: 4 slices", "Cheddar cheese: 2 slices", "Butter: 2 tbsp", "Canned crushed tomatoes: 1 can", "Vegetable broth: 1 cup", "Heavy cream: ¼ cup", "Garlic: 1 clove", "Basil"],
+   "pasos": "Simmer the tomatoes, broth and garlic 10 min, blend and stir in the cream. Butter the bread, fill with cheese and cook in a skillet until golden on both sides."
+  },
+  {
+   "id": "spinach-and-mushroom-quesadillas",
+   "nombre": "Spinach and mushroom quesadillas",
+   "tipo": "cena",
+   "minutos": 30,
+   "ingredientes": ["Flour tortillas: 4", "Baby spinach: 3 cup", "Mushrooms: ½ lb", "Monterey Jack: 1 ½ cup", "Garlic: 1 clove", "Salsa", "Sour cream", "Olive oil"],
+   "pasos": "Sauté the mushrooms and garlic, then wilt the spinach. Fill the tortillas with the vegetables and cheese and cook in a skillet until crisp. Serve with salsa and sour cream."
+  },
+  {
+   "id": "bean-and-cheese-burritos",
+   "nombre": "Bean and cheese burritos",
+   "tipo": "ambas",
+   "minutos": 25,
+   "ingredientes": ["Refried beans: 1 can", "Flour tortillas: 4", "Shredded cheddar: 1 cup", "Long-grain white rice: ½ cup", "Salsa: ½ cup", "Sour cream", "Romaine lettuce: ¼"],
+   "pasos": "Cook the rice and mix it with half the salsa. Warm the beans. Fill the tortillas with beans, rice, cheese and lettuce, roll them up and toast seam side down. Serve with salsa and sour cream."
+  },
+  {
+   "id": "veggie-chili",
+   "nombre": "Veggie chili",
+   "tipo": "cena",
+   "minutos": 35,
+   "ingredientes": ["Canned black beans: 1 can", "Canned kidney beans: 1 can", "Canned diced tomatoes: 1 can", "Sweet potatoes: 1", "Yellow onion: 1", "Bell pepper: 1", "Garlic: 2 cloves", "Chili powder: 1 tbsp", "Ground cumin: 1 tsp", "Vegetable broth: 1 cup", "Olive oil"],
+   "pasos": "Sauté the onion, pepper and diced sweet potato in oil 5 min. Add garlic and spices, then tomatoes, beans and broth, and simmer 25 min until the sweet potato is soft."
+  },
+  {
+   "id": "shrimp-tacos-with-mango-salsa",
+   "nombre": "Shrimp tacos with mango salsa",
+   "tipo": "ambas",
+   "minutos": 30,
+   "ingredientes": ["Shrimp: ¾ lb", "Mango: 1", "Red onion: ¼", "Jalapeño: 1", "Limes: 2", "Cilantro", "Corn tortillas: 6", "Chili powder: 1 tsp", "Coleslaw mix: 1 cup", "Olive oil", "Salt"],
+   "pasos": "Dice the mango, onion and jalapeño and mix with lime juice and cilantro. Season the shrimp with chili powder and salt and sear 2 min per side. Serve in tortillas with slaw and the salsa."
+  },
+  {
+   "id": "tuna-noodle-casserole",
+   "nombre": "Tuna noodle casserole",
+   "tipo": "cena",
+   "minutos": 25,
+   "ingredientes": ["Egg noodles: ¼ lb", "Canned tuna: 2 can", "Cream of mushroom soup: 1 can", "Milk: ½ cup", "Frozen peas: 1 cup", "Shredded cheddar: ½ cup", "Breadcrumbs: ¼ cup", "Butter: 1 tbsp"],
+   "pasos": "Heat the oven to 375°F. Boil the noodles. Mix the soup with the milk, tuna, peas and noodles and spread in a dish. Top with cheddar and buttered breadcrumbs and bake 20 min."
+  },
+  {
+   "id": "blackened-catfish-with-rice",
+   "nombre": "Blackened catfish with rice",
+   "tipo": "ambas",
+   "minutos": 25,
+   "ingredientes": ["Catfish fillets: ¾ lb", "Cajun seasoning: 1 tbsp", "Butter: 2 tbsp", "Long-grain white rice: ¾ cup", "Green beans: ½ lb", "Lemons: 1"],
+   "pasos": "Cook the rice. Coat the fish with Cajun seasoning and cook in butter in a very hot skillet 3 min per side. Steam the green beans. Serve with lemon wedges."
+  },
+  {
+   "id": "clam-linguine",
+   "nombre": "Clam linguine",
+   "tipo": "cena",
+   "minutos": 20,
+   "ingredientes": ["Linguine: ½ lb", "Clams: 1 ½ lb", "Garlic: 3 cloves", "White wine: ½ cup", "Butter: 1 tbsp", "Red pepper flakes", "Parsley", "Olive oil"],
+   "pasos": "Boil the pasta. Cook the garlic and pepper flakes in oil, add the scrubbed clams and wine, cover and steam until they open. Stir in butter and parsley and toss with the pasta."
+  },
+  {
+   "id": "avocado-toast-with-eggs",
+   "nombre": "Avocado toast with eggs",
+   "tipo": "ambas",
+   "minutos": 15,
+   "ingredientes": ["Sourdough bread: 4", "Avocados: 2", "Eggs: 4", "Cherry tomatoes: 1 cup", "Limes: ½", "Red pepper flakes", "Salt"],
+   "pasos": "Toast the bread and mash the avocado with lime and salt. Fry or poach the eggs. Spread the avocado on the toast, top with eggs, halved tomatoes and pepper flakes."
+  },
+  {
+   "id": "stuffed-baked-potatoes",
+   "nombre": "Stuffed baked potatoes",
+   "tipo": "cena",
+   "minutos": 30,
+   "ingredientes": ["Russet potatoes: 2", "Broccoli: ½ lb", "Shredded cheddar: 1 cup", "Sour cream: ¼ cup", "Bacon: 3 slices", "Green onions: 2", "Butter", "Salt"],
+   "pasos": "Microwave the potatoes 10 min, then crisp them in the oven. Steam the broccoli and cook the bacon. Split the potatoes, fluff with butter and salt and top with broccoli, cheese, sour cream, bacon and green onion."
+  },
+  {
+   "id": "greek-salad-with-chickpeas",
+   "nombre": "Greek salad with chickpeas",
+   "tipo": "comida",
+   "minutos": 15,
+   "ingredientes": ["Canned chickpeas: 1 can", "Cucumber: 1", "Cherry tomatoes: 1 cup", "Red onion: ¼", "Feta: ½ cup", "Olives: ¼ cup", "Dried oregano", "Red wine vinegar: 1 tbsp", "Olive oil"],
+   "pasos": "Rinse the chickpeas and toss with the chopped cucumber, tomatoes, onion and olives. Dress with oil, vinegar and oregano and crumble the feta on top."
+  },
+  {
+   "id": "pasta-with-meat-sauce",
+   "nombre": "Pasta with meat sauce",
+   "tipo": "ambas",
+   "minutos": 25,
+   "ingredientes": ["Ground beef: ½ lb", "Spaghetti: ½ lb", "Marinara sauce: 1 ½ cup", "Yellow onion: ½", "Garlic: 2 cloves", "Parmesan", "Olive oil"],
+   "pasos": "Brown the beef with the onion and garlic, add the marinara and simmer 15 min. Toss with the cooked spaghetti and serve with Parmesan."
+  },
+  {
+   "id": "lemon-herb-tilapia-with-couscous",
+   "nombre": "Lemon herb tilapia with couscous",
+   "tipo": "cena",
+   "minutos": 30,
+   "ingredientes": ["Tilapia fillets: ¾ lb", "Couscous: ¾ cup", "Lemons: 1", "Zucchini: 1", "Garlic: 1 clove", "Parsley", "Butter: 1 tbsp", "Olive oil", "Salt"],
+   "pasos": "Make the couscous with boiling water, butter and salt. Season the fish with lemon zest, garlic and salt and pan-sear 3 min per side with the sliced zucchini. Finish with lemon juice and parsley."
+  },
+  {
+   "id": "ramen-noodle-stir-fry",
+   "nombre": "Ramen noodle stir-fry",
+   "tipo": "ambas",
+   "minutos": 20,
+   "ingredientes": ["Ramen noodles: 2", "Bell pepper: 1", "Carrots: 1", "Cabbage: ¼", "Eggs: 2", "Soy sauce: 2 tbsp", "Hoisin sauce: 1 tbsp", "Garlic: 1 clove", "Vegetable oil"],
+   "pasos": "Cook the noodles without the seasoning packet. Stir-fry the sliced vegetables and garlic, push aside and scramble the eggs. Add noodles, soy and hoisin sauce and toss."
+  },
+  {
+   "id": "baked-salmon-with-roasted-vegetables",
+   "nombre": "Baked salmon with roasted vegetables",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Salmon fillets: ¾ lb", "Brussels sprouts: ½ lb", "Sweet potatoes: 1", "Maple syrup: 1 tbsp", "Dijon mustard: 1 tbsp", "Olive oil", "Salt", "Black pepper"],
+   "pasos": "Heat the oven to 425°F. Roast the halved sprouts and cubed sweet potato with oil and salt 20 min. Add the salmon brushed with maple and mustard and roast 12 min more."
+  },
+  {
+   "id": "tofu-stir-fry",
+   "nombre": "Tofu stir-fry",
+   "tipo": "ambas",
+   "minutos": 20,
+   "ingredientes": ["Tofu: 14 oz", "Broccoli: ½ lb", "Bell pepper: 1", "Soy sauce: 3 tbsp", "Maple syrup: 1 tbsp", "Cornstarch: 1 tbsp", "Garlic: 2 cloves", "Fresh ginger", "Long-grain white rice: ¾ cup", "Vegetable oil"],
+   "pasos": "Cook the rice. Press and cube the tofu, toss in cornstarch and fry until crisp. Stir-fry the vegetables with garlic and ginger, add the tofu, soy sauce and maple syrup and toss."
+  },
+  {
+   "id": "loaded-nachos",
+   "nombre": "Loaded nachos",
+   "tipo": "comida",
+   "minutos": 20,
+   "ingredientes": ["Tortilla chips: ½ lb", "Canned black beans: 1 can", "Shredded cheddar: 1 ½ cup", "Jalapeño: 1", "Tomatoes: 1", "Sour cream", "Guacamole", "Salsa"],
+   "pasos": "Heat the oven to 400°F. Spread chips on a sheet pan with beans and cheese and bake 8 min. Top with tomato, jalapeño, sour cream, guacamole and salsa."
+  },
+  {
+   "id": "broccoli-cheddar-soup",
+   "nombre": "Broccoli cheddar soup",
+   "tipo": "comida",
+   "minutos": 35,
+   "ingredientes": ["Broccoli: ¾ lb", "Shredded cheddar: 1 ½ cup", "Yellow onion: ½", "Carrots: 1", "Butter: 2 tbsp", "All-purpose flour: 2 tbsp", "Chicken broth: 2 cup", "Half-and-half: 1 cup", "Salt", "Black pepper"],
+   "pasos": "Soften the onion in butter, stir in the flour, then whisk in broth and half-and-half. Add the chopped broccoli and shredded carrot and simmer 15 min. Stir in the cheddar until melted and season."
+  },
+  {
+   "id": "clam-chowder",
+   "nombre": "Clam chowder",
+   "tipo": "ambas",
+   "minutos": 45,
+   "ingredientes": ["Clams: 2 can", "Bacon: 3 slices", "Russet potatoes: ¾ lb", "Yellow onion: ½", "Celery: 1", "Butter: 1 tbsp", "All-purpose flour: 2 tbsp", "Half-and-half: 1 cup", "Chicken broth: 1 cup", "Thyme", "Oyster crackers"],
+   "pasos": "Cook the bacon, then soften onion and celery in the fat with butter. Stir in flour, then the broth, the clam juice and the diced potatoes and simmer 15 min. Add half-and-half, clams and bacon and heat without boiling. Serve with crackers."
+  },
+  {
+   "id": "minestrone",
+   "nombre": "Minestrone",
+   "tipo": "comida",
+   "minutos": 40,
+   "ingredientes": ["Canned kidney beans: 1 can", "Canned diced tomatoes: 1 can", "Vegetable broth: 3 cup", "Zucchini: 1", "Carrots: 1", "Celery: 1", "Yellow onion: ½", "Elbow macaroni: ½ cup", "Baby spinach: 2 cup", "Italian seasoning", "Parmesan", "Olive oil"],
+   "pasos": "Sauté onion, carrot and celery in oil. Add tomatoes, broth, seasoning and zucchini and simmer 15 min. Add the beans and pasta and cook 10 min, then the spinach. Serve with Parmesan."
+  },
+  {
+   "id": "loaded-baked-potato-soup",
+   "nombre": "Loaded baked potato soup",
+   "tipo": "ambas",
+   "minutos": 45,
+   "ingredientes": ["Russet potatoes: 1 ½ lb", "Bacon: 4 slices", "Yellow onion: ½", "Chicken broth: 2 cup", "Milk: 1 cup", "Sour cream: ¼ cup", "Shredded cheddar: 1 cup", "Green onions: 2", "Butter: 1 tbsp", "Salt"],
+   "pasos": "Cook the bacon and crumble it. Soften the onion in butter, add the diced potatoes and broth and simmer 15 min. Mash part of the potatoes, stir in milk, sour cream and half the cheese. Top with bacon, cheese and green onion."
+  },
+  {
+   "id": "split-pea-soup",
+   "nombre": "Split pea soup",
+   "tipo": "comida",
+   "minutos": 30,
+   "ingredientes": ["Split peas: 1 cup", "Ham: ¼ lb", "Carrots: 2", "Celery: 1", "Yellow onion: 1", "Chicken broth: 4 cup", "Bay leaves: 1", "Black pepper"],
+   "pasos": "Put everything except the ham in a pot and simmer 45 min, stirring now and then, until the peas break down. Add the diced ham and heat through."
+  },
+  {
+   "id": "creamy-tomato-basil-soup",
+   "nombre": "Creamy tomato basil soup",
+   "tipo": "ambas",
+   "minutos": 35,
+   "ingredientes": ["Canned crushed tomatoes: 2 can", "Yellow onion: 1", "Garlic: 2 cloves", "Vegetable broth: 1 cup", "Heavy cream: ½ cup", "Basil", "Butter: 1 tbsp", "Sugar: 1 tsp", "Salt"],
+   "pasos": "Soften the onion and garlic in butter, add tomatoes, broth and sugar and simmer 20 min. Blend with the basil, stir in the cream and season. Great with grilled cheese."
+  },
+  {
+   "id": "beef-and-barley-soup",
+   "nombre": "Beef and barley soup",
+   "tipo": "cena",
+   "minutos": 50,
+   "ingredientes": ["Beef stew meat: ½ lb", "Pearl barley: ⅓ cup", "Carrots: 2", "Celery: 2", "Yellow onion: 1", "Beef broth: 4 cup", "Canned diced tomatoes: 1 can", "Thyme", "Vegetable oil", "Salt"],
+   "pasos": "Brown the beef in oil, add onion, carrot and celery, then broth, tomatoes, barley and thyme. Simmer covered 45 min until the barley and beef are tender."
+  },
+  {
+   "id": "lentil-soup",
+   "nombre": "Lentil soup",
+   "tipo": "comida",
+   "minutos": 35,
+   "ingredientes": ["Lentils: 1 cup", "Carrots: 2", "Celery: 1", "Yellow onion: 1", "Garlic: 2 cloves", "Canned diced tomatoes: 1 can", "Vegetable broth: 4 cup", "Ground cumin: 1 tsp", "Lemons: ½", "Olive oil", "Salt"],
+   "pasos": "Sauté the onion, carrot, celery and garlic in oil. Add cumin, lentils, tomatoes and broth and simmer 25 min. Finish with lemon juice and salt."
+  },
+  {
+   "id": "chef-salad",
+   "nombre": "Chef salad",
+   "tipo": "comida",
+   "minutos": 15,
+   "ingredientes": ["Deli ham: 2 oz", "Deli turkey: 2 oz", "Eggs: 2", "Swiss cheese: 2 slices", "Iceberg lettuce: ½", "Cucumber: ½", "Cherry tomatoes: 1 cup", "Ranch dressing"],
+   "pasos": "Hard-boil the eggs. Chop the lettuce and top with strips of ham, turkey and cheese, sliced egg, cucumber and tomatoes. Serve with dressing."
+  },
+  {
+   "id": "taco-salad",
+   "nombre": "Taco salad",
+   "tipo": "comida",
+   "minutos": 20,
+   "ingredientes": ["Ground beef: ½ lb", "Taco seasoning: 1 tbsp", "Romaine lettuce: 1", "Tomatoes: 1", "Canned black beans: ½ can", "Shredded cheddar: ½ cup", "Tortilla chips: 2 cup", "Salsa", "Sour cream"],
+   "pasos": "Brown the beef with the seasoning and a splash of water. Toss chopped lettuce with tomato and beans, top with beef, cheese and crushed chips and dress with salsa and sour cream."
+  },
+  {
+   "id": "spinach-strawberry-salad-with-chicken",
+   "nombre": "Spinach strawberry salad with chicken",
+   "tipo": "comida",
+   "minutos": 15,
+   "ingredientes": ["Rotisserie chicken: ½ lb", "Baby spinach: 4 cup", "Strawberries: 1 cup", "Pecans: ¼ cup", "Feta: ¼ cup", "Balsamic vinegar: 2 tbsp", "Honey: 1 tsp", "Olive oil"],
+   "pasos": "Whisk oil, balsamic and honey. Toss the spinach with sliced strawberries, chicken, pecans and feta and dress just before serving."
+  },
+  {
+   "id": "macaroni-salad-with-ham",
+   "nombre": "Macaroni salad with ham",
+   "tipo": "comida",
+   "minutos": 25,
+   "ingredientes": ["Elbow macaroni: ½ lb", "Ham: ¼ lb", "Mayonnaise: ⅓ cup", "Celery: 1", "Red onion: ¼", "Frozen peas: ½ cup", "Apple cider vinegar: 1 tbsp", "Yellow mustard: 1 tsp", "Salt"],
+   "pasos": "Boil the pasta with the peas for the last 2 min, rinse cold. Mix with diced ham, celery, onion, mayo, vinegar, mustard and salt. Chill before serving."
+  },
+  {
+   "id": "egg-salad-sandwiches",
+   "nombre": "Egg salad sandwiches",
+   "tipo": "comida",
+   "minutos": 15,
+   "ingredientes": ["Eggs: 4", "Mayonnaise: 3 tbsp", "Yellow mustard: 1 tsp", "Celery: 1", "Paprika", "Sandwich bread: 4", "Lettuce", "Salt"],
+   "pasos": "Hard-boil the eggs 10 min, cool, peel and chop. Mix with mayo, mustard, diced celery, salt and a pinch of paprika. Serve on bread with lettuce."
+  },
+  {
+   "id": "italian-sub",
+   "nombre": "Italian sub",
+   "tipo": "comida",
+   "minutos": 10,
+   "ingredientes": ["Hoagie rolls: 2", "Salami: 2 oz", "Deli ham: 2 oz", "Pepperoni: 2 oz", "Provolone: 4 slices", "Iceberg lettuce: ¼", "Tomatoes: 1", "Red onion: ¼", "Italian dressing"],
+   "pasos": "Split the rolls and layer the meats, cheese, shredded lettuce, tomato and onion. Drizzle with Italian dressing."
+  },
+  {
+   "id": "grilled-veggie-wraps",
+   "nombre": "Grilled veggie wraps",
+   "tipo": "comida",
+   "minutos": 15,
+   "ingredientes": ["Flour tortillas: 2", "Zucchini: 1", "Bell pepper: 1", "Red onion: ½", "Hummus: ⅓ cup", "Feta: ¼ cup", "Spring mix: 1 cup", "Olive oil", "Salt"],
+   "pasos": "Slice and grill or pan-sear the vegetables with oil and salt. Spread hummus on the tortillas, add greens, vegetables and feta and roll up."
+  },
+  {
+   "id": "patty-melts",
+   "nombre": "Patty melts",
+   "tipo": "comida",
+   "minutos": 20,
+   "ingredientes": ["Ground beef: ½ lb", "Rye bread: 4", "Swiss cheese: 4 slices", "Yellow onion: 1", "Butter: 2 tbsp", "Salt", "Black pepper"],
+   "pasos": "Cook the sliced onion in butter until golden. Shape 2 thin oval patties and cook 3 min per side. Build sandwiches on rye with cheese, patty and onion and toast in butter until crisp and melted."
+  },
+  {
+   "id": "reuben-sandwiches",
+   "nombre": "Reuben sandwiches",
+   "tipo": "comida",
+   "minutos": 15,
+   "ingredientes": ["Corned beef: ¼ lb", "Rye bread: 4", "Swiss cheese: 2 slices", "Sauerkraut: ½ cup", "Thousand Island dressing: 2 tbsp", "Butter"],
+   "pasos": "Spread the dressing on the bread, layer corned beef, sauerkraut and Swiss and toast in butter until golden on both sides."
+  },
+  {
+   "id": "breakfast-burritos",
+   "nombre": "Breakfast burritos",
+   "tipo": "cena",
+   "minutos": 25,
+   "ingredientes": ["Eggs: 4", "Breakfast sausage: ¼ lb", "Tater tots: 2 cup", "Flour tortillas: 2", "Shredded cheddar: ½ cup", "Salsa"],
+   "pasos": "Bake the tater tots. Brown and crumble the sausage, then scramble the eggs in the same pan. Fill the tortillas with eggs, sausage, tots and cheese, roll up and toast. Serve with salsa."
+  },
+  {
+   "id": "veggie-omelets",
+   "nombre": "Veggie omelets",
+   "tipo": "cena",
+   "minutos": 25,
+   "ingredientes": ["Eggs: 5", "Bell pepper: ½", "Mushrooms: ¼ lb", "Baby spinach: 1 cup", "Shredded cheddar: ½ cup", "Butter: 1 tbsp", "Sourdough bread: 2", "Salt"],
+   "pasos": "Sauté the pepper, mushrooms and spinach. Beat the eggs with salt and cook half at a time in butter, adding vegetables and cheese before folding. Serve with toast."
+  },
+  {
+   "id": "biscuits-and-sausage-gravy",
+   "nombre": "Biscuits and sausage gravy",
+   "tipo": "cena",
+   "minutos": 30,
+   "ingredientes": ["Biscuit mix: 2 cup", "Milk: 2 cup", "Breakfast sausage: ½ lb", "All-purpose flour: 2 tbsp", "Eggs: 2", "Black pepper", "Salt"],
+   "pasos": "Make the biscuits with ⅔ cup milk and bake as the package says. Brown and crumble the sausage, stir in the flour, then whisk in the rest of the milk and simmer until thick. Season with lots of pepper. Serve over split biscuits with fried eggs."
+  },
+  {
+   "id": "french-toast-with-bacon",
+   "nombre": "French toast with bacon",
+   "tipo": "cena",
+   "minutos": 20,
+   "ingredientes": ["Sandwich bread: 4", "Eggs: 3", "Milk: ½ cup", "Cinnamon: ½ tsp", "Vanilla extract: 1 tsp", "Bacon: 4 slices", "Butter", "Maple syrup", "Blueberries: 1 cup"],
+   "pasos": "Whisk the eggs, milk, cinnamon and vanilla. Dip the bread and cook in butter 3 min per side. Cook the bacon. Serve with syrup and berries."
+  },
+  {
+   "id": "frittata-with-potatoes-and-cheese",
+   "nombre": "Frittata with potatoes and cheese",
+   "tipo": "ambas",
+   "minutos": 35,
+   "ingredientes": ["Eggs: 6", "Red potatoes: ½ lb", "Yellow onion: ½", "Baby spinach: 2 cup", "Shredded cheddar: ½ cup", "Milk: ¼ cup", "Olive oil", "Salt", "Black pepper"],
+   "pasos": "Heat the oven to 400°F. Cook the diced potatoes and onion in an oven-safe skillet 10 min, then wilt the spinach. Pour in the eggs beaten with milk, salt and cheese, cook 2 min and bake 12 min until set."
+  },
+  {
+   "id": "sweet-potato-black-bean-tacos",
+   "nombre": "Sweet potato black bean tacos",
+   "tipo": "ambas",
+   "minutos": 30,
+   "ingredientes": ["Sweet potatoes: 1 lb", "Canned black beans: 1 can", "Corn tortillas: 6", "Chili powder: 1 tsp", "Avocados: 1", "Red onion: ¼", "Cilantro", "Limes: 1", "Feta", "Olive oil", "Salt"],
+   "pasos": "Heat the oven to 425°F. Roast the diced sweet potatoes with oil, chili powder and salt 20 min. Warm the beans. Fill the tortillas with sweet potato, beans, avocado, onion, cilantro and feta and squeeze lime on top."
+  },
+  {
+   "id": "chicken-and-wild-rice-soup",
+   "nombre": "Chicken and wild rice soup",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Chicken breasts: ½ lb", "Wild rice blend: ½ cup", "Carrots: 2", "Celery: 2", "Yellow onion: ½", "Chicken broth: 4 cup", "Half-and-half: ½ cup", "Butter: 1 tbsp", "Thyme", "Salt"],
+   "pasos": "Sauté the vegetables in butter, add broth, rice, thyme and the chicken and simmer 30 min. Shred the chicken, stir in the half-and-half and season."
+  },
+  {
+   "id": "cuban-style-pork-sandwiches",
+   "nombre": "Cuban-style pork sandwiches",
+   "tipo": "ambas",
+   "minutos": 25,
+   "ingredientes": ["Pork tenderloin: ½ lb", "Deli ham: 2 oz", "Swiss cheese: 2 slices", "Pickles", "Yellow mustard", "French bread: 1", "Butter", "Salt"],
+   "pasos": "Season and roast the tenderloin at 425°F for 20 min and slice it thin. Fill the bread with mustard, pork, ham, Swiss and pickles and press in a buttered skillet until crisp."
+  },
+  {
+   "id": "chicken-gyros",
+   "nombre": "Chicken gyros",
+   "tipo": "cena",
+   "minutos": 30,
+   "ingredientes": ["Chicken thighs: ¾ lb", "Greek yogurt: ½ cup", "Cucumber: ½", "Garlic: 2 cloves", "Lemons: 1", "Dried oregano", "Pita bread: 2", "Tomatoes: 1", "Red onion: ¼", "Olive oil", "Salt"],
+   "pasos": "Marinate the chicken with half the yogurt, lemon juice, garlic, oregano and salt for 10 min, then pan-sear and slice. Mix the rest of the yogurt with grated cucumber, garlic and salt. Fill warm pitas with chicken, tomato, onion and sauce."
+  },
+  {
+   "id": "jambalaya",
+   "nombre": "Jambalaya",
+   "tipo": "ambas",
+   "minutos": 40,
+   "ingredientes": ["Chicken thighs: ½ lb", "Smoked sausage: ¼ lb", "Shrimp: ¼ lb", "Long-grain white rice: ¾ cup", "Canned diced tomatoes: 1 can", "Yellow onion: 1", "Bell pepper: 1", "Celery: 1", "Cajun seasoning: 2 tsp", "Chicken broth: 1 ½ cup", "Vegetable oil"],
+   "pasos": "Brown the sausage and diced chicken in oil. Add onion, pepper and celery, then the rice and seasoning, the tomatoes and broth. Cover and simmer 20 min, add the shrimp and cook 5 min more."
+  },
+  {
+   "id": "red-beans-and-rice",
+   "nombre": "Red beans and rice",
+   "tipo": "cena",
+   "minutos": 35,
+   "ingredientes": ["Canned kidney beans: 2 can", "Smoked sausage: ½ lb", "Yellow onion: 1", "Bell pepper: 1", "Celery: 1", "Garlic: 2 cloves", "Cajun seasoning: 2 tsp", "Chicken broth: 1 cup", "Long-grain white rice: ¾ cup", "Green onions"],
+   "pasos": "Cook the rice. Brown the sliced sausage, add the vegetables and garlic and cook until soft. Add the beans, broth and seasoning and simmer 20 min, mashing some beans. Serve over rice with green onion."
+  },
+  {
+   "id": "cornbread-and-chili-bowls",
+   "nombre": "Cornbread and chili bowls",
+   "tipo": "comida",
+   "minutos": 20,
+   "ingredientes": ["Cornbread mix: 1 box", "Eggs: 1", "Milk: ⅓ cup", "Canned chili: 1 can", "Shredded cheddar: ½ cup", "Green onions"],
+   "pasos": "Make the cornbread as the package says. Heat the chili and serve it in bowls with cheese and green onion and a square of cornbread."
+  },
+  {
+   "id": "chicken-and-veggie-skewers",
+   "nombre": "Chicken and veggie skewers",
+   "tipo": "ambas",
+   "minutos": 30,
+   "ingredientes": ["Chicken breasts: ¾ lb", "Zucchini: 1", "Bell pepper: 1", "Red onion: 1", "Italian dressing: ⅓ cup", "Long-grain white rice: ¾ cup"],
+   "pasos": "Marinate the chicken cubes in dressing for 10 min. Thread with chunks of vegetables on skewers and grill or broil 12 min, turning. Serve with rice."
+  },
+  {
+   "id": "pierogi-with-kielbasa",
+   "nombre": "Pierogi with kielbasa",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Frozen pierogi: 1 lb", "Kielbasa: ½ lb", "Yellow onion: 1", "Sauerkraut: 1 cup", "Butter: 2 tbsp", "Sour cream"],
+   "pasos": "Boil the pierogi 4 min. Brown the sliced kielbasa and onion in butter, add the pierogi and fry until golden. Warm the sauerkraut and serve with sour cream."
+  },
+  {
+   "id": "hawaiian-chicken-quesadillas",
+   "nombre": "Hawaiian chicken quesadillas",
+   "tipo": "ambas",
+   "minutos": 20,
+   "ingredientes": ["Rotisserie chicken: ¼ lb", "Pineapple: 1 cup", "BBQ sauce: 2 tbsp", "Mozzarella: 1 cup", "Red onion: ¼", "Flour tortillas: 4", "Cilantro"],
+   "pasos": "Toss the chicken with BBQ sauce. Fill the tortillas with chicken, diced pineapple, onion, cilantro and mozzarella and cook in a dry skillet until crisp."
+  },
+  {
+   "id": "sheet-pan-sausage-and-veggies",
+   "nombre": "Sheet pan sausage and veggies",
+   "tipo": "cena",
+   "minutos": 25,
+   "ingredientes": ["Smoked sausage: ½ lb", "Baby carrots: ½ lb", "Broccoli: ½ lb", "Red potatoes: ¾ lb", "Italian seasoning", "Olive oil", "Salt"],
+   "pasos": "Heat the oven to 425°F. Toss everything chopped with oil, seasoning and salt on a sheet pan and roast 25 min, stirring once."
+  },
+  {
+   "id": "pasta-salad",
+   "nombre": "Pasta salad",
+   "tipo": "comida",
+   "minutos": 20,
+   "ingredientes": ["Rotini: ½ lb", "Cherry tomatoes: 1 cup", "Cucumber: 1", "Mozzarella: ½ cup", "Pepperoni: 2 oz", "Olives: ¼ cup", "Italian dressing: ½ cup"],
+   "pasos": "Boil the pasta and rinse it cold. Toss with halved tomatoes, diced cucumber, mozzarella pearls, pepperoni, olives and dressing. Chill until serving."
+  },
+  {
+   "id": "hamburger-steak-with-onions",
+   "nombre": "Hamburger steak with onions",
+   "tipo": "ambas",
+   "minutos": 30,
+   "ingredientes": ["Ground beef: ¾ lb", "Yellow onion: 1", "Beef broth: 1 cup", "Cornstarch: 1 tsp", "Worcestershire sauce: 1 tsp", "Long-grain white rice: ¾ cup", "Green beans: ½ lb", "Butter", "Salt", "Black pepper"],
+   "pasos": "Cook the rice. Shape 2 thick patties, season and brown them. Cook the sliced onions in butter until golden, add broth, Worcestershire and cornstarch, return the patties and simmer 8 min. Serve with rice and green beans."
+  }
+ ]
+}

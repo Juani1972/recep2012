@@ -21,6 +21,11 @@
       "id": "es-US",
       "nombre": "Estados Unidos",
       "idioma": "Español (Estados Unidos)"
+    },
+    {
+      "id": "en-US",
+      "nombre": "United States",
+      "idioma": "English (United States)"
     }
   ]
 }

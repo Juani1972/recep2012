@@ -1,0 +1,1642 @@
+{
+ "formato": 1,
+ "version": 1,
+ "id": "id-ID",
+ "pais": "ID",
+ "idioma": "id-ID",
+ "nombre": "Indonesia",
+ "raciones_base": 2,
+ "aviso": "Informasi alergen dan pola makan hanyalah panduan berdasarkan bahan. Selalu periksa label setiap produk.",
+ "textos": {
+  "tab_menu": "Menu",
+  "tab_compra": "Belanja",
+  "tab_recetas": "Resep",
+  "sync_aria": "Pengaturan, sinkronisasi, dan buku resep",
+  "sync_local": "Hanya di HP ini",
+  "sync_busy": "Menyinkronkan…",
+  "sync_ok": "Tersinkron {h}",
+  "sync_perm": "Tidak ada izin: pilih file lagi",
+  "sync_nofile": "Tidak ada file Drive",
+  "sync_err": "Gagal menyinkronkan",
+  "sync_connecting": "Menghubungkan ke Drive…",
+  "personas": "Orang",
+  "menos_personas": "Kurangi orang",
+  "mas_personas": "Tambah orang",
+  "rellenar": "Isi yang kosong",
+  "vaciar_semana": "Kosongkan minggu",
+  "pasar_menu": "Masukkan menu ke daftar belanja",
+  "dias": ["Senin", "Selasa", "Rabu", "Kamis", "Jumat", "Sabtu", "Minggu"],
+  "min": "{n} mnt",
+  "otra_receta": "Resep lain",
+  "elegir_receta": "+ Pilih resep",
+  "cambiar_receta": "Ganti resep",
+  "elige_receta": "Pilih resep",
+  "para_comida": "Untuk makan siang",
+  "para_cena": "Untuk makan malam",
+  "personas_n_1": "{n} orang",
+  "personas_n_n": "{n} orang",
+  "lista1": "Utama",
+  "lista2": "Daftar lain",
+  "renombrar": "Ganti nama",
+  "nombre_lista2": "Nama daftar kedua",
+  "anadir_ph": "Tambah barang (mis. Susu, 1 l)",
+  "dictar_aria": "Ucapkan barang",
+  "anadir": "Tambah",
+  "pista_lista": "Ketuk barang untuk mencoretnya · tekan lama untuk mengubah jumlah, ikon, atau daftar",
+  "compartir_lista": "Bagikan daftar",
+  "historial": "Riwayat",
+  "borrar_comprados": "Hapus yang sudah dibeli",
+  "vaciar_lista": "Kosongkan daftar",
+  "todo_comprado": "Semua sudah dibeli!",
+  "lista_vacia": "Daftar masih kosong. Tambahkan barang di atas atau masukkan menu minggu ini ke daftar.",
+  "lista2_vacia": "Daftar ini untuk belanja terpisah dari daftar utama (toko lain, keperluan lain…). Tambahkan barang di atas.",
+  "comprado_reciente": "Baru dibeli",
+  "catalogo_n": "Katalog ({n})",
+  "catalogo": "Katalog",
+  "catalogo_ayuda": "Ketuk untuk menambah atau menghapus dari “{l}”",
+  "buscar_catalogo_ph": "Cari di seluruh katalog",
+  "no_en_catalogo": "Tidak ada di katalog.",
+  "anadir_x": "Tambahkan “{x}” ke daftar",
+  "hecho": "Selesai",
+  "sugerencias": "Mungkin Anda perlu",
+  "sugerencia_linea": "Anda membelinya {f} · terakhir {h}",
+  "ahora_no": "Nanti saja",
+  "ver_sugerencias": "Lihat {n} saran",
+  "historial_titulo": "Riwayat belanja",
+  "historial_ayuda": "Setelah Anda membeli barang dua kali, aplikasi menghitung seberapa sering Anda membelinya dan mengingatkan saat waktunya tiba.",
+  "historial_vacio": "Belum ada belanjaan. Tercatat saat Anda mencoret barang dari daftar.",
+  "toca": "Waktunya",
+  "compras_1": "{n} kali beli",
+  "compras_n": "{n} kali beli",
+  "ultima": "terakhir {h}",
+  "olvidar": "Lupakan",
+  "lo_compras": "Anda membelinya {f}",
+  "freq_diario": "setiap hari",
+  "freq_dias": "sekitar tiap {n} hari",
+  "freq_semanas": "sekitar tiap {n} minggu",
+  "freq_meses": "sekitar tiap {n} bulan",
+  "hace_hoy": "hari ini",
+  "hace_ayer": "kemarin",
+  "hace_dias": "{n} hari lalu",
+  "cantidad": "Jumlah",
+  "cantidad_ph": "Mis. 1 kg, 2 bungkus, 3",
+  "guardar_cantidad": "Simpan jumlah",
+  "pasar_a": "Pindahkan ke “{l}”",
+  "cambiar_icono": "Ganti ikon atau lorong",
+  "quitar_lista": "Hapus dari daftar",
+  "ingredientes": "Bahan",
+  "buscar_receta_ph": "Cari resep atau bahan",
+  "buscar_voz": "Cari dengan suara",
+  "buscar_ph": "Cari…",
+  "f_todas": "Semua",
+  "f_comida": "Siang",
+  "f_cena": "Malam",
+  "f_rapidas": "Cepat (≤ 20 mnt)",
+  "f_mias": "Milik saya dan yang diubah",
+  "tipo_C": "Siang",
+  "tipo_N": "Malam",
+  "tipo_A": "Siang atau malam",
+  "nueva_receta": "+ Resep baru",
+  "n_de_recetas": "{n} dari {t}",
+  "cantidades_para_1": "takaran untuk {n} orang",
+  "cantidades_para_n": "takaran untuk {n} orang",
+  "anadir_lista": "Masukkan ke daftar",
+  "editar": "Ubah",
+  "eliminar": "Hapus",
+  "restaurar": "Kembalikan resep asli",
+  "ocultar": "Sembunyikan",
+  "sin_recetas": "Tidak ada resep yang cocok.",
+  "mia": "Milik saya",
+  "editada": "Diubah",
+  "dieta": "Pola makan",
+  "solo_recetas": "Hanya resep:",
+  "cambiar": "Ganti",
+  "alergenos": "Alergen",
+  "sin_alergenos": "Tidak mengandung alergen utama",
+  "aviso_alergenos": "Panduan berdasarkan bahan; selalu periksa label kemasan.",
+  "buscar_ingrediente_ph": "Cari bahan",
+  "nuevo_ingrediente": "+ Bahan baru",
+  "ingredientes_n_1": "{n} bahan",
+  "ingredientes_n_n": "{n} bahan",
+  "propio": "Buatan sendiri",
+  "sin_resultados": "Tidak ada hasil.",
+  "nuevo_ingrediente_t": "Bahan baru",
+  "nuevo_ingrediente_ayuda": "Disimpan di aplikasi dan bisa dipakai di daftar belanja dan resep Anda.",
+  "nombre": "Nama",
+  "nombre_ing_ph": "Mis. Tempe",
+  "icono": "Ikon",
+  "icono_ph": "Ketik atau tempel emoji",
+  "seccion": "Lorong toko",
+  "guardar": "Simpan",
+  "cancelar": "Batal",
+  "cerrar": "Tutup",
+  "quitar": "Hapus",
+  "volver_icono": "Kembali ke ikon asli",
+  "eliminar_ingrediente": "Hapus bahan",
+  "escribe_nombre": "Tulis namanya",
+  "guardado_x": "“{x}” disimpan",
+  "ingrediente_actualizado": "Bahan diperbarui",
+  "editar_receta": "Ubah resep",
+  "nueva_receta_t": "Resep baru",
+  "editar_base_ayuda": "Versi Anda akan disimpan dan menggantikan resep asli di aplikasi ini.",
+  "para": "Untuk",
+  "minutos": "Menit",
+  "raciones": "Porsi",
+  "cantidades_raciones": "(takaran untuk porsi tersebut)",
+  "ingrediente": "Bahan",
+  "cantidad_corta_ph": "500 g",
+  "quitar_ingrediente": "Hapus bahan",
+  "mas_ingrediente": "+ Bahan",
+  "preparacion": "Cara membuat",
+  "guardar_receta": "Simpan resep",
+  "pon_nombre": "Beri nama resep",
+  "receta_existe": "Sudah ada resep dengan nama itu",
+  "anade_ingrediente": "Tambahkan minimal satu bahan",
+  "receta_guardada": "Resep disimpan",
+  "receta_eliminada": "Resep dihapus",
+  "receta_restaurada": "Resep asli dikembalikan",
+  "receta_oculta": "Resep disembunyikan",
+  "ajustes": "Pengaturan",
+  "sync_solo_android": "Sinkronisasi Google Drive berfungsi di aplikasi Android. Di sini data Anda hanya tersimpan di browser ini.",
+  "sync_archivo": "Data Anda tersimpan di file {f}.",
+  "sincronizar_ahora": "Sinkronkan sekarang",
+  "usar_otro_archivo": "Pakai file lain",
+  "dejar_sync": "Berhenti sinkron",
+  "sync_intro": "Saat ini data Anda hanya ada di HP ini. Simpan ke file di Google Drive Anda agar bisa dipakai di perangkat lain atau dibagikan.",
+  "crear_archivo": "Buat file di Drive",
+  "abrir_archivo": "Buka file yang ada",
+  "sync_selector_ayuda": "Di pemilih file, pilih “Drive” di menu samping dan folder tempat Anda ingin menyimpannya.",
+  "compartir_titulo": "Bagikan dengan orang lain",
+  "compartir_pasos": ["Di Google Drive, buat folder (misalnya “Cook”) dan bagikan ke orang itu sebagai editor.", "Buat file dari aplikasi di dalam folder tersebut.", "Orang itu menambahkan folder ke Drive-nya (Atur › Tambahkan pintasan ke Drive) lalu mengetuk “Buka file yang ada” di aplikasinya."],
+  "pais_recetario": "Negara dan buku resep",
+  "recetas_n_1": "{n} resep",
+  "recetas_n_n": "{n} resep",
+  "version_x": "versi {v}",
+  "tuyas_n_1": "{n} milik Anda atau diubah",
+  "tuyas_n_n": "{n} milik Anda atau diubah",
+  "buscar_actualizacion": "Periksa pembaruan",
+  "exportar": "Ekspor resep saya (JSON)",
+  "mostrar_ocultas": "Tampilkan {n} yang disembunyikan",
+  "actualizado": "Buku resep diperbarui",
+  "al_dia": "Anda sudah memakai versi terbaru",
+  "sin_conexion": "Tidak ada koneksi: memakai versi tersimpan",
+  "sin_direccion": "Alamat pembaruan belum diatur",
+  "actualiza_app": "Ada buku resep baru yang memerlukan pembaruan aplikasi",
+  "archivo_error": "File yang diunduh rusak; tetap memakai versi tersimpan",
+  "voz_prompt_lista": "Sebutkan barangnya, misalnya: susu, roti, dan dua kilo kentang",
+  "voz_prompt_buscar": "Apa yang Anda cari?",
+  "voz_nada": "Tidak ada barang yang terdengar",
+  "anadido_x": "Ditambahkan: {x}",
+  "voz_no": "HP ini tidak punya pengenalan suara",
+  "voz_permiso": "Tidak ada izin memakai mikrofon",
+  "huecos_1": "{n} slot terisi",
+  "huecos_n": "{n} slot terisi",
+  "semana_completa": "Minggu ini sudah penuh",
+  "primero_recetas": "Pilih resep untuk minggu ini dulu",
+  "productos_menu_1": "{n} barang dari menu di daftar utama",
+  "productos_menu_n": "{n} barang dari menu di daftar utama",
+  "ingredientes_sumados_1": "{n} bahan ditambahkan ke daftar utama",
+  "ingredientes_sumados_n": "{n} bahan ditambahkan ke daftar utama",
+  "seguro": "Yakin? Ketuk lagi",
+  "pasado_a": "Dipindahkan ke “{l}”",
+  "anadido_a": "{x} ditambahkan ke “{l}”",
+  "ya_en_lista": "Sudah ada di daftar",
+  "sumado_a": "Ditambahkan ke {x}: {q}",
+  "nada_pendiente": "Tidak ada yang perlu dibeli",
+  "lista_copiada": "Daftar disalin",
+  "no_compartir": "Gagal membagikan",
+  "no_copiar": "Gagal menyalin",
+  "recetas_copiadas": "Resep disalin: tempel ke file buku resep",
+  "sin_permiso_archivo": "Android tidak memberi izin untuk file itu",
+  "no_abrir_archivo": "File tidak bisa dibuka",
+  "datos_unidos": "Data digabung dengan {f}",
+  "nuestras_apps": "Aplikasi kami",
+  "nuestras_apps_sub": "Aplikasi lain yang dibuat dengan perhatian yang sama, di Google Play",
+  "compartir_app": "Bagikan Cook",
+  "compartir_app_sub": "Rekomendasikan ke teman dan keluarga",
+  "compartir_app_msg": "Saya pakai Cook untuk merencanakan menu seminggu dan membuat daftar belanja: tanpa akun, tanpa iklan, dan bisa offline. {url}",
+  "enlace_copiado": "Tautan disalin",
+  "no_play": "Google Play tidak bisa dibuka.",
+  "ver_apps": "Lihat aplikasi kami",
+  "promo_luego": "Nanti saja",
+  "promo_nunca": "Jangan tampilkan lagi",
+  "promo_ayuda_ajustes": "Buka Pengaturan (tombol di kanan atas): di “Aplikasi kami” ada semua aplikasi kami, dan di “Bagikan Cook” Anda bisa merekomendasikannya ke teman dan keluarga.",
+  "promo_ayuda_ajustes_compartir": "Buka Pengaturan (tombol di kanan atas): di “Bagikan Cook” Anda bisa merekomendasikannya ke teman dan keluarga.",
+  "f_favoritas": "★ Favorit",
+  "fav_marcar": "Jadikan favorit",
+  "fav_quitar": "Hapus dari favorit",
+  "fav_marcada": "Ditambahkan ke favorit",
+  "fav_quitada": "Dihapus dari favorit",
+  "sin_favoritas": "Belum ada favorit. Ketuk ☆ di samping resep untuk menandainya.",
+  "anadir_menu": "Masukkan ke menu",
+  "elige_dia": "pilih hari dan makan siang atau malam",
+  "libre": "Kosong",
+  "aqui": "Sudah di sini",
+  "anadida_menu": "Masuk ke menu: {d} · {m}",
+  "act_lista": "Versi baru Cook sudah diunduh.",
+  "act_reiniciar": "Mulai ulang"
+ },
+ "unidades": {
+  "por_defecto": "buah",
+  "quitar_plural": "",
+  "sufijo_plural": "",
+  "invariables": ["g", "ml", "siung", "sdm", "sdt", "gelas", "ikat", "batang", "lembar", "butir", "ekor", "potong", "ruas", "bungkus", "papan", "piring", "sachet", "botol", "kotak", "sisir", "cm"],
+  "fracciones": ["sdm", "sdt", "gelas"],
+  "plurales": {},
+  "mostrar": {
+   "kg": "kg",
+   "l": "l",
+   "g": "g",
+   "ml": "ml",
+   "siung": "siung",
+   "sdm": "sdm",
+   "sdt": "sdt",
+   "gelas": "gelas",
+   "ikat": "ikat",
+   "batang": "batang",
+   "lembar": "lembar",
+   "butir": "butir",
+   "ekor": "ekor",
+   "potong": "potong",
+   "ruas": "ruas",
+   "bungkus": "bungkus",
+   "papan": "papan",
+   "piring": "piring",
+   "sachet": "sachet",
+   "botol": "botol",
+   "kotak": "kotak",
+   "sisir": "sisir",
+   "cm": "cm"
+  },
+  "alias": {
+   "kg": ["g", 1000],
+   "kilo": ["g", 1000],
+   "g": ["g", 1],
+   "gr": ["g", 1],
+   "gram": ["g", 1],
+   "ons": ["g", 100],
+   "l": ["ml", 1000],
+   "liter": ["ml", 1000],
+   "ml": ["ml", 1],
+   "buah": ["buah", 1],
+   "bh": ["buah", 1],
+   "biji": ["buah", 1],
+   "lusin": ["buah", 12],
+   "sdm": ["sdm", 1],
+   "sendok makan": ["sdm", 1],
+   "sdt": ["sdt", 1],
+   "sendok teh": ["sdt", 1],
+   "gelas": ["gelas", 1],
+   "ikat": ["ikat", 1],
+   "batang": ["batang", 1],
+   "btg": ["batang", 1],
+   "lembar": ["lembar", 1],
+   "lbr": ["lembar", 1],
+   "butir": ["butir", 1],
+   "btr": ["butir", 1],
+   "ekor": ["ekor", 1],
+   "potong": ["potong", 1],
+   "ptg": ["potong", 1],
+   "ruas": ["ruas", 1],
+   "bungkus": ["bungkus", 1],
+   "bks": ["bungkus", 1],
+   "papan": ["papan", 1],
+   "piring": ["piring", 1],
+   "sachet": ["sachet", 1],
+   "botol": ["botol", 1],
+   "kotak": ["kotak", 1],
+   "sisir": ["sisir", 1],
+   "cm": ["cm", 1]
+  }
+ },
+ "voz": {
+  "idioma": "id-ID",
+  "separadores": ["dan", "sama", "terus"],
+  "de": [],
+  "quitar_inicio": ["beberapa", "sedikit"],
+  "numeros": {
+   "satu": 1,
+   "dua": 2,
+   "tiga": 3,
+   "empat": 4,
+   "lima": 5,
+   "enam": 6,
+   "tujuh": 7,
+   "delapan": 8,
+   "sembilan": 9,
+   "sepuluh": 10,
+   "sebelas": 11,
+   "dua belas": 12,
+   "lima belas": 15,
+   "dua puluh": 20,
+   "setengah": 0.5
+  },
+  "unidades": {
+   "kilo": "kg",
+   "kilogram": "kg",
+   "gram": "g",
+   "ons": ["g", 100],
+   "liter": "l",
+   "bungkus": "bungkus",
+   "botol": "botol",
+   "kotak": "kotak",
+   "ikat": "ikat",
+   "butir": "butir",
+   "buah": "buah",
+   "sisir": "sisir",
+   "papan": "papan",
+   "lusin": ["buah", 12],
+   "setengah kilo": ["g", 500],
+   "sachet": "sachet",
+   "kaleng": "kaleng",
+   "karung": "karung"
+  }
+ },
+ "alergenos": {
+  "gluten": {
+   "nombre": "Gluten (gandum)",
+   "incluye": ["terigu", "=mi", "mie", "roti", "makaroni", "spageti", "kulit lumpia", "tepung bumbu", "cakwe", "biskuit", "wafer", "sereal", "oatmeal", "kecap asin", "kecap inggris", "saus tiram", "bumbu kari", "kari bubuk"],
+   "excluye": ["bihun", "soun", "kwetiau", "tepung beras", "tapioka", "maizena"]
+  },
+  "crustaceos": {
+   "nombre": "Krustasea",
+   "incluye": ["udang", "kepiting", "lobster", "rajungan", "terasi", "petis", "ebi"]
+  },
+  "moluscos": {
+   "nombre": "Moluska",
+   "incluye": ["cumi", "kerang", "saus tiram", "sotong", "gurita", "tiram"]
+  },
+  "huevo": {
+   "nombre": "Telur",
+   "incluye": ["telur", "mayones", "=mi telur"]
+  },
+  "pescado": {
+   "nombre": "Ikan",
+   "incluye": ["ikan", "teri", "sarden", "tuna", "tongkol", "kembung", "nila", "lele", "bandeng", "kakap", "kecap ikan", "siomay"]
+  },
+  "cacahuete": {
+   "nombre": "Kacang tanah",
+   "incluye": ["kacang tanah", "selai kacang", "kacang atom", "rempeyek", "bumbu kacang"]
+  },
+  "soja": {
+   "nombre": "Kedelai",
+   "incluye": ["kecap", "tahu", "tempe", "kedelai", "tauco", "saus tiram"]
+  },
+  "lacteos": {
+   "nombre": "Susu",
+   "incluye": ["susu", "keju", "mentega", "yoghurt", "yogurt", "krim", "=es krim"],
+   "excluye": ["santan", "kedelai"]
+  },
+  "frutos_cascara": {
+   "nombre": "Kacang pohon",
+   "incluye": ["kemiri", "mete", "mede", "almond", "kenari", "melinjo", "emping"]
+  },
+  "sesamo": {
+   "nombre": "Wijen",
+   "incluye": ["wijen"]
+  }
+ },
+ "reglas_dieta": {
+  "cerdo": ["babi", "bacon", "ham"],
+  "carne": ["dada ayam", "paha ayam", "sayap ayam", "ayam potong", "ayam utuh", "hati ayam", "nugget", "ceker", "sapi", "daging", "kambing", "bakso", "sosis", "kornet", "iga", "kaldu", "gelatin"],
+  "pescado_alergenos": ["pescado", "crustaceos", "moluscos"],
+  "animal_alergenos": ["huevo", "lacteos"],
+  "animal": ["madu", "gelatin"],
+  "sin_gluten": ["gluten"],
+  "sin_lactosa": ["lacteos"]
+ },
+ "dietas": {
+  "vegetariana": "Vegetarian",
+  "vegana": "Vegan",
+  "sin_gluten": "Tanpa gluten",
+  "sin_lactosa": "Tanpa susu"
+ },
+ "promo": {
+  "desarrollador": "JUAN OROZCO GONZALEZ",
+  "tienda": "https://play.google.com/store/apps/details?id=es.juanorozco.cook",
+  "solo_android_apps": true,
+  "mensajes": [
+   {
+    "id": "gracias-1",
+    "primer_inicio": 5,
+    "cada": 5,
+    "max": 3,
+    "acciones": ["apps", "compartir"],
+    "ayuda_ajustes": true,
+    "titulo": "Terima kasih sudah memakai Cook!",
+    "texto": "Terima kasih sudah memasang dan memakai Cook. Semoga membantu Anda merencanakan menu seminggu dan belanja."
+   }
+  ]
+ },
+ "secciones": [
+  {
+   "id": "fruta",
+   "nombre": "Sayur dan buah",
+   "claves": ["bawang", "cabai", "cabe", "tomat", "kentang", "wortel", "=kol", "kubis", "sawi", "kangkung", "bayam", "selada", "brokoli", "kembang kol", "buncis", "kacang panjang", "tauge", "labu", "terong", "timun", "jagung manis", "jamur", "jahe", "lengkuas", "kunyit", "kencur", "serai", "sereh", "daun", "kemangi", "seledri", "jeruk", "pisang", "pepaya", "mangga", "nanas", "semangka", "melon", "apel", "anggur", "alpukat", "salak", "kelapa", "petai", "paprika", "nangka", "melinjo", "sayur", "buah"]
+  },
+  {
+   "id": "pan",
+   "nombre": "Roti",
+   "claves": ["roti", "cakwe", "lontong", "kulit lumpia"]
+  },
+  {
+   "id": "carne",
+   "nombre": "Daging dan ayam",
+   "claves": ["ayam", "sapi", "daging", "kambing", "iga", "sosis", "kornet", "hati", "ceker"]
+  },
+  {
+   "id": "pescado",
+   "nombre": "Ikan dan seafood",
+   "claves": ["ikan", "udang", "cumi", "kerang", "kepiting", "teri"]
+  },
+  {
+   "id": "lacteos",
+   "nombre": "Telur, susu dan olahan",
+   "claves": ["telur", "susu", "yoghurt", "keju", "mentega", "margarin", "santan", "tahu", "tempe"]
+  },
+  {
+   "id": "despensa",
+   "nombre": "Sembako dan bahan kue",
+   "claves": ["beras", "nasi", "ketan", "tepung", "bihun", "=mi", "mie", "soun", "kwetiau", "spageti", "makaroni", "gula", "kacang", "kemiri", "ketumbar", "merica", "lada", "jintan", "pala", "kayu manis", "cengkih", "kapulaga", "bunga lawang", "asam jawa", "kaldu", "bawang goreng", "minyak", "ragi", "baking", "vanili", "agar", "=garam", "kluwek", "kari bubuk"]
+  },
+  {
+   "id": "conservas",
+   "nombre": "Bumbu, saus dan kaleng",
+   "claves": ["kecap", "saus", "sambal", "terasi", "petis", "cuka", "mayones", "bumbu", "kaleng"]
+  },
+  {
+   "id": "desayuno",
+   "nombre": "Kopi, teh dan sarapan",
+   "claves": ["kopi", "=teh", "teh celup", "cokelat", "sereal", "oatmeal", "selai", "meses", "madu", "biskuit", "wafer"]
+  },
+  {
+   "id": "aperitivos",
+   "nombre": "Camilan",
+   "claves": ["kerupuk", "keripik", "emping", "kacang atom", "rempeyek", "camilan"]
+  },
+  {
+   "id": "bebidas",
+   "nombre": "Minuman",
+   "claves": ["air mineral", "air galon", "teh botol", "jus", "soda", "isotonik", "sirup", "es batu", "minuman"]
+  },
+  {
+   "id": "congelados",
+   "nombre": "Makanan beku",
+   "claves": ["beku", "nugget", "bakso", "es krim", "frozen"]
+  },
+  {
+   "id": "limpieza",
+   "nombre": "Kebersihan rumah",
+   "claves": ["deterjen", "pewangi", "pembersih", "pemutih", "cuci", "tisu basah", "spons", "kantong sampah", "plastik", "foil", "nyamuk", "kamper"]
+  },
+  {
+   "id": "higiene",
+   "nombre": "Perawatan diri",
+   "claves": ["sampo", "kondisioner", "sabun", "pasta gigi", "sikat gigi", "deodoran", "cukur", "losion", "tabir surya", "bedak", "pembalut", "kapas", "cotton bud", "tisu toilet", "=tisu"]
+  },
+  {
+   "id": "bebe",
+   "nombre": "Bayi",
+   "claves": ["bayi", "popok", "susu formula", "telon"]
+  },
+  {
+   "id": "mascotas",
+   "nombre": "Hewan peliharaan",
+   "claves": ["kucing", "anjing"]
+  },
+  {
+   "id": "farmacia",
+   "nombre": "Obat dan kesehatan",
+   "claves": ["obat", "parasetamol", "minyak kayu putih", "balsem", "vitamin", "plester", "termometer", "masker"]
+  },
+  {
+   "id": "hogar",
+   "nombre": "Rumah tangga",
+   "claves": ["baterai", "lampu", "lilin", "korek", "elpiji", "=galon", "bunga"]
+  },
+  {
+   "id": "papeleria",
+   "nombre": "Alat tulis",
+   "claves": ["kertas", "buku tulis", "pulpen", "pensil", "=lem", "amplop"]
+  },
+  {
+   "id": "otros",
+   "nombre": "Lainnya",
+   "claves": []
+  }
+ ],
+ "orden_busqueda": ["bebe", "mascotas", "farmacia", "limpieza", "higiene", "congelados", "hogar", "papeleria", "aperitivos", "desayuno", "bebidas", "conservas", "pescado", "lacteos", "carne", "pan", "fruta", "despensa"],
+ "otros": "otros",
+ "iconos": [[
+   "🍦", "es krim"
+  ], [
+   "🍟", "kentang goreng", "keripik"
+  ], [
+   "🍘", "kerupuk", "emping", "rempeyek"
+  ], [
+   "🍡", "bakso"
+  ], [
+   "🥟", "siomay", "dimsum", "pangsit"
+  ], [
+   "🪥", "pasta gigi", "sikat gigi"
+  ], [
+   "🧻", "tisu toilet", "=tisu"
+  ], [
+   "🧽", "spons"
+  ], [
+   "🗑️", "kantong sampah"
+  ], [
+   "🪒", "cukur"
+  ], [
+   "🩹", "pembalut", "plester"
+  ], [
+   "👶", "popok", "tisu basah bayi"
+  ], [
+   "🍼", "susu formula", "bubur bayi"
+  ], [
+   "📦", "plastik", "foil"
+  ], [
+   "💊", "obat", "parasetamol", "vitamin", "termometer"
+  ], [
+   "🦟", "nyamuk"
+  ], [
+   "😷", "masker"
+  ], [
+   "🧴", "deterjen", "pewangi", "pembersih", "pemutih", "tisu basah", "sampo", "kondisioner", "sabun cair", "sabun cuci", "sabun bayi", "deodoran", "losion", "tabir surya", "bedak", "kapas", "cotton bud", "minyak kayu putih", "minyak telon", "balsem", "kamper"
+  ], [
+   "🧼", "sabun mandi"
+  ], [
+   "🥫", "kaleng", "sarden", "kornet", "saus sambal", "saus tomat", "sambal", "mayones", "bumbu instan", "bumbu rendang", "bumbu nasi goreng", "bumbu kari"
+  ], [
+   "🍶", "kecap", "saus tiram", "cuka", "petis", "asam jawa"
+  ], [
+   "🍝", "spageti", "makaroni"
+  ], [
+   "🍜", "=mi", "mie", "bihun", "soun", "kwetiau"
+  ], [
+   "🫓", "kulit lumpia"
+  ], [
+   "🥐", "roti manis"
+  ], [
+   "🍙", "lontong", "ketupat"
+  ], [
+   "🥖", "cakwe"
+  ], [
+   "🥔", "kentang"
+  ], [
+   "🍅", "tomat"
+  ], [
+   "🧅", "bawang merah", "bawang bombay", "daun bawang", "bawang goreng"
+  ], [
+   "🧄", "bawang putih"
+  ], [
+   "🌶️", "cabai", "cabe", "sambal"
+  ], [
+   "🫑", "paprika"
+  ], [
+   "🥒", "timun", "labu siam"
+  ], [
+   "🍆", "terong"
+  ], [
+   "🥕", "wortel"
+  ], [
+   "🥦", "brokoli", "kembang kol"
+  ], [
+   "🥬", "=kol", "kubis", "sawi", "kangkung", "bayam", "selada"
+  ], [
+   "🍄", "jamur"
+  ], [
+   "🌽", "jagung", "maizena"
+  ], [
+   "🥑", "alpukat"
+  ], [
+   "🎃", "labu kuning"
+  ], [
+   "🍋", "jeruk nipis", "jeruk limau"
+  ], [
+   "🍊", "jeruk"
+  ], [
+   "🍎", "apel"
+  ], [
+   "🍐", "salak"
+  ], [
+   "🍌", "pisang"
+  ], [
+   "🍇", "anggur"
+  ], [
+   "🥭", "mangga"
+  ], [
+   "🍍", "nanas"
+  ], [
+   "🍉", "semangka"
+  ], [
+   "🍈", "melon", "pepaya", "nangka"
+  ], [
+   "🥥", "kelapa", "santan"
+  ], [
+   "🍃", "daun pisang"
+  ], [
+   "🌱", "buncis", "kacang panjang", "tauge", "petai", "kacang polong"
+  ], [
+   "🫘", "tempe", "kacang hijau", "kacang merah", "kedelai"
+  ], [
+   "🧀", "tahu", "keju"
+  ], [
+   "🌿", "jahe", "lengkuas", "kunyit", "kencur", "serai", "daun salam", "daun jeruk", "kemangi", "seledri", "daun pandan"
+  ], [
+   "🥚", "telur"
+  ], [
+   "🧈", "mentega", "margarin"
+  ], [
+   "🥛", "susu", "yoghurt"
+  ], [
+   "🍞", "roti"
+  ], [
+   "🍚", "beras", "nasi", "ketan"
+  ], [
+   "🌾", "tepung", "oatmeal"
+  ], [
+   "🍪", "biskuit", "wafer"
+  ], [
+   "🍮", "agar"
+  ], [
+   "🍗", "ayam", "nugget", "ceker"
+  ], [
+   "🌭", "sosis"
+  ], [
+   "🦐", "udang", "ebi"
+  ], [
+   "🦑", "cumi", "sotong"
+  ], [
+   "🦀", "kepiting", "rajungan"
+  ], [
+   "🦪", "kerang"
+  ], [
+   "🐟", "ikan", "teri", "tuna", "tongkol", "lele", "nila", "bandeng", "kakap", "kembung"
+  ], [
+   "🥩", "sapi", "daging", "kambing", "iga", "hati"
+  ], [
+   "🔋", "baterai"
+  ], [
+   "💡", "lampu"
+  ], [
+   "🕯️", "lilin", "korek"
+  ], [
+   "🔥", "elpiji", "arang"
+  ], [
+   "🐶", "anjing"
+  ], [
+   "🐱", "kucing"
+  ], [
+   "☕", "kopi"
+  ], [
+   "🍵", "=teh", "teh celup", "teh botol"
+  ], [
+   "🥤", "soda", "isotonik"
+  ], [
+   "🧃", "jus", "sirup"
+  ], [
+   "🧊", "es batu"
+  ], [
+   "💧", "air mineral", "air galon", "=galon"
+  ], [
+   "🍯", "madu", "gula merah", "gula aren"
+  ], [
+   "🍫", "cokelat", "meses"
+  ], [
+   "🥜", "kacang tanah", "selai kacang", "kacang atom"
+  ], [
+   "🌰", "kemiri", "melinjo", "kluwek", "wijen"
+  ], [
+   "🍬", "gula"
+  ], [
+   "🧂", "=garam", "merica", "lada", "ketumbar", "jintan", "pala", "kayu manis", "cengkih", "kapulaga", "bunga lawang", "terasi", "ragi", "baking", "vanili", "kari"
+  ], [
+   "🍲", "kaldu"
+  ], [
+   "🫒", "minyak wijen"
+  ], [
+   "🌻", "minyak goreng"
+  ], [
+   "✉️", "amplop"
+  ], [
+   "🎁", "kado"
+  ], [
+   "📄", "kertas"
+  ], [
+   "📓", "buku tulis"
+  ], [
+   "🖊️", "pulpen"
+  ], [
+   "✏️", "pensil"
+  ]],
+ "emojis": ["🍅", "🧅", "🧄", "🫑", "🌶️", "🥒", "🍆", "🥔", "🥕", "🥦", "🥬", "🍄", "🌽", "🥑", "🍋", "🍊", "🍎", "🍐", "🍌", "🍇", "🍓", "🍒", "🍑", "🥭", "🍍", "🥝", "🍉", "🍈", "🫐", "🥥", "🎃", "🌱", "🫘", "🌿", "🌰", "🥜", "🫒", "🍞", "🥖", "🥐", "🥯", "🫓", "🥨", "🍝", "🍚", "🍜", "🌾", "🍪", "🧁", "🍰", "🍫", "🍬", "🍯", "🥚", "🥛", "🧀", "🧈", "🍦", "🍗", "🍖", "🥩", "🥓", "🌭", "🍔", "🍕", "🌮", "🌯", "🥪", "🥗", "🍲", "🥘", "🍳", "🐟", "🐠", "🦐", "🦑", "🐙", "🦪", "🦀", "🦞", "🥫", "🧂", "🍶", "🍷", "🍺", "🥃", "🧃", "🥤", "☕", "🍵", "💧", "🧊", "🧴", "🧼", "🧽", "🧻", "🧹", "🧺", "🧤", "🪥", "🪒", "🩹", "💊", "👶", "🐶", "🐱", "🗑️", "📦", "🛒", "🔋", "💡", "🕯️", "🌸", "⭐", "🍘", "🍡", "🥟", "🍟", "🍙", "🍼", "🔥", "🍮", "🌻", "🦟", "😷", "🍃"],
+ "insignias": {
+  "🥛": [[
+    "🍯", "kental manis"
+   ], [
+    "🥄", "bubuk"
+   ], [
+    "🥣", "yoghurt"
+   ]],
+  "🍗": [[
+    "🍖", "paha"
+   ], [
+    "🫀", "hati"
+   ], [
+    "🍟", "nugget"
+   ]],
+  "🥩": [[
+    "🐮", "sapi", "iga"
+   ], [
+    "🐐", "kambing"
+   ], [
+    "⚫", "giling"
+   ]],
+  "🧅": [[
+    "🔴", "bawang merah"
+   ], [
+    "🟡", "bawang bombay"
+   ], [
+    "🌱", "daun bawang"
+   ], [
+    "🍟", "bawang goreng"
+   ]],
+  "🌶️": [[
+    "🔴", "cabai merah"
+   ], [
+    "🟢", "cabai hijau"
+   ], [
+    "🔥", "rawit"
+   ]],
+  "🍶": [[
+    "🍯", "kecap manis"
+   ], [
+    "🧂", "kecap asin"
+   ], [
+    "🦪", "tiram"
+   ], [
+    "🇬🇧", "inggris"
+   ], [
+    "🟤", "asam jawa"
+   ]],
+  "🥫": [[
+    "🍅", "saus tomat"
+   ], [
+    "🌶️", "saus sambal", "sambal"
+   ], [
+    "🐟", "sarden", "tuna"
+   ], [
+    "🐮", "kornet", "rendang"
+   ], [
+    "🍚", "nasi goreng"
+   ], [
+    "🍛", "kari"
+   ], [
+    "🥚", "mayones"
+   ]],
+  "🍜": [[
+    "🥚", "mi telur"
+   ], [
+    "⚡", "mi instan"
+   ], [
+    "⚪", "bihun", "soun"
+   ], [
+    "📏", "kwetiau"
+   ]],
+  "🍚": [[
+    "🔴", "beras merah"
+   ], [
+    "⚪", "ketan"
+   ]],
+  "🌾": [[
+    "🍞", "terigu"
+   ], [
+    "🍚", "tepung beras"
+   ], [
+    "🥔", "tapioka"
+   ], [
+    "🍗", "tepung bumbu"
+   ]],
+  "🧂": [[
+    "⚫", "merica", "lada"
+   ], [
+    "🟤", "ketumbar", "jintan", "kayu manis"
+   ], [
+    "🦐", "terasi"
+   ], [
+    "🧁", "ragi", "baking", "vanili"
+   ], [
+    "🍛", "kari"
+   ]],
+  "🌿": [[
+    "🔸", "jahe"
+   ], [
+    "🟡", "kunyit"
+   ], [
+    "🌾", "serai"
+   ], [
+    "🍃", "daun salam", "daun jeruk", "daun pandan"
+   ], [
+    "🌱", "kemangi", "seledri"
+   ]],
+  "🥬": [[
+    "🥗", "selada"
+   ], [
+    "🟢", "kangkung", "bayam"
+   ], [
+    "⚪", "sawi putih"
+   ]],
+  "🧀": [[
+    "🫘", "tahu"
+   ], [
+    "🟡", "keju"
+   ]],
+  "🍯": [[
+    "🟤", "gula merah", "gula aren"
+   ]],
+  "🧴": [[
+    "🍽️", "cuci piring"
+   ], [
+    "👕", "deterjen", "pewangi"
+   ], [
+    "🧹", "lantai"
+   ], [
+    "🦠", "pemutih"
+   ], [
+    "🪟", "kaca"
+   ], [
+    "✋", "cuci tangan", "sabun cair"
+   ], [
+    "💇", "sampo", "kondisioner"
+   ], [
+    "💨", "deodoran"
+   ], [
+    "☀️", "tabir surya"
+   ], [
+    "🌿", "kayu putih", "telon", "balsem"
+   ]],
+  "🧻": [[
+    "🚽", "toilet"
+   ]],
+  "💊": [[
+    "🤧", "flu", "batuk"
+   ], [
+    "🔥", "maag"
+   ], [
+    "🍊", "vitamin"
+   ], [
+    "🌡️", "termometer"
+   ]],
+  "🐟": [[
+    "🧂", "asin"
+   ], [
+    "🔹", "teri"
+   ]],
+  "🐱": [[
+    "🥫", "basah"
+   ], [
+    "🏖️", "pasir"
+   ]],
+  "☕": [[
+    "🟤", "bubuk"
+   ], [
+    "📦", "sachet"
+   ]],
+  "🍵": [[
+    "📦", "celup"
+   ], [
+    "🍾", "botol"
+   ]],
+  "💧": [[
+    "🚰", "galon"
+   ]]
+ },
+ "catalogo": [
+  {
+   "id": "basicos",
+   "nombre": "Kebutuhan pokok",
+   "corto": "Pokok",
+   "items": ["Beras|🍚", "Telur ayam|🥚", "Minyak goreng|🌻", "Gula pasir|🍬", "Garam|🧂", "Bawang merah|🧅", "Bawang putih|🧄", "Cabai merah|🌶️", "Kecap manis|🍶", "Mi instan|🍜", "Dada ayam|🍗", "Tahu|🧀", "Tahu sutra|🧀", "Tempe|🫘", "Kopi|☕", "Teh|🍵", "Sabun cuci piring|🧴", "Tisu|🧻"]
+  },
+  {
+   "id": "fruta",
+   "nombre": "Sayur dan buah",
+   "corto": "Sayur & buah",
+   "items": ["Bawang bombay|🧅", "Daun bawang|🧅", "Cabai rawit|🌶️", "Cabai hijau|🌶️", "Tomat|🍅", "Kentang|🥔", "Wortel|🥕", "Kol|🥬", "Sawi hijau|🥬", "Sawi putih|🥬", "Kangkung|🥬", "Bayam|🥬", "Selada|🥬", "Brokoli|🥦", "Kembang kol|🥦", "Buncis|🌱", "Kacang panjang|🌱", "Tauge|🌱", "Labu siam|🥒", "Terong|🍆", "Timun|🥒", "Jagung manis|🌽", "Jamur tiram|🍄", "Labu kuning|🎃", "Jahe|🌿", "Lengkuas|🌿", "Kunyit|🌿", "Kencur|🌿", "Serai|🌿", "Daun salam|🌿", "Daun jeruk|🌿", "Kemangi|🌿", "Seledri|🌿", "Daun pandan|🌿", "Jeruk nipis|🍋", "Jeruk limau|🍋", "Pisang|🍌", "Pepaya|🍈", "Mangga|🥭", "Nanas|🍍", "Semangka|🍉", "Melon|🍈", "Jeruk|🍊", "Apel|🍎", "Anggur|🍇", "Alpukat|🥑", "Salak|🍐", "Kelapa parut|🥥", "Melinjo|🌰", "Petai|🌱", "Paprika|🫑", "Daun pisang|🍃", "Nangka muda|🍈"]
+  },
+  {
+   "id": "pan",
+   "nombre": "Roti",
+   "corto": "Roti",
+   "items": ["Roti tawar|🍞", "Roti gandum|🍞", "Roti manis|🥐", "Roti burger|🍞", "Cakwe|🥖", "Lontong|🍙", "Kulit lumpia|🫓"]
+  },
+  {
+   "id": "carne",
+   "nombre": "Daging dan ayam",
+   "corto": "Daging",
+   "items": ["Ayam utuh|🍗", "Paha ayam|🍗", "Sayap ayam|🍗", "Ayam potong|🍗", "Daging sapi|🥩", "Daging giling|🥩", "Iga sapi|🥩", "Kambing|🥩", "Hati ayam|🍗", "Sosis sapi|🌭", "Kornet sapi|🥫"]
+  },
+  {
+   "id": "pescado",
+   "nombre": "Ikan dan seafood",
+   "corto": "Seafood",
+   "items": ["Ikan tongkol|🐟", "Ikan kembung|🐟", "Ikan nila|🐟", "Ikan lele|🐟", "Ikan bandeng|🐟", "Ikan kakap|🐟", "Ikan teri|🐟", "Ikan asin|🐟", "Udang|🦐", "Cumi-cumi|🦑", "Kerang|🦪", "Kepiting|🦀"]
+  },
+  {
+   "id": "lacteos",
+   "nombre": "Telur, susu dan olahan",
+   "corto": "Susu & telur",
+   "items": ["Susu UHT|🥛", "Susu kental manis|🥛", "Susu bubuk|🥛", "Yoghurt|🥛", "Keju|🧀", "Mentega|🧈", "Margarin|🧈", "Santan|🥥", "Telur bebek|🥚", "Telur puyuh|🥚", "Telur asin|🥚"]
+  },
+  {
+   "id": "despensa",
+   "nombre": "Sembako dan bahan kue",
+   "corto": "Sembako",
+   "items": ["Beras merah|🍚", "Ketan|🍚", "Tepung terigu|🌾", "Tepung beras|🌾", "Tepung tapioka|🌾", "Tepung maizena|🌽", "Tepung bumbu|🌾", "Bihun|🍜", "Mi telur|🍜", "Soun|🍜", "Spageti|🍝", "Makaroni|🍝", "Kwetiau|🍜", "Kluwek|🌰", "Kari bubuk|🧂", "Merica hitam|🧂", "Gula merah|🍬", "Gula aren|🍬", "Kacang tanah|🥜", "Kacang hijau|🫘", "Kacang merah|🫘", "Kemiri|🌰", "Ketumbar|🧂", "Merica|🧂", "Jintan|🧂", "Pala|🧂", "Kayu manis|🧂", "Cengkih|🧂", "Kapulaga|🧂", "Bunga lawang|🧂", "Asam jawa|🍶", "Kaldu bubuk|🍲", "Bawang goreng|🧅", "Minyak kelapa|🥥", "Minyak wijen|🫒", "Ragi|🧂", "Baking powder|🧂", "Vanili|🧂", "Agar-agar|🍮"]
+  },
+  {
+   "id": "conservas",
+   "nombre": "Bumbu, saus dan kaleng",
+   "corto": "Bumbu & saus",
+   "items": ["Kecap asin|🍶", "Kecap inggris|🍶", "Saus tiram|🍶", "Saus sambal|🥫", "Saus tomat|🥫", "Sambal terasi|🥫", "Terasi|🧂", "Petis|🍶", "Cuka|🍶", "Mayones|🥫", "Bumbu rendang instan|🥫", "Bumbu nasi goreng|🥫", "Bumbu kari|🥫", "Sarden kaleng|🥫", "Tuna kaleng|🥫", "Kacang polong kaleng|🥫"]
+  },
+  {
+   "id": "desayuno",
+   "nombre": "Kopi, teh dan sarapan",
+   "corto": "Sarapan",
+   "items": ["Kopi bubuk|☕", "Kopi sachet|☕", "Teh celup|🍵", "Cokelat bubuk|🍫", "Sereal|🥣", "Oatmeal|🥣", "Selai stroberi|🍓", "Selai kacang|🥜", "Meses|🍫", "Madu|🍯", "Biskuit|🍪", "Wafer|🍪"]
+  },
+  {
+   "id": "aperitivos",
+   "nombre": "Camilan",
+   "corto": "Camilan",
+   "items": ["Kerupuk|🍘", "Keripik singkong|🍟", "Keripik kentang|🍟", "Emping|🍘", "Kacang atom|🥜", "Rempeyek|🍘"]
+  },
+  {
+   "id": "bebidas",
+   "nombre": "Minuman",
+   "corto": "Minuman",
+   "items": ["Air mineral|💧", "Air galon|💧", "Teh botol|🍵", "Jus buah|🧃", "Minuman bersoda|🥤", "Minuman isotonik|🥤", "Sirup|🧃", "Es batu|🧊"]
+  },
+  {
+   "id": "congelados",
+   "nombre": "Makanan beku",
+   "corto": "Beku",
+   "items": ["Nugget ayam|🍗", "Sosis beku|🌭", "Bakso|🍡", "Kentang goreng beku|🍟", "Siomay beku|🥟", "Dimsum beku|🥟", "Es krim|🍦"]
+  },
+  {
+   "id": "limpieza",
+   "nombre": "Kebersihan rumah",
+   "corto": "Kebersihan",
+   "items": ["Deterjen|🧴", "Pewangi pakaian|🧴", "Pembersih lantai|🧴", "Pemutih|🧴", "Pembersih kaca|🧴", "Sabun cuci tangan|🧴", "Tisu basah|🧴", "Spons cuci piring|🧽", "Kantong sampah|🗑️", "Plastik wrap|📦", "Aluminium foil|📦", "Obat nyamuk|🦟", "Kamper|🧴"]
+  },
+  {
+   "id": "higiene",
+   "nombre": "Perawatan diri",
+   "corto": "Perawatan",
+   "items": ["Sampo|🧴", "Kondisioner|🧴", "Sabun mandi|🧼", "Sabun cair|🧴", "Pasta gigi|🪥", "Sikat gigi|🪥", "Deodoran|🧴", "Pisau cukur|🪒", "Losion|🧴", "Tabir surya|🧴", "Bedak|🧴", "Pembalut|🩹", "Kapas|🧴", "Cotton bud|🧴", "Tisu toilet|🧻"]
+  },
+  {
+   "id": "bebe",
+   "nombre": "Bayi",
+   "corto": "Bayi",
+   "items": ["Popok bayi|👶", "Tisu basah bayi|👶", "Susu formula|🍼", "Bubur bayi|🍼", "Minyak telon|🧴", "Sabun bayi|🧴"]
+  },
+  {
+   "id": "mascotas",
+   "nombre": "Hewan peliharaan",
+   "corto": "Hewan",
+   "items": ["Makanan kucing|🐱", "Makanan kucing basah|🐱", "Pasir kucing|🐱", "Makanan anjing|🐶"]
+  },
+  {
+   "id": "farmacia",
+   "nombre": "Obat dan kesehatan",
+   "corto": "Obat",
+   "items": ["Parasetamol|💊", "Obat flu|💊", "Obat batuk|💊", "Obat maag|💊", "Minyak kayu putih|🧴", "Balsem|🧴", "Vitamin C|💊", "Plester luka|🩹", "Termometer|💊", "Masker|😷"]
+  },
+  {
+   "id": "hogar",
+   "nombre": "Rumah tangga",
+   "corto": "Rumah",
+   "items": ["Baterai|🔋", "Lampu|💡", "Lilin|🕯️", "Korek api|🕯️", "Gas elpiji|🔥", "Galon|💧", "Bunga|🌸"]
+  },
+  {
+   "id": "papeleria",
+   "nombre": "Alat tulis",
+   "corto": "Alat tulis",
+   "items": ["Kertas HVS|📄", "Buku tulis|📓", "Pulpen|🖊️", "Pensil|✏️", "Lem|📎", "Amplop|✉️", "Kertas kado|🎁"]
+  }
+ ],
+ "catalogo_rapido": ["basicos", "limpieza", "higiene"],
+ "recetas": [
+  {
+   "id": "nasi-goreng-kampung",
+   "nombre": "Nasi goreng kampung",
+   "tipo": "ambas",
+   "minutos": 20,
+   "ingredientes": ["Nasi putih: 2 piring", "Telur ayam: 2 butir", "Bawang merah: 5 siung", "Bawang putih: 2 siung", "Cabai merah: 2 buah", "Terasi: ½ sdt", "Kecap manis: 2 sdm", "Daun bawang: 1 batang", "Timun: 1", "Kerupuk", "Minyak goreng", "Garam"],
+   "pasos": "Haluskan bawang merah, bawang putih, cabai, dan terasi. Tumis bumbu sampai harum, masukkan telur lalu orak-arik. Tambahkan nasi, kecap manis, dan garam, aduk rata di api besar. Taburi daun bawang, sajikan dengan timun dan kerupuk."
+  },
+  {
+   "id": "mie-goreng-jawa",
+   "nombre": "Mie goreng jawa",
+   "tipo": "ambas",
+   "minutos": 20,
+   "ingredientes": ["Mi telur: 200 g", "Dada ayam: 100 g", "Sawi hijau: 1 ikat", "Kol: ¼", "Telur ayam: 1 butir", "Bawang merah: 4 siung", "Bawang putih: 3 siung", "Kemiri: 2 butir", "Kecap manis: 3 sdm", "Kecap asin: 1 sdm", "Bawang goreng", "Minyak goreng", "Garam"],
+   "pasos": "Rebus mi sampai setengah matang, tiriskan. Haluskan bawang merah, bawang putih, dan kemiri, tumis sampai harum. Masukkan ayam potong kecil dan telur, lalu sayuran. Tambahkan mi, kecap, dan garam, aduk rata. Taburi bawang goreng."
+  },
+  {
+   "id": "ayam-goreng-bumbu-kuning",
+   "nombre": "Ayam goreng bumbu kuning",
+   "tipo": "cena",
+   "minutos": 45,
+   "ingredientes": ["Paha ayam: 4 potong", "Bawang merah: 5 siung", "Bawang putih: 3 siung", "Kunyit: 2 ruas", "Ketumbar: 1 sdt", "Kemiri: 3 butir", "Serai: 1 batang", "Daun salam: 2 lembar", "Lengkuas: 2 ruas", "Minyak goreng", "Garam"],
+   "pasos": "Haluskan bawang, kunyit, ketumbar, dan kemiri. Ungkep ayam dengan bumbu halus, serai, salam, lengkuas, garam, dan 2 gelas air sampai air habis. Goreng ayam dalam minyak panas sampai kecokelatan."
+  },
+  {
+   "id": "soto-ayam",
+   "nombre": "Soto ayam",
+   "tipo": "comida",
+   "minutos": 50,
+   "ingredientes": ["Dada ayam: 300 g", "Bihun: 50 g", "Tauge: 100 g", "Kol: ¼", "Telur ayam: 2 butir", "Bawang merah: 5 siung", "Bawang putih: 3 siung", "Kunyit: 2 ruas", "Jahe: 1 ruas", "Kemiri: 2 butir", "Serai: 1 batang", "Daun jeruk: 3 lembar", "Daun bawang: 1 batang", "Jeruk nipis: 1", "Bawang goreng", "Garam"],
+   "pasos": "Rebus ayam dalam 6 gelas air, angkat dan suwir. Tumis bumbu halus dengan serai dan daun jeruk, masukkan ke kuah, didihkan dan beri garam. Seduh bihun dan tauge. Tata bihun, tauge, kol iris, ayam, dan telur rebus di mangkuk, siram kuah. Sajikan dengan jeruk nipis dan bawang goreng."
+  },
+  {
+   "id": "sayur-asem",
+   "nombre": "Sayur asem",
+   "tipo": "comida",
+   "minutos": 40,
+   "ingredientes": ["Jagung manis: 1", "Labu siam: 1", "Kacang panjang: 1 ikat", "Kacang tanah: 50 g", "Melinjo: 50 g", "Asam jawa: 1 sdm", "Bawang merah: 4 siung", "Bawang putih: 2 siung", "Cabai merah: 2 buah", "Lengkuas: 1 ruas", "Daun salam: 2 lembar", "Gula merah: 1 sdm", "Garam"],
+   "pasos": "Rebus kacang tanah dan jagung dalam 5 gelas air. Masukkan bumbu iris, lengkuas, dan salam. Tambahkan labu siam, kacang panjang, dan melinjo. Beri asam jawa, gula merah, dan garam, masak sampai sayur empuk."
+  },
+  {
+   "id": "sayur-lodeh",
+   "nombre": "Sayur lodeh",
+   "tipo": "ambas",
+   "minutos": 40,
+   "ingredientes": ["Labu siam: 1", "Terong: 1", "Kacang panjang: ½ ikat", "Tempe: ½ papan", "Santan: 400 ml", "Bawang merah: 5 siung", "Bawang putih: 3 siung", "Kemiri: 2 butir", "Cabai merah: 2 buah", "Lengkuas: 1 ruas", "Daun salam: 2 lembar", "Gula merah: 1 sdt", "Garam"],
+   "pasos": "Tumis bumbu halus dengan lengkuas dan salam sampai harum. Tambahkan 2 gelas air dan sayuran yang keras lebih dulu. Masukkan tempe dan santan, aduk terus agar santan tidak pecah. Beri gula dan garam, masak sampai matang."
+  },
+  {
+   "id": "tumis-kangkung",
+   "nombre": "Tumis kangkung",
+   "tipo": "comida",
+   "minutos": 15,
+   "ingredientes": ["Kangkung: 2 ikat", "Bawang merah: 4 siung", "Bawang putih: 3 siung", "Cabai merah: 2 buah", "Terasi: ½ sdt", "Saus tiram: 1 sdm", "Minyak goreng", "Garam"],
+   "pasos": "Tumis bawang, cabai, dan terasi sampai harum. Masukkan kangkung, saus tiram, dan sedikit air. Masak di api besar sebentar saja agar tetap renyah."
+  },
+  {
+   "id": "capcay-kuah",
+   "nombre": "Capcay kuah",
+   "tipo": "cena",
+   "minutos": 25,
+   "ingredientes": ["Dada ayam: 150 g", "Udang: 100 g", "Wortel: 1", "Kembang kol: ¼", "Sawi hijau: 1 ikat", "Kol: ¼", "Bawang putih: 3 siung", "Saus tiram: 2 sdm", "Tepung maizena: 1 sdm", "Minyak goreng", "Garam", "Merica"],
+   "pasos": "Tumis bawang putih, masukkan ayam dan udang sampai berubah warna. Tambahkan sayuran keras, 1 gelas air, dan saus tiram. Masukkan sayuran hijau, beri garam dan merica. Kentalkan dengan larutan maizena."
+  },
+  {
+   "id": "ayam-kecap",
+   "nombre": "Ayam kecap",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Paha ayam: 4 potong", "Bawang bombay: 1", "Bawang putih: 4 siung", "Jahe: 1 ruas", "Kecap manis: 4 sdm", "Saus tiram: 1 sdm", "Cabai merah: 2 buah", "Minyak goreng", "Garam", "Merica"],
+   "pasos": "Goreng ayam setengah matang. Tumis bawang bombay, bawang putih, dan jahe sampai harum. Masukkan ayam, kecap, saus tiram, cabai, dan setengah gelas air. Masak sampai kuah mengental dan meresap."
+  },
+  {
+   "id": "rendang-daging",
+   "nombre": "Rendang daging",
+   "tipo": "cena",
+   "minutos": 180,
+   "ingredientes": ["Daging sapi: 500 g", "Santan: 800 ml", "Bawang merah: 8 siung", "Bawang putih: 5 siung", "Cabai merah: 8 buah", "Jahe: 2 ruas", "Lengkuas: 2 ruas", "Kunyit: 1 ruas", "Serai: 2 batang", "Daun jeruk: 4 lembar", "Daun salam: 2 lembar", "Kelapa parut: 50 g", "Garam"],
+   "pasos": "Haluskan bawang, cabai, jahe, dan kunyit. Masak santan dengan bumbu halus, lengkuas, serai, daun jeruk, dan salam sambil diaduk. Masukkan daging, masak dengan api kecil 2,5–3 jam sampai kering dan berwarna gelap. Tambahkan kelapa sangrai yang sudah dihaluskan. Cukup untuk beberapa kali makan."
+  },
+  {
+   "id": "opor-ayam",
+   "nombre": "Opor ayam",
+   "tipo": "ambas",
+   "minutos": 50,
+   "ingredientes": ["Ayam potong: 500 g", "Santan: 600 ml", "Bawang merah: 6 siung", "Bawang putih: 4 siung", "Kemiri: 3 butir", "Ketumbar: 1 sdt", "Jahe: 1 ruas", "Lengkuas: 1 ruas", "Serai: 1 batang", "Daun salam: 2 lembar", "Daun jeruk: 2 lembar", "Gula pasir: 1 sdt", "Garam"],
+   "pasos": "Tumis bumbu halus dengan lengkuas, serai, salam, dan daun jeruk sampai harum. Masukkan ayam, aduk sampai berubah warna. Tuang santan, masak dengan api kecil sambil diaduk sampai ayam empuk. Beri gula dan garam."
+  },
+  {
+   "id": "semur-daging",
+   "nombre": "Semur daging",
+   "tipo": "cena",
+   "minutos": 60,
+   "ingredientes": ["Daging sapi: 400 g", "Kentang: 2", "Bawang merah: 5 siung", "Bawang putih: 3 siung", "Pala: ¼ sdt", "Kayu manis: 1 batang", "Cengkih: 3 butir", "Kecap manis: 5 sdm", "Tomat: 1", "Minyak goreng", "Garam", "Merica"],
+   "pasos": "Rebus daging sampai empuk. Tumis bawang, masukkan daging, rempah, kecap, dan 2 gelas air kaldu. Tambahkan kentang goreng dan tomat, masak sampai kuah mengental."
+  },
+  {
+   "id": "sop-ayam",
+   "nombre": "Sop ayam",
+   "tipo": "comida",
+   "minutos": 40,
+   "ingredientes": ["Ayam potong: 300 g", "Wortel: 2", "Kentang: 2", "Kol: ¼", "Buncis: 100 g", "Seledri: 2 batang", "Daun bawang: 1 batang", "Bawang putih: 3 siung", "Bawang goreng", "Garam", "Merica"],
+   "pasos": "Rebus ayam dalam 5 gelas air. Tumis bawang putih, masukkan ke kaldu. Tambahkan wortel dan kentang, lalu buncis dan kol. Beri garam dan merica, masukkan daun bawang dan seledri. Taburi bawang goreng."
+  },
+  {
+   "id": "gado-gado",
+   "nombre": "Gado-gado",
+   "tipo": "comida",
+   "minutos": 20,
+   "ingredientes": ["Kol: ¼", "Tauge: 100 g", "Kacang panjang: ½ ikat", "Bayam: 1 ikat", "Kentang: 1", "Tahu: 2", "Tempe: ½ papan", "Telur ayam: 2 butir", "Kacang tanah: 100 g", "Cabai rawit: 2 buah", "Bawang putih: 1 siung", "Gula merah: 1 sdm", "Jeruk limau: 1", "Kecap manis: 1 sdm", "Kerupuk", "Garam"],
+   "pasos": "Rebus sayuran, kentang, dan telur. Goreng tahu dan tempe. Haluskan kacang goreng, cabai, bawang putih, gula merah, dan garam, encerkan dengan air dan perasan jeruk. Tata semua bahan, siram bumbu kacang dan kecap, beri kerupuk."
+  },
+  {
+   "id": "tempe-orek",
+   "nombre": "Tempe orek",
+   "tipo": "ambas",
+   "minutos": 20,
+   "ingredientes": ["Tempe: 1 papan", "Bawang merah: 4 siung", "Bawang putih: 2 siung", "Cabai merah: 2 buah", "Lengkuas: 1 ruas", "Daun salam: 1 lembar", "Kecap manis: 3 sdm", "Gula merah: 1 sdt", "Minyak goreng", "Garam"],
+   "pasos": "Potong tempe kecil-kecil dan goreng sampai kering. Tumis bawang dan cabai iris dengan lengkuas dan salam. Masukkan tempe, kecap, gula, dan garam, aduk sampai rata dan agak kering."
+  },
+  {
+   "id": "perkedel-kentang",
+   "nombre": "Perkedel kentang",
+   "tipo": "ambas",
+   "minutos": 30,
+   "ingredientes": ["Kentang: 4", "Telur ayam: 1 butir", "Daun bawang: 1 batang", "Seledri: 1 batang", "Bawang goreng: 2 sdm", "Pala: ¼ sdt", "Minyak goreng", "Garam", "Merica"],
+   "pasos": "Goreng atau kukus kentang, haluskan selagi panas. Campur dengan daun bawang, seledri, bawang goreng, pala, garam, dan merica. Bentuk bulat pipih, celup ke telur kocok, lalu goreng."
+  },
+  {
+   "id": "telur-balado",
+   "nombre": "Telur balado",
+   "tipo": "cena",
+   "minutos": 25,
+   "ingredientes": ["Telur ayam: 4 butir", "Cabai merah: 6 buah", "Bawang merah: 5 siung", "Bawang putih: 2 siung", "Tomat: 1", "Gula pasir: 1 sdt", "Minyak goreng", "Garam"],
+   "pasos": "Rebus telur, kupas, lalu goreng sebentar. Haluskan kasar cabai, bawang, dan tomat, tumis sampai matang. Beri gula dan garam, masukkan telur dan aduk rata."
+  },
+  {
+   "id": "ikan-bakar-kecap",
+   "nombre": "Ikan bakar kecap",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Ikan nila: 2 ekor", "Kecap manis: 4 sdm", "Bawang merah: 4 siung", "Bawang putih: 3 siung", "Kunyit: 1 ruas", "Jahe: 1 ruas", "Jeruk nipis: 1", "Mentega: 1 sdm", "Garam"],
+   "pasos": "Lumuri ikan dengan jeruk nipis dan garam. Haluskan bumbu, campur dengan kecap dan mentega. Olesi ikan dan diamkan 15 menit. Bakar di atas teflon atau panggangan sambil sesekali diolesi bumbu sampai matang."
+  },
+  {
+   "id": "pepes-ikan",
+   "nombre": "Pepes ikan",
+   "tipo": "ambas",
+   "minutos": 40,
+   "ingredientes": ["Ikan kembung: 2 ekor", "Bawang merah: 5 siung", "Bawang putih: 3 siung", "Cabai merah: 3 buah", "Kunyit: 1 ruas", "Kemiri: 2 butir", "Tomat: 1", "Kemangi: 1 ikat", "Daun salam: 2 lembar", "Serai: 1 batang", "Daun pisang", "Garam"],
+   "pasos": "Haluskan bawang, cabai, kunyit, dan kemiri. Lumuri ikan dengan bumbu, letakkan di daun pisang dengan tomat, kemangi, salam, dan serai. Bungkus dan kukus 30 menit, lalu bakar sebentar."
+  },
+  {
+   "id": "udang-saus-padang",
+   "nombre": "Udang saus padang",
+   "tipo": "cena",
+   "minutos": 25,
+   "ingredientes": ["Udang: 300 g", "Bawang bombay: 1", "Bawang putih: 3 siung", "Cabai merah: 4 buah", "Jahe: 1 ruas", "Saus tomat: 2 sdm", "Saus sambal: 2 sdm", "Saus tiram: 1 sdm", "Daun bawang: 1 batang", "Minyak goreng", "Garam"],
+   "pasos": "Tumis bawang dan cabai halus dengan jahe sampai harum. Masukkan udang sampai berubah warna. Tambahkan saus-saus dan sedikit air, masak sampai mengental. Taburi daun bawang."
+  },
+  {
+   "id": "cumi-goreng-tepung",
+   "nombre": "Cumi goreng tepung",
+   "tipo": "cena",
+   "minutos": 25,
+   "ingredientes": ["Cumi-cumi: 300 g", "Tepung terigu: 100 g", "Tepung maizena: 2 sdm", "Bawang putih: 2 siung", "Jeruk nipis: 1", "Saus sambal", "Minyak goreng", "Garam", "Merica"],
+   "pasos": "Potong cumi bentuk cincin, lumuri jeruk nipis, bawang putih halus, garam, dan merica. Gulingkan ke campuran tepung, goreng dalam minyak panas sampai renyah. Sajikan dengan saus sambal."
+  },
+  {
+   "id": "bakwan-sayur",
+   "nombre": "Bakwan sayur",
+   "tipo": "comida",
+   "minutos": 30,
+   "ingredientes": ["Tepung terigu: 150 g", "Kol: ¼", "Wortel: 1", "Tauge: 50 g", "Daun bawang: 1 batang", "Bawang putih: 2 siung", "Ketumbar: ½ sdt", "Cabai rawit", "Minyak goreng", "Garam"],
+   "pasos": "Iris tipis sayuran. Campur tepung, bumbu halus, garam, dan air sampai kental. Masukkan sayuran, ambil sesendok dan goreng sampai kering. Sajikan dengan cabai rawit."
+  },
+  {
+   "id": "ayam-penyet",
+   "nombre": "Ayam penyet",
+   "tipo": "cena",
+   "minutos": 30,
+   "ingredientes": ["Paha ayam: 2 potong", "Bawang putih: 3 siung", "Kunyit: 1 ruas", "Ketumbar: ½ sdt", "Cabai rawit: 10 buah", "Cabai merah: 2 buah", "Bawang merah: 3 siung", "Tomat: 1", "Terasi: ½ sdt", "Timun: 1", "Kol: ¼", "Minyak goreng", "Garam"],
+   "pasos": "Ungkep ayam dengan bumbu kuning lalu goreng. Goreng cabai, bawang merah, tomat, dan terasi, lalu ulek dengan garam. Letakkan ayam di cobek dan penyet dengan sambal. Sajikan dengan timun dan kol."
+  },
+  {
+   "id": "rawon",
+   "nombre": "Rawon",
+   "tipo": "cena",
+   "minutos": 50,
+   "ingredientes": ["Daging sapi: 400 g", "Kluwek: 4 buah", "Bawang merah: 6 siung", "Bawang putih: 4 siung", "Kemiri: 3 butir", "Kunyit: 1 ruas", "Jahe: 1 ruas", "Lengkuas: 1 ruas", "Serai: 1 batang", "Daun jeruk: 3 lembar", "Tauge: 100 g", "Telur asin: 2", "Daun bawang: 1 batang", "Garam"],
+   "pasos": "Rebus daging dalam 6 gelas air sampai empuk, potong dadu. Haluskan kluwek, bawang, kemiri, kunyit, dan jahe, tumis dengan lengkuas, serai, dan daun jeruk. Masukkan bumbu ke kaldu, masak 20 menit. Sajikan dengan tauge, telur asin, dan daun bawang."
+  },
+  {
+   "id": "sate-ayam-bumbu-kacang",
+   "nombre": "Sate ayam bumbu kacang",
+   "tipo": "ambas",
+   "minutos": 40,
+   "ingredientes": ["Dada ayam: 400 g", "Kecap manis: 4 sdm", "Bawang putih: 2 siung", "Kacang tanah: 150 g", "Cabai merah: 2 buah", "Bawang merah: 3 siung", "Gula merah: 1 sdm", "Jeruk limau: 1", "Bawang goreng", "Garam"],
+   "pasos": "Potong ayam dadu, lumuri kecap dan bawang putih, tusuk dengan tusukan sate. Haluskan kacang goreng, cabai, bawang merah, gula merah, dan garam, masak dengan air sampai kental. Bakar sate di teflon sambil diolesi kecap. Siram bumbu kacang, beri jeruk dan bawang goreng."
+  },
+  {
+   "id": "nasi-uduk",
+   "nombre": "Nasi uduk",
+   "tipo": "comida",
+   "minutos": 30,
+   "ingredientes": ["Beras: 250 g", "Santan: 400 ml", "Serai: 1 batang", "Daun salam: 2 lembar", "Daun pandan: 1 lembar", "Telur ayam: 2 butir", "Tempe: ½ papan", "Bawang goreng", "Kerupuk", "Garam"],
+   "pasos": "Masak beras dengan santan, serai, salam, pandan, dan garam di rice cooker. Buat telur dadar iris dan tempe goreng. Sajikan nasi dengan lauk, bawang goreng, dan kerupuk."
+  },
+  {
+   "id": "bihun-goreng",
+   "nombre": "Bihun goreng",
+   "tipo": "cena",
+   "minutos": 20,
+   "ingredientes": ["Bihun: 150 g", "Telur ayam: 1 butir", "Udang: 100 g", "Sawi hijau: 1 ikat", "Wortel: 1", "Bawang merah: 3 siung", "Bawang putih: 3 siung", "Kecap manis: 2 sdm", "Saus tiram: 1 sdm", "Minyak goreng", "Garam", "Merica"],
+   "pasos": "Seduh bihun dengan air panas, tiriskan. Tumis bawang, masukkan telur dan udang. Tambahkan sayuran, bihun, kecap, saus tiram, garam, dan merica, aduk rata."
+  },
+  {
+   "id": "bubur-ayam",
+   "nombre": "Bubur ayam",
+   "tipo": "comida",
+   "minutos": 40,
+   "ingredientes": ["Beras: 150 g", "Dada ayam: 200 g", "Kaldu bubuk: 1 sdt", "Jahe: 1 ruas", "Daun salam: 1 lembar", "Kecap asin: 1 sdm", "Cakwe", "Kerupuk", "Daun bawang: 1 batang", "Bawang goreng", "Garam"],
+   "pasos": "Masak beras dengan 6 gelas air, jahe, dan salam sampai menjadi bubur. Rebus ayam lalu suwir. Sajikan bubur dengan ayam suwir, kecap asin, daun bawang, bawang goreng, cakwe, dan kerupuk."
+  },
+  {
+   "id": "sayur-bening-bayam",
+   "nombre": "Sayur bening bayam",
+   "tipo": "comida",
+   "minutos": 15,
+   "ingredientes": ["Bayam: 1 ikat", "Jagung manis: 1", "Bawang merah: 3 siung", "Bawang putih: 1 siung", "Kencur: 1 ruas", "Gula pasir: ½ sdt", "Garam"],
+   "pasos": "Didihkan 4 gelas air dengan bawang iris dan kencur memarkan. Masukkan jagung yang sudah dipipil, masak 5 menit. Tambahkan bayam, gula, dan garam, angkat begitu bayam layu."
+  },
+  {
+   "id": "tumis-buncis-wortel",
+   "nombre": "Tumis buncis wortel",
+   "tipo": "ambas",
+   "minutos": 20,
+   "ingredientes": ["Buncis: 200 g", "Wortel: 1", "Bawang merah: 3 siung", "Bawang putih: 2 siung", "Saus tiram: 1 sdm", "Minyak goreng", "Garam", "Merica"],
+   "pasos": "Iris serong buncis dan wortel. Tumis bawang sampai harum, masukkan sayuran dan sedikit air. Beri saus tiram, garam, dan merica, masak sampai matang tapi tetap renyah."
+  },
+  {
+   "id": "sop-bakso",
+   "nombre": "Sop bakso",
+   "tipo": "comida",
+   "minutos": 30,
+   "ingredientes": ["Bakso: 15 buah", "Bihun: 50 g", "Sawi hijau: 1 ikat", "Seledri: 1 batang", "Daun bawang: 1 batang", "Bawang putih: 3 siung", "Kaldu bubuk: 1 sdt", "Bawang goreng", "Saus sambal", "Garam", "Merica"],
+   "pasos": "Tumis bawang putih, tuang 5 gelas air dan kaldu bubuk. Masukkan bakso, masak sampai mengapung. Tambahkan sawi, beri garam dan merica. Sajikan dengan bihun seduh, seledri, daun bawang, dan bawang goreng."
+  },
+  {
+   "id": "mie-kuah-telur",
+   "nombre": "Mie kuah telur",
+   "tipo": "ambas",
+   "minutos": 25,
+   "ingredientes": ["Mi instan: 2 bungkus", "Telur ayam: 2 butir", "Sawi hijau: 1 ikat", "Tomat: 1", "Cabai rawit: 2 buah", "Daun bawang: 1 batang"],
+   "pasos": "Rebus mi dengan air secukupnya, masukkan telur tanpa diaduk. Tambahkan sawi, tomat, dan cabai, masak 2 menit. Campur bumbu di mangkuk, tuang mi dan kuahnya, taburi daun bawang."
+  },
+  {
+   "id": "pindang-ikan-bandeng",
+   "nombre": "Pindang ikan bandeng",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Ikan bandeng: 1 ekor", "Bawang merah: 5 siung", "Bawang putih: 3 siung", "Kunyit: 2 ruas", "Lengkuas: 1 ruas", "Serai: 1 batang", "Daun salam: 2 lembar", "Asam jawa: 1 sdm", "Cabai rawit: 5 buah", "Tomat: 1", "Kecap manis: 1 sdm", "Garam"],
+   "pasos": "Potong ikan. Tumis bumbu halus dengan lengkuas, serai, dan salam. Tuang 3 gelas air, masukkan asam jawa, cabai, dan ikan. Masak 20 menit dengan api kecil, tambahkan tomat dan kecap."
+  },
+  {
+   "id": "ayam-rica-rica",
+   "nombre": "Ayam rica-rica",
+   "tipo": "cena",
+   "minutos": 35,
+   "ingredientes": ["Ayam potong: 500 g", "Cabai merah: 6 buah", "Cabai rawit: 8 buah", "Bawang merah: 6 siung", "Bawang putih: 4 siung", "Jahe: 1 ruas", "Serai: 2 batang", "Daun jeruk: 3 lembar", "Kemangi: 1 ikat", "Jeruk nipis: 1", "Minyak goreng", "Garam"],
+   "pasos": "Lumuri ayam dengan jeruk nipis dan garam, goreng sebentar. Haluskan cabai, bawang, dan jahe, tumis dengan serai dan daun jeruk. Masukkan ayam dan setengah gelas air, masak sampai bumbu meresap. Tambahkan kemangi."
+  },
+  {
+   "id": "ayam-geprek",
+   "nombre": "Ayam geprek",
+   "tipo": "cena",
+   "minutos": 35,
+   "ingredientes": ["Dada ayam: 2", "Tepung bumbu: 150 g", "Telur ayam: 1 butir", "Cabai rawit: 10 buah", "Bawang putih: 2 siung", "Minyak goreng", "Garam"],
+   "pasos": "Celup ayam ke telur, gulingkan ke tepung bumbu, goreng sampai renyah dan matang. Ulek cabai rawit, bawang putih, garam, dan sedikit minyak panas. Geprek ayam di atas sambal."
+  },
+  {
+   "id": "tahu-telur",
+   "nombre": "Tahu telur",
+   "tipo": "ambas",
+   "minutos": 25,
+   "ingredientes": ["Tahu: 4", "Telur ayam: 3 butir", "Daun bawang: 1 batang", "Tauge: 100 g", "Kacang tanah: 100 g", "Cabai rawit: 2 buah", "Bawang putih: 1 siung", "Kecap manis: 3 sdm", "Bawang goreng", "Minyak goreng", "Garam"],
+   "pasos": "Potong dadu tahu, campur dengan telur kocok dan daun bawang, goreng seperti telur dadar tebal. Haluskan kacang goreng, cabai, dan bawang putih, encerkan dengan air dan kecap. Sajikan dengan tauge seduh, siram saus kacang."
+  },
+  {
+   "id": "semur-tahu",
+   "nombre": "Semur tahu",
+   "tipo": "cena",
+   "minutos": 35,
+   "ingredientes": ["Tahu: 4", "Bawang merah: 4 siung", "Bawang putih: 3 siung", "Pala: ¼ sdt", "Kecap manis: 4 sdm", "Tomat: 1", "Daun bawang: 1 batang", "Minyak goreng", "Garam", "Merica"],
+   "pasos": "Goreng tahu sampai kulitnya kering. Tumis bawang, masukkan tahu, kecap, pala, garam, merica, dan 1 gelas air. Masak sampai kuah mengental, tambahkan tomat dan daun bawang."
+  },
+  {
+   "id": "pecel-lele",
+   "nombre": "Pecel lele",
+   "tipo": "cena",
+   "minutos": 30,
+   "ingredientes": ["Ikan lele: 2 ekor", "Bawang putih: 3 siung", "Kunyit: 1 ruas", "Ketumbar: ½ sdt", "Cabai merah: 3 buah", "Cabai rawit: 5 buah", "Bawang merah: 3 siung", "Tomat: 1", "Terasi: ½ sdt", "Kemangi: 1 ikat", "Kol: ¼", "Timun: 1", "Minyak goreng", "Garam"],
+   "pasos": "Lumuri lele dengan bumbu halus bawang putih, kunyit, ketumbar, dan garam, diamkan 15 menit lalu goreng kering. Goreng cabai, bawang merah, tomat, dan terasi, ulek dengan garam. Sajikan lele dengan sambal dan lalapan."
+  },
+  {
+   "id": "ikan-asam-manis",
+   "nombre": "Ikan asam manis",
+   "tipo": "cena",
+   "minutos": 30,
+   "ingredientes": ["Ikan kakap: 400 g", "Tepung maizena: 3 sdm", "Bawang bombay: 1", "Bawang putih: 3 siung", "Nanas: ¼", "Timun: 1", "Tomat: 1", "Saus tomat: 4 sdm", "Gula pasir: 1 sdm", "Cuka: 1 sdm", "Minyak goreng", "Garam"],
+   "pasos": "Potong ikan, balur maizena, goreng sampai renyah. Tumis bawang, masukkan saus tomat, gula, cuka, garam, dan setengah gelas air. Tambahkan nanas, timun, dan tomat, kentalkan dengan sedikit maizena. Siramkan ke ikan."
+  },
+  {
+   "id": "udang-goreng-mentega",
+   "nombre": "Udang goreng mentega",
+   "tipo": "cena",
+   "minutos": 25,
+   "ingredientes": ["Udang: 300 g", "Mentega: 2 sdm", "Bawang bombay: 1", "Bawang putih: 3 siung", "Kecap manis: 2 sdm", "Kecap inggris: 1 sdm", "Saus tiram: 1 sdm", "Jeruk nipis: 1", "Minyak goreng", "Garam"],
+   "pasos": "Lumuri udang dengan jeruk nipis dan garam, goreng sebentar. Lelehkan mentega, tumis bawang bombay dan bawang putih. Masukkan udang dan semua kecap, aduk sampai mengilap."
+  },
+  {
+   "id": "telur-dadar-padang",
+   "nombre": "Telur dadar padang",
+   "tipo": "ambas",
+   "minutos": 15,
+   "ingredientes": ["Telur ayam: 4 butir", "Bawang merah: 4 siung", "Daun bawang: 1 batang", "Cabai merah: 2 buah", "Kelapa parut: 2 sdm", "Minyak goreng", "Garam"],
+   "pasos": "Kocok telur dengan irisan bawang, daun bawang, cabai, kelapa parut, dan garam. Panaskan banyak minyak di wajan kecil, tuang telur, masak dengan api kecil sampai tebal dan matang kedua sisinya."
+  },
+  {
+   "id": "martabak-telur-rumahan",
+   "nombre": "Martabak telur rumahan",
+   "tipo": "comida",
+   "minutos": 30,
+   "ingredientes": ["Kulit lumpia: 6 lembar", "Telur ayam: 3 butir", "Daging giling: 150 g", "Daun bawang: 2 batang", "Bawang bombay: 1", "Kari bubuk: ½ sdt", "Minyak goreng", "Garam", "Merica"],
+   "pasos": "Tumis daging giling dengan bawang bombay dan kari. Campur dengan telur kocok, daun bawang, garam, dan merica. Isi kulit lumpia, lipat amplop, goreng sampai kecokelatan."
+  },
+  {
+   "id": "soto-betawi",
+   "nombre": "Soto betawi",
+   "tipo": "comida",
+   "minutos": 50,
+   "ingredientes": ["Daging sapi: 300 g", "Susu UHT: 200 ml", "Santan: 200 ml", "Kentang: 2", "Tomat: 1", "Bawang merah: 5 siung", "Bawang putih: 3 siung", "Kemiri: 2 butir", "Jahe: 1 ruas", "Lengkuas: 1 ruas", "Serai: 1 batang", "Daun salam: 2 lembar", "Emping", "Bawang goreng", "Jeruk limau: 1", "Garam"],
+   "pasos": "Rebus daging sampai empuk dan potong. Tumis bumbu halus dengan lengkuas, serai, dan salam, masukkan ke kaldu. Tuang susu dan santan, didihkan sambil diaduk. Sajikan dengan kentang goreng, tomat, emping, bawang goreng, dan jeruk."
+  },
+  {
+   "id": "sayur-sop",
+   "nombre": "Sayur sop",
+   "tipo": "ambas",
+   "minutos": 30,
+   "ingredientes": ["Wortel: 2", "Kentang: 1", "Kol: ¼", "Buncis: 100 g", "Makaroni: 50 g", "Sosis sapi: 2", "Bawang putih: 3 siung", "Seledri: 1 batang", "Daun bawang: 1 batang", "Bawang goreng", "Garam", "Merica"],
+   "pasos": "Tumis bawang putih, tuang 5 gelas air. Masukkan wortel, kentang, dan makaroni, lalu buncis, kol, dan sosis. Beri garam dan merica, tambahkan seledri dan daun bawang. Taburi bawang goreng."
+  },
+  {
+   "id": "tongseng-kambing",
+   "nombre": "Tongseng kambing",
+   "tipo": "cena",
+   "minutos": 60,
+   "ingredientes": ["Kambing: 400 g", "Kol: ¼", "Tomat: 1", "Santan: 200 ml", "Kecap manis: 4 sdm", "Bawang merah: 5 siung", "Bawang putih: 4 siung", "Kemiri: 2 butir", "Ketumbar: 1 sdt", "Kunyit: 1 ruas", "Jahe: 1 ruas", "Serai: 1 batang", "Cabai rawit: 5 buah", "Garam"],
+   "pasos": "Rebus kambing sampai empuk. Tumis bumbu halus dengan serai, masukkan daging, santan, kecap, dan sedikit kaldu. Tambahkan kol, tomat, dan cabai rawit, masak sebentar."
+  },
+  {
+   "id": "gulai-ikan",
+   "nombre": "Gulai ikan",
+   "tipo": "cena",
+   "minutos": 45,
+   "ingredientes": ["Ikan tongkol: 400 g", "Santan: 400 ml", "Bawang merah: 6 siung", "Bawang putih: 3 siung", "Cabai merah: 4 buah", "Kunyit: 2 ruas", "Jahe: 1 ruas", "Lengkuas: 1 ruas", "Serai: 1 batang", "Daun jeruk: 3 lembar", "Asam jawa: 1 sdt", "Garam"],
+   "pasos": "Tumis bumbu halus dengan lengkuas, serai, dan daun jeruk. Tuang santan dan air sedikit, didihkan sambil diaduk. Masukkan ikan dan asam jawa, masak dengan api kecil 20 menit."
+  },
+  {
+   "id": "oseng-tempe-kacang-panjang",
+   "nombre": "Oseng tempe kacang panjang",
+   "tipo": "ambas",
+   "minutos": 25,
+   "ingredientes": ["Tempe: 1 papan", "Kacang panjang: ½ ikat", "Bawang merah: 4 siung", "Bawang putih: 2 siung", "Cabai merah: 2 buah", "Kecap manis: 2 sdm", "Saus tiram: 1 sdm", "Minyak goreng", "Garam"],
+   "pasos": "Potong tempe korek api dan goreng setengah kering. Tumis bawang dan cabai iris, masukkan kacang panjang dan sedikit air. Tambahkan tempe, kecap, saus tiram, dan garam, aduk rata."
+  },
+  {
+   "id": "tahu-goreng-sambal-kecap",
+   "nombre": "Tahu goreng sambal kecap",
+   "tipo": "comida",
+   "minutos": 20,
+   "ingredientes": ["Tahu: 4", "Cabai rawit: 5 buah", "Bawang merah: 3 siung", "Kecap manis: 4 sdm", "Jeruk limau: 1", "Minyak goreng", "Garam"],
+   "pasos": "Potong tahu, beri garam, goreng sampai kecokelatan. Iris cabai dan bawang merah, campur dengan kecap dan perasan jeruk. Sajikan tahu dengan sambal kecap."
+  },
+  {
+   "id": "sambal-goreng-ati-kentang",
+   "nombre": "Sambal goreng ati kentang",
+   "tipo": "cena",
+   "minutos": 60,
+   "ingredientes": ["Hati ayam: 250 g", "Kentang: 2", "Santan: 200 ml", "Cabai merah: 5 buah", "Bawang merah: 5 siung", "Bawang putih: 3 siung", "Lengkuas: 1 ruas", "Daun salam: 2 lembar", "Gula merah: 1 sdm", "Minyak goreng", "Garam"],
+   "pasos": "Rebus ati dan potong dadu. Potong dadu kentang lalu goreng. Tumis bumbu halus dengan lengkuas dan salam, masukkan ati, kentang, santan, gula, dan garam. Masak sampai kuah menyusut."
+  },
+  {
+   "id": "nasi-goreng-seafood",
+   "nombre": "Nasi goreng seafood",
+   "tipo": "ambas",
+   "minutos": 25,
+   "ingredientes": ["Nasi putih: 2 piring", "Udang: 100 g", "Cumi-cumi: 100 g", "Telur ayam: 2 butir", "Bawang putih: 3 siung", "Bawang merah: 3 siung", "Saus tiram: 1 sdm", "Kecap manis: 1 sdm", "Saus sambal: 1 sdm", "Daun bawang: 1 batang", "Minyak goreng", "Garam"],
+   "pasos": "Tumis bawang, masukkan udang dan cumi sampai matang. Orak-arik telur. Masukkan nasi dan semua saus, aduk di api besar. Taburi daun bawang."
+  },
+  {
+   "id": "lontong-sayur-sederhana",
+   "nombre": "Lontong sayur sederhana",
+   "tipo": "comida",
+   "minutos": 25,
+   "ingredientes": ["Lontong: 2", "Labu siam: 1", "Kacang panjang: ½ ikat", "Tahu: 2", "Santan: 400 ml", "Bawang merah: 5 siung", "Bawang putih: 3 siung", "Kunyit: 1 ruas", "Cabai merah: 2 buah", "Lengkuas: 1 ruas", "Daun salam: 1 lembar", "Kerupuk", "Garam"],
+   "pasos": "Tumis bumbu halus dengan lengkuas dan salam. Tuang santan dan 1 gelas air, masukkan labu siam, kacang panjang, dan tahu. Masak sambil diaduk sampai sayur empuk. Sajikan dengan potongan lontong dan kerupuk."
+  },
+  {
+   "id": "ayam-bakar-kecap",
+   "nombre": "Ayam bakar kecap",
+   "tipo": "cena",
+   "minutos": 45,
+   "ingredientes": ["Paha ayam: 4 potong", "Kecap manis: 5 sdm", "Bawang merah: 5 siung", "Bawang putih: 3 siung", "Kemiri: 2 butir", "Ketumbar: 1 sdt", "Jahe: 1 ruas", "Daun salam: 2 lembar", "Gula merah: 1 sdm", "Mentega: 1 sdm", "Garam"],
+   "pasos": "Ungkep ayam dengan bumbu halus, salam, gula merah, kecap, dan 1 gelas air sampai kuah menyusut. Bakar di teflon dengan mentega sambil diolesi sisa bumbu sampai kecokelatan."
+  },
+  {
+   "id": "ayam-suwir-kemangi",
+   "nombre": "Ayam suwir kemangi",
+   "tipo": "cena",
+   "minutos": 35,
+   "ingredientes": ["Dada ayam: 300 g", "Kemangi: 1 ikat", "Cabai merah: 3 buah", "Cabai rawit: 5 buah", "Bawang merah: 5 siung", "Bawang putih: 3 siung", "Daun jeruk: 2 lembar", "Serai: 1 batang", "Gula pasir: ½ sdt", "Minyak goreng", "Garam"],
+   "pasos": "Rebus ayam lalu suwir. Tumis bumbu iris dengan serai dan daun jeruk sampai harum. Masukkan ayam, gula, garam, dan sedikit air, aduk sampai meresap. Matikan api, masukkan kemangi."
+  },
+  {
+   "id": "sup-jagung-telur",
+   "nombre": "Sup jagung telur",
+   "tipo": "comida",
+   "minutos": 25,
+   "ingredientes": ["Jagung manis: 2", "Telur ayam: 1 butir", "Wortel: 1", "Bawang putih: 2 siung", "Tepung maizena: 1 sdm", "Daun bawang: 1 batang", "Kaldu bubuk: 1 sdt", "Garam", "Merica"],
+   "pasos": "Pipil jagung dan serut sebagian. Tumis bawang putih, tuang 4 gelas air dan kaldu. Masukkan jagung dan wortel, masak 10 menit. Kentalkan dengan maizena, tuang telur kocok sambil diaduk. Taburi daun bawang."
+  },
+  {
+   "id": "kare-ayam",
+   "nombre": "Kare ayam",
+   "tipo": "ambas",
+   "minutos": 35,
+   "ingredientes": ["Ayam potong: 500 g", "Kentang: 2", "Wortel: 1", "Santan: 400 ml", "Bumbu kari: 1 bungkus", "Bawang merah: 4 siung", "Bawang putih: 3 siung", "Serai: 1 batang", "Daun jeruk: 2 lembar", "Minyak goreng", "Garam"],
+   "pasos": "Tumis bawang, bumbu kari, serai, dan daun jeruk sampai harum. Masukkan ayam, lalu 1 gelas air. Tambahkan kentang dan wortel, masak sampai empuk. Tuang santan, masak sambil diaduk."
+  },
+  {
+   "id": "tumis-tauge-tahu",
+   "nombre": "Tumis tauge tahu",
+   "tipo": "comida",
+   "minutos": 25,
+   "ingredientes": ["Tauge: 200 g", "Tahu: 2", "Bawang merah: 3 siung", "Bawang putih: 2 siung", "Cabai merah: 1 buah", "Daun bawang: 1 batang", "Saus tiram: 1 sdm", "Minyak goreng", "Garam"],
+   "pasos": "Potong dadu tahu dan goreng sebentar. Tumis bawang dan cabai, masukkan tauge dan tahu. Beri saus tiram dan garam, masak sebentar di api besar."
+  },
+  {
+   "id": "pepes-tahu",
+   "nombre": "Pepes tahu",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Tahu: 4", "Telur ayam: 1 butir", "Bawang merah: 4 siung", "Bawang putih: 2 siung", "Cabai merah: 2 buah", "Kemangi: 1 ikat", "Daun salam: 2 lembar", "Daun pisang", "Garam"],
+   "pasos": "Hancurkan tahu, campur dengan telur, bumbu halus, kemangi, dan garam. Bungkus dengan daun pisang bersama daun salam. Kukus 25 menit, lalu bakar sebentar."
+  },
+  {
+   "id": "ikan-goreng-sambal-matah",
+   "nombre": "Ikan goreng sambal matah",
+   "tipo": "cena",
+   "minutos": 30,
+   "ingredientes": ["Ikan kembung: 2 ekor", "Bawang merah: 8 siung", "Cabai rawit: 8 buah", "Serai: 2 batang", "Daun jeruk: 3 lembar", "Terasi: ½ sdt", "Jeruk limau: 2", "Minyak kelapa: 3 sdm", "Kunyit: 1 ruas", "Bawang putih: 2 siung", "Garam"],
+   "pasos": "Lumuri ikan dengan kunyit, bawang putih halus, dan garam, lalu goreng. Iris tipis bawang merah, cabai, serai, dan daun jeruk, campur dengan terasi bakar, jeruk limau, garam, dan minyak kelapa panas. Siram sambal ke ikan."
+  },
+  {
+   "id": "nasi-kuning",
+   "nombre": "Nasi kuning",
+   "tipo": "comida",
+   "minutos": 45,
+   "ingredientes": ["Beras: 250 g", "Santan: 400 ml", "Kunyit: 2 ruas", "Serai: 1 batang", "Daun salam: 2 lembar", "Daun jeruk: 2 lembar", "Telur ayam: 2 butir", "Tempe: ½ papan", "Timun: 1", "Bawang goreng", "Garam"],
+   "pasos": "Masak beras dengan santan, air perasan kunyit, serai, salam, daun jeruk, dan garam. Sajikan dengan telur dadar iris, tempe orek atau goreng, timun, dan bawang goreng."
+  },
+  {
+   "id": "mie-ayam",
+   "nombre": "Mie ayam",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Mi telur: 200 g", "Dada ayam: 200 g", "Sawi hijau: 1 ikat", "Bawang putih: 3 siung", "Jahe: 1 ruas", "Kecap manis: 3 sdm", "Kecap asin: 1 sdm", "Minyak wijen: 1 sdt", "Daun bawang: 1 batang", "Kaldu bubuk: 1 sdt", "Minyak goreng", "Garam"],
+   "pasos": "Potong dadu ayam, masak dengan bawang putih, jahe, kecap, dan sedikit air sampai mengental. Rebus mi dan sawi. Campur mi dengan minyak wijen dan kecap asin di mangkuk, beri ayam di atasnya. Sajikan dengan kuah kaldu dan daun bawang."
+  },
+  {
+   "id": "kwetiau-goreng",
+   "nombre": "Kwetiau goreng",
+   "tipo": "ambas",
+   "minutos": 20,
+   "ingredientes": ["Kwetiau: 300 g", "Telur ayam: 1 butir", "Udang: 100 g", "Sawi hijau: 1 ikat", "Tauge: 50 g", "Bawang putih: 3 siung", "Kecap manis: 2 sdm", "Kecap asin: 1 sdm", "Saus tiram: 1 sdm", "Minyak goreng", "Merica"],
+   "pasos": "Tumis bawang putih, masukkan udang dan telur. Tambahkan kwetiau, sawi, dan semua saus, aduk di api besar. Masukkan tauge, aduk sebentar."
+  },
+  {
+   "id": "sapo-tahu",
+   "nombre": "Sapo tahu",
+   "tipo": "cena",
+   "minutos": 30,
+   "ingredientes": ["Tahu sutra: 2", "Dada ayam: 150 g", "Sawi putih: ¼", "Wortel: 1", "Jamur tiram: 100 g", "Bawang putih: 3 siung", "Jahe: 1 ruas", "Saus tiram: 2 sdm", "Tepung maizena: 1 sdm", "Minyak goreng", "Garam"],
+   "pasos": "Goreng potongan tahu sutra. Tumis bawang putih dan jahe, masukkan ayam, lalu sayuran dan jamur. Tuang 1 gelas air dan saus tiram, masukkan tahu. Kentalkan dengan maizena."
+  },
+  {
+   "id": "cah-sawi-putih",
+   "nombre": "Cah sawi putih",
+   "tipo": "comida",
+   "minutos": 15,
+   "ingredientes": ["Sawi putih: ½", "Bawang putih: 3 siung", "Saus tiram: 1 sdm", "Tepung maizena: 1 sdt", "Minyak goreng", "Garam"],
+   "pasos": "Tumis bawang putih sampai harum. Masukkan sawi, saus tiram, garam, dan sedikit air. Kentalkan dengan sedikit maizena."
+  },
+  {
+   "id": "perkedel-jagung",
+   "nombre": "Perkedel jagung",
+   "tipo": "comida",
+   "minutos": 25,
+   "ingredientes": ["Jagung manis: 2", "Tepung terigu: 4 sdm", "Telur ayam: 1 butir", "Daun bawang: 1 batang", "Seledri: 1 batang", "Bawang putih: 2 siung", "Ketumbar: ½ sdt", "Minyak goreng", "Garam"],
+   "pasos": "Pipil jagung dan tumbuk kasar sebagian. Campur dengan tepung, telur, sayuran iris, bumbu halus, dan garam. Goreng sesendok demi sesendok sampai keemasan."
+  },
+  {
+   "id": "tumis-jamur-tiram",
+   "nombre": "Tumis jamur tiram",
+   "tipo": "ambas",
+   "minutos": 20,
+   "ingredientes": ["Jamur tiram: 250 g", "Bawang merah: 3 siung", "Bawang putih: 2 siung", "Cabai merah: 2 buah", "Daun bawang: 1 batang", "Saus tiram: 1 sdm", "Minyak goreng", "Garam"],
+   "pasos": "Suwir jamur dan peras airnya. Tumis bawang dan cabai, masukkan jamur dan saus tiram. Masak sampai layu, taburi daun bawang."
+  },
+  {
+   "id": "sup-ikan",
+   "nombre": "Sup ikan",
+   "tipo": "cena",
+   "minutos": 35,
+   "ingredientes": ["Ikan kakap: 400 g", "Tomat: 2", "Bawang merah: 4 siung", "Bawang putih: 2 siung", "Jahe: 1 ruas", "Serai: 1 batang", "Daun jeruk: 2 lembar", "Cabai rawit: 5 buah", "Kemangi: 1 ikat", "Jeruk nipis: 1", "Garam"],
+   "pasos": "Didihkan 4 gelas air dengan bawang iris, jahe, serai, dan daun jeruk. Masukkan ikan, masak 10 menit. Tambahkan tomat, cabai, garam, dan perasan jeruk. Masukkan kemangi sebelum diangkat."
+  },
+  {
+   "id": "ayam-woku",
+   "nombre": "Ayam woku",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Ayam potong: 500 g", "Bawang merah: 6 siung", "Bawang putih: 3 siung", "Cabai merah: 4 buah", "Kunyit: 1 ruas", "Jahe: 1 ruas", "Kemiri: 3 butir", "Serai: 1 batang", "Daun jeruk: 3 lembar", "Kemangi: 1 ikat", "Tomat: 1", "Daun bawang: 1 batang", "Minyak goreng", "Garam"],
+   "pasos": "Tumis bumbu halus dengan serai dan daun jeruk. Masukkan ayam dan 1 gelas air, masak sampai empuk. Tambahkan tomat, daun bawang, dan kemangi, masak sebentar."
+  },
+  {
+   "id": "nasi-tim-ayam",
+   "nombre": "Nasi tim ayam",
+   "tipo": "comida",
+   "minutos": 35,
+   "ingredientes": ["Beras: 200 g", "Dada ayam: 200 g", "Jamur tiram: 100 g", "Bawang putih: 3 siung", "Jahe: 1 ruas", "Kecap asin: 1 sdm", "Kecap manis: 1 sdm", "Minyak wijen: 1 sdt", "Kaldu bubuk: 1 sdt", "Daun bawang: 1 batang", "Garam"],
+   "pasos": "Tumis bawang putih dan jahe, masukkan ayam dan jamur, beri kecap dan minyak wijen. Taruh di dasar mangkuk, isi dengan beras, tuang kaldu, dan kukus 40 menit. Balik ke piring dan sajikan dengan kuah kaldu."
+  },
+  {
+   "id": "sambal-goreng-udang",
+   "nombre": "Sambal goreng udang",
+   "tipo": "cena",
+   "minutos": 30,
+   "ingredientes": ["Udang: 300 g", "Santan: 200 ml", "Cabai merah: 5 buah", "Bawang merah: 5 siung", "Bawang putih: 3 siung", "Lengkuas: 1 ruas", "Daun salam: 2 lembar", "Petai: 1 papan", "Gula merah: 1 sdt", "Minyak goreng", "Garam"],
+   "pasos": "Tumis bumbu halus dengan lengkuas dan salam. Masukkan udang dan petai, aduk sampai udang berubah warna. Tuang santan, beri gula dan garam, masak sampai kuah mengental."
+  },
+  {
+   "id": "daging-lada-hitam",
+   "nombre": "Daging lada hitam",
+   "tipo": "cena",
+   "minutos": 30,
+   "ingredientes": ["Daging sapi: 300 g", "Bawang bombay: 1", "Paprika: 1", "Bawang putih: 3 siung", "Merica hitam: 1 sdt", "Saus tiram: 2 sdm", "Kecap manis: 1 sdm", "Kecap inggris: 1 sdm", "Tepung maizena: 1 sdt", "Minyak goreng", "Garam"],
+   "pasos": "Iris tipis daging, balur sedikit maizena dan kecap. Tumis bawang putih dan bawang bombay, masukkan daging di api besar. Tambahkan paprika, merica tumbuk, dan semua saus, masak sebentar."
+  },
+  {
+   "id": "empal-gepuk",
+   "nombre": "Empal gepuk",
+   "tipo": "cena",
+   "minutos": 60,
+   "ingredientes": ["Daging sapi: 400 g", "Bawang merah: 5 siung", "Bawang putih: 3 siung", "Ketumbar: 1 sdt", "Lengkuas: 2 ruas", "Daun salam: 2 lembar", "Gula merah: 2 sdm", "Asam jawa: 1 sdt", "Minyak goreng", "Garam"],
+   "pasos": "Rebus daging utuh sampai empuk, potong tebal dan pukul-pukul sampai pipih. Ungkep dengan bumbu halus, lengkuas, salam, gula merah, asam, dan sedikit kaldu sampai kering. Goreng sebentar sampai kecokelatan."
+  },
+  {
+   "id": "terong-balado",
+   "nombre": "Terong balado",
+   "tipo": "ambas",
+   "minutos": 25,
+   "ingredientes": ["Terong: 2", "Cabai merah: 6 buah", "Bawang merah: 5 siung", "Bawang putih: 2 siung", "Tomat: 1", "Gula pasir: 1 sdt", "Minyak goreng", "Garam"],
+   "pasos": "Potong terong dan goreng sampai layu. Haluskan kasar cabai, bawang, dan tomat, tumis sampai matang. Beri gula dan garam, masukkan terong dan aduk rata."
+  },
+  {
+   "id": "sayur-labu-santan",
+   "nombre": "Sayur labu santan",
+   "tipo": "comida",
+   "minutos": 35,
+   "ingredientes": ["Labu siam: 2", "Udang: 100 g", "Santan: 400 ml", "Bawang merah: 4 siung", "Bawang putih: 2 siung", "Cabai merah: 2 buah", "Lengkuas: 1 ruas", "Daun salam: 1 lembar", "Gula merah: 1 sdt", "Garam"],
+   "pasos": "Tumis bawang iris, cabai, lengkuas, dan salam. Masukkan udang, lalu labu siam yang diiris korek api dan sedikit air. Tuang santan, beri gula dan garam, masak sambil diaduk sampai labu empuk."
+  },
+  {
+   "id": "ayam-goreng-lengkuas",
+   "nombre": "Ayam goreng lengkuas",
+   "tipo": "cena",
+   "minutos": 50,
+   "ingredientes": ["Ayam potong: 500 g", "Lengkuas: 150 g", "Bawang merah: 5 siung", "Bawang putih: 4 siung", "Kunyit: 1 ruas", "Ketumbar: 1 sdt", "Serai: 1 batang", "Daun salam: 2 lembar", "Minyak goreng", "Garam"],
+   "pasos": "Parut lengkuas, haluskan bumbu. Ungkep ayam dengan lengkuas, bumbu, serai, salam, garam, dan 2 gelas air sampai kering. Goreng ayam, lalu goreng sisa parutan lengkuas sampai kering dan taburkan di atas ayam."
+  },
+  {
+   "id": "gado-gado-siram-tempe",
+   "nombre": "Gado-gado siram tempe",
+   "tipo": "comida",
+   "minutos": 30,
+   "ingredientes": ["Tempe: 1 papan", "Bayam: 1 ikat", "Kol: ¼", "Tauge: 100 g", "Timun: 1", "Selai kacang: 3 sdm", "Kecap manis: 2 sdm", "Cabai rawit: 2 buah", "Bawang putih: 1 siung", "Jeruk limau: 1", "Kerupuk", "Minyak goreng", "Garam"],
+   "pasos": "Goreng tempe. Rebus sayuran. Campur selai kacang dengan kecap, cabai dan bawang putih halus, air panas, garam, dan perasan jeruk. Siram ke tempe dan sayuran, beri kerupuk."
+  },
+  {
+   "id": "ikan-teri-balado",
+   "nombre": "Ikan teri balado",
+   "tipo": "ambas",
+   "minutos": 30,
+   "ingredientes": ["Ikan teri: 100 g", "Kacang tanah: 50 g", "Cabai merah: 5 buah", "Bawang merah: 5 siung", "Bawang putih: 2 siung", "Daun jeruk: 2 lembar", "Gula pasir: 1 sdt", "Minyak goreng", "Garam"],
+   "pasos": "Goreng teri dan kacang tanah sampai renyah. Tumis cabai dan bawang halus dengan daun jeruk sampai matang. Beri gula dan garam, masukkan teri dan kacang, aduk rata."
+  }
+ ]
+}

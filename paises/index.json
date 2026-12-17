@@ -26,6 +26,16 @@
       "id": "en-US",
       "nombre": "United States",
       "idioma": "English (United States)"
+    },
+    {
+      "id": "tr-TR",
+      "nombre": "Türkiye",
+      "idioma": "Türkçe"
+    },
+    {
+      "id": "id-ID",
+      "nombre": "Indonesia",
+      "idioma": "Bahasa Indonesia"
     }
   ]
 }

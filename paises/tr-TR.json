@@ -1,0 +1,1749 @@
+{
+ "formato": 1,
+ "version": 1,
+ "id": "tr-TR",
+ "pais": "TR",
+ "idioma": "tr-TR",
+ "nombre": "Türkiye",
+ "raciones_base": 2,
+ "aviso": "Alerjen ve beslenme bilgileri malzemelere göre hazırlanmış bir rehberdir. Her ürünün etiketini mutlaka kontrol edin.",
+ "textos": {
+  "tab_menu": "Menü",
+  "tab_compra": "Alışveriş",
+  "tab_recetas": "Tarifler",
+  "sync_aria": "Ayarlar, eşitleme ve tarif kitabı",
+  "sync_local": "Yalnızca bu telefonda",
+  "sync_busy": "Eşitleniyor…",
+  "sync_ok": "Eşitlendi {h}",
+  "sync_perm": "İzin yok: dosyayı yeniden seçin",
+  "sync_nofile": "Drive dosyası yok",
+  "sync_err": "Eşitlenemedi",
+  "sync_connecting": "Drive'a bağlanılıyor…",
+  "personas": "Kişi",
+  "menos_personas": "Daha az kişi",
+  "mas_personas": "Daha fazla kişi",
+  "rellenar": "Boşlukları doldur",
+  "vaciar_semana": "Haftayı temizle",
+  "pasar_menu": "Menüyü alışveriş listesine ekle",
+  "dias": ["Pazartesi", "Salı", "Çarşamba", "Perşembe", "Cuma", "Cumartesi", "Pazar"],
+  "min": "{n} dk",
+  "otra_receta": "Başka tarif",
+  "elegir_receta": "+ Tarif seç",
+  "cambiar_receta": "Tarifi değiştir",
+  "elige_receta": "Bir tarif seçin",
+  "para_comida": "Öğle yemeği için",
+  "para_cena": "Akşam yemeği için",
+  "personas_n_1": "{n} kişi",
+  "personas_n_n": "{n} kişi",
+  "lista1": "Ana liste",
+  "lista2": "Diğer liste",
+  "renombrar": "Yeniden adlandır",
+  "nombre_lista2": "İkinci listenin adı",
+  "anadir_ph": "Ürün ekle (ör. Süt, 1 l)",
+  "dictar_aria": "Ürünleri sesle söyle",
+  "anadir": "Ekle",
+  "pista_lista": "Almak için ürüne dokunun · miktarı, simgeyi veya listeyi değiştirmek için basılı tutun",
+  "compartir_lista": "Listeyi paylaş",
+  "historial": "Geçmiş",
+  "borrar_comprados": "Alınanları sil",
+  "vaciar_lista": "Listeyi temizle",
+  "todo_comprado": "Hepsi alındı!",
+  "lista_vacia": "Liste boş. Yukarıdan ürün ekleyin ya da haftalık menüyü listeye gönderin.",
+  "lista2_vacia": "Bu liste ana listeden ayrı alışverişler içindir (başka bir mağaza, bir iş…). Yukarıdan ürün ekleyin.",
+  "comprado_reciente": "Son alınanlar",
+  "catalogo_n": "Katalog ({n})",
+  "catalogo": "Katalog",
+  "catalogo_ayuda": "“{l}” listesine eklemek veya çıkarmak için dokunun",
+  "buscar_catalogo_ph": "Tüm katalogda ara",
+  "no_en_catalogo": "Katalogda yok.",
+  "anadir_x": "“{x}” ürününü listeye ekle",
+  "hecho": "Tamam",
+  "sugerencias": "Belki lazım olur",
+  "sugerencia_linea": "{f} alıyorsunuz · son kez {h}",
+  "ahora_no": "Şimdi değil",
+  "ver_sugerencias": "{n} öneriyi gör",
+  "historial_titulo": "Alışveriş geçmişi",
+  "historial_ayuda": "Bir ürünü iki kez aldıktan sonra uygulama ne sıklıkla aldığınızı hesaplar ve zamanı gelince hatırlatır.",
+  "historial_vacio": "Henüz alışveriş yok. Listeden ürünleri işaretledikçe kaydedilir.",
+  "toca": "Zamanı geldi",
+  "compras_1": "{n} alışveriş",
+  "compras_n": "{n} alışveriş",
+  "ultima": "son {h}",
+  "olvidar": "Unut",
+  "lo_compras": "{f} alıyorsunuz",
+  "freq_diario": "her gün",
+  "freq_dias": "yaklaşık {n} günde bir",
+  "freq_semanas": "yaklaşık {n} haftada bir",
+  "freq_meses": "yaklaşık {n} ayda bir",
+  "hace_hoy": "bugün",
+  "hace_ayer": "dün",
+  "hace_dias": "{n} gün önce",
+  "cantidad": "Miktar",
+  "cantidad_ph": "Ör. 1 kg, 2 paket, 3",
+  "guardar_cantidad": "Miktarı kaydet",
+  "pasar_a": "“{l}” listesine taşı",
+  "cambiar_icono": "Simgeyi veya reyonu değiştir",
+  "quitar_lista": "Listeden çıkar",
+  "ingredientes": "Malzemeler",
+  "buscar_receta_ph": "Tarif veya malzeme ara",
+  "buscar_voz": "Sesle ara",
+  "buscar_ph": "Ara…",
+  "f_todas": "Tümü",
+  "f_comida": "Öğle",
+  "f_cena": "Akşam",
+  "f_rapidas": "Hızlı (≤ 20 dk)",
+  "f_mias": "Benim ve düzenlenenler",
+  "tipo_C": "Öğle",
+  "tipo_N": "Akşam",
+  "tipo_A": "Öğle veya akşam",
+  "nueva_receta": "+ Yeni tarif",
+  "n_de_recetas": "{n} / {t}",
+  "cantidades_para_1": "{n} kişilik miktarlar",
+  "cantidades_para_n": "{n} kişilik miktarlar",
+  "anadir_lista": "Listeye ekle",
+  "editar": "Düzenle",
+  "eliminar": "Sil",
+  "restaurar": "Orijinale döndür",
+  "ocultar": "Gizle",
+  "sin_recetas": "Uygun tarif yok.",
+  "mia": "Benim",
+  "editada": "Düzenlendi",
+  "dieta": "Beslenme",
+  "solo_recetas": "Yalnızca tarifler:",
+  "cambiar": "Değiştir",
+  "alergenos": "Alerjenler",
+  "sin_alergenos": "Başlıca alerjenlerden hiçbiri yok",
+  "aviso_alergenos": "Malzemelere göre hazırlanmış bir rehberdir; etiketleri mutlaka kontrol edin.",
+  "buscar_ingrediente_ph": "Malzeme ara",
+  "nuevo_ingrediente": "+ Yeni malzeme",
+  "ingredientes_n_1": "{n} malzeme",
+  "ingredientes_n_n": "{n} malzeme",
+  "propio": "Kendi",
+  "sin_resultados": "Sonuç yok.",
+  "nuevo_ingrediente_t": "Yeni malzeme",
+  "nuevo_ingrediente_ayuda": "Uygulamada kaydedilir; listede ve kendi tariflerinizde kullanabilirsiniz.",
+  "nombre": "Ad",
+  "nombre_ing_ph": "Ör. Tofu",
+  "icono": "Simge",
+  "icono_ph": "Bir emoji yazın veya yapıştırın",
+  "seccion": "Market reyonu",
+  "guardar": "Kaydet",
+  "cancelar": "İptal",
+  "cerrar": "Kapat",
+  "quitar": "Kaldır",
+  "volver_icono": "Orijinal simgeye dön",
+  "eliminar_ingrediente": "Malzemeyi sil",
+  "escribe_nombre": "Adını yazın",
+  "guardado_x": "“{x}” kaydedildi",
+  "ingrediente_actualizado": "Malzeme güncellendi",
+  "editar_receta": "Tarifi düzenle",
+  "nueva_receta_t": "Yeni tarif",
+  "editar_base_ayuda": "Sizin sürümünüz kaydedilecek ve bu uygulamada orijinal tarifin yerini alacak.",
+  "para": "Kişi",
+  "minutos": "Dakika",
+  "raciones": "Porsiyon",
+  "cantidades_raciones": "(bu porsiyonlar için miktarlar)",
+  "ingrediente": "Malzeme",
+  "cantidad_corta_ph": "500 g",
+  "quitar_ingrediente": "Malzemeyi kaldır",
+  "mas_ingrediente": "+ Malzeme",
+  "preparacion": "Hazırlanışı",
+  "guardar_receta": "Tarifi kaydet",
+  "pon_nombre": "Tarife bir ad verin",
+  "receta_existe": "Bu adda bir tarif zaten var",
+  "anade_ingrediente": "En az bir malzeme ekleyin",
+  "receta_guardada": "Tarif kaydedildi",
+  "receta_eliminada": "Tarif silindi",
+  "receta_restaurada": "Orijinal tarif geri yüklendi",
+  "receta_oculta": "Tarif gizlendi",
+  "ajustes": "Ayarlar",
+  "sync_solo_android": "Google Drive eşitlemesi Android uygulamasında çalışır. Burada verileriniz yalnızca bu tarayıcıda saklanır.",
+  "sync_archivo": "Verileriniz {f} dosyasında saklanıyor.",
+  "sincronizar_ahora": "Şimdi eşitle",
+  "usar_otro_archivo": "Başka dosya kullan",
+  "dejar_sync": "Eşitlemeyi durdur",
+  "sync_intro": "Şu anda verileriniz yalnızca bu telefonda. Başka cihazlarda kullanmak veya paylaşmak için Google Drive'ınızdaki bir dosyaya kaydedin.",
+  "crear_archivo": "Drive'da dosya oluştur",
+  "abrir_archivo": "Mevcut dosyayı aç",
+  "sync_selector_ayuda": "Seçicide yan menüden “Drive”ı ve kaydetmek istediğiniz klasörü seçin.",
+  "compartir_titulo": "Başka biriyle paylaşın",
+  "compartir_pasos": ["Google Drive'da bir klasör oluşturun (örneğin “Cook”) ve o kişiyle düzenleyici olarak paylaşın.", "Dosyayı uygulamadan o klasörün içinde oluşturun.", "Diğer kişi klasörü kendi Drive'ına ekler (Düzenle › Drive'a kısayol ekle) ve kendi uygulamasında “Mevcut dosyayı aç”a dokunur."],
+  "pais_recetario": "Ülke ve tarif kitabı",
+  "recetas_n_1": "{n} tarif",
+  "recetas_n_n": "{n} tarif",
+  "version_x": "sürüm {v}",
+  "tuyas_n_1": "{n} sizin veya düzenlenmiş",
+  "tuyas_n_n": "{n} sizin veya düzenlenmiş",
+  "buscar_actualizacion": "Güncellemeleri denetle",
+  "exportar": "Tariflerimi dışa aktar (JSON)",
+  "mostrar_ocultas": "{n} gizli tarifi göster",
+  "actualizado": "Tarif kitabı güncellendi",
+  "al_dia": "En son sürüme sahipsiniz",
+  "sin_conexion": "Bağlantı yok: kayıtlı sürüm kullanılıyor",
+  "sin_direccion": "Güncelleme adresi ayarlanmamış",
+  "actualiza_app": "Uygulama güncellemesi gerektiren yeni bir tarif kitabı var",
+  "archivo_error": "İndirilen dosyada hata var; kayıtlı sürüm korunuyor",
+  "voz_prompt_lista": "Ürünleri söyleyin, örneğin: süt, ekmek ve iki kilo patates",
+  "voz_prompt_buscar": "Ne arıyorsunuz?",
+  "voz_nada": "Hiç ürün anlaşılmadı",
+  "anadido_x": "Eklendi: {x}",
+  "voz_no": "Bu telefonda ses tanıma yok",
+  "voz_permiso": "Mikrofonu kullanma izni yok",
+  "huecos_1": "{n} boşluk dolduruldu",
+  "huecos_n": "{n} boşluk dolduruldu",
+  "semana_completa": "Hafta zaten dolu",
+  "primero_recetas": "Önce hafta için tarif seçin",
+  "productos_menu_1": "Menüden {n} ürün ana listede",
+  "productos_menu_n": "Menüden {n} ürün ana listede",
+  "ingredientes_sumados_1": "Ana listeye {n} malzeme eklendi",
+  "ingredientes_sumados_n": "Ana listeye {n} malzeme eklendi",
+  "seguro": "Emin misiniz? Tekrar dokunun",
+  "pasado_a": "“{l}” listesine taşındı",
+  "anadido_a": "{x}, “{l}” listesine eklendi",
+  "ya_en_lista": "Zaten listede",
+  "sumado_a": "{x} ürününe eklendi: {q}",
+  "nada_pendiente": "Alınacak bir şey kalmadı",
+  "lista_copiada": "Liste kopyalandı",
+  "no_compartir": "Paylaşılamadı",
+  "no_copiar": "Kopyalanamadı",
+  "recetas_copiadas": "Tarifler kopyalandı: tarif kitabı dosyasına yapıştırın",
+  "sin_permiso_archivo": "Android bu dosya için izin vermedi",
+  "no_abrir_archivo": "Dosya açılamadı",
+  "datos_unidos": "Veriler {f} ile birleştirildi",
+  "nuestras_apps": "Uygulamalarımız",
+  "nuestras_apps_sub": "Aynı özenle yapılmış diğer uygulamalar, Google Play'de",
+  "compartir_app": "Cook'u paylaş",
+  "compartir_app_sub": "Arkadaşlarınıza ve ailenize önerin",
+  "compartir_app_msg": "Haftanın yemeklerini planlamak ve alışveriş listesi yapmak için Cook kullanıyorum: hesap yok, reklam yok ve internetsiz çalışıyor. {url}",
+  "enlace_copiado": "Bağlantı kopyalandı",
+  "no_play": "Google Play açılamadı.",
+  "ver_apps": "Uygulamalarımızı gör",
+  "promo_luego": "Şimdi değil",
+  "promo_nunca": "Bir daha gösterme",
+  "promo_ayuda_ajustes": "Ayarlar'ı açın (sağ üstteki düğme): “Uygulamalarımız” bölümünde tüm uygulamalarımızı bulabilir, “Cook'u paylaş” ile arkadaşlarınıza ve ailenize önerebilirsiniz.",
+  "promo_ayuda_ajustes_compartir": "Ayarlar'ı açın (sağ üstteki düğme): “Cook'u paylaş” ile arkadaşlarınıza ve ailenize önerebilirsiniz.",
+  "f_favoritas": "★ Favoriler",
+  "fav_marcar": "Favorilere ekle",
+  "fav_quitar": "Favorilerden çıkar",
+  "fav_marcada": "Favorilere eklendi",
+  "fav_quitada": "Favorilerden çıkarıldı",
+  "sin_favoritas": "Henüz favori yok. İşaretlemek için bir tarifin yanındaki ☆'ye dokunun.",
+  "anadir_menu": "Menüye ekle",
+  "elige_dia": "bir gün ve öğle veya akşam seçin",
+  "libre": "Boş",
+  "aqui": "Zaten burada",
+  "anadida_menu": "Menüye eklendi: {d} · {m}",
+  "act_lista": "Cook'un yeni sürümü indirildi.",
+  "act_reiniciar": "Yeniden başlat"
+ },
+ "unidades": {
+  "por_defecto": "adet",
+  "quitar_plural": "",
+  "sufijo_plural": "",
+  "invariables": ["g", "ml", "su bardağı", "yemek kaşığı", "tatlı kaşığı", "çay kaşığı", "diş", "demet", "paket", "dilim", "tutam", "kutu", "şişe"],
+  "fracciones": ["su bardağı", "yemek kaşığı", "tatlı kaşığı", "çay kaşığı"],
+  "plurales": {},
+  "mostrar": {
+   "g": "g",
+   "ml": "ml",
+   "kg": "kg",
+   "l": "l",
+   "su bardağı": "su bardağı",
+   "yemek kaşığı": "yemek kaşığı",
+   "tatlı kaşığı": "tatlı kaşığı",
+   "çay kaşığı": "çay kaşığı",
+   "diş": "diş",
+   "demet": "demet",
+   "paket": "paket",
+   "dilim": "dilim",
+   "tutam": "tutam",
+   "kutu": "kutu",
+   "şişe": "şişe"
+  },
+  "alias": {
+   "kg": ["g", 1000],
+   "kilo": ["g", 1000],
+   "kilogram": ["g", 1000],
+   "g": ["g", 1],
+   "gr": ["g", 1],
+   "gram": ["g", 1],
+   "l": ["ml", 1000],
+   "lt": ["ml", 1000],
+   "litre": ["ml", 1000],
+   "ml": ["ml", 1],
+   "adet": ["adet", 1],
+   "tane": ["adet", 1],
+   "ad": ["adet", 1],
+   "düzine": ["adet", 12],
+   "su bardağı": ["su bardağı", 1],
+   "su bardak": ["su bardağı", 1],
+   "sb": ["su bardağı", 1],
+   "bardak": ["su bardağı", 1],
+   "yemek kaşığı": ["yemek kaşığı", 1],
+   "yk": ["yemek kaşığı", 1],
+   "tatlı kaşığı": ["tatlı kaşığı", 1],
+   "tk": ["tatlı kaşığı", 1],
+   "çay kaşığı": ["çay kaşığı", 1],
+   "çk": ["çay kaşığı", 1],
+   "diş": ["diş", 1],
+   "demet": ["demet", 1],
+   "paket": ["paket", 1],
+   "dilim": ["dilim", 1],
+   "tutam": ["tutam", 1],
+   "kutu": ["kutu", 1],
+   "şişe": ["şişe", 1]
+  }
+ },
+ "voz": {
+  "idioma": "tr-TR",
+  "separadores": ["ve", "bir de"],
+  "de": [],
+  "quitar_inicio": ["biraz", "bir miktar"],
+  "numeros": {
+   "bir": 1,
+   "iki": 2,
+   "üç": 3,
+   "dört": 4,
+   "beş": 5,
+   "altı": 6,
+   "yedi": 7,
+   "sekiz": 8,
+   "dokuz": 9,
+   "on": 10,
+   "on iki": 12,
+   "on beş": 15,
+   "yirmi": 20,
+   "yarım": 0.5
+  },
+  "unidades": {
+   "kilo": "kg",
+   "kilogram": "kg",
+   "gram": "g",
+   "litre": "l",
+   "paket": "paket",
+   "şişe": "şişe",
+   "kutu": "kutu",
+   "demet": "demet",
+   "adet": "adet",
+   "tane": "adet",
+   "düzine": ["adet", 12],
+   "yarım kilo": ["g", 500],
+   "poşet": "poşet",
+   "kavanoz": "kavanoz"
+  }
+ },
+ "alergenos": {
+  "gluten": {
+   "nombre": "Gluten",
+   "incluye": ["=un", "unu", "ekmek", "bulgur", "irmik", "rmik", "makarna", "spagetti", "şehriye", "erişte", "yufka", "pide", "lavaş", "simit", "poğaça", "bazlama", "galeta", "kırıntı", "kuskus", "tarhana", "mantı", "börek", "bisküvi", "=kek", "kurabiye", "yulaf", "arpa", "kraker", "gözleme", "mısır gevreği"],
+   "excluye": ["mısır unu", "pirinç unu", "nişasta", "glutensiz"]
+  },
+  "crustaceos": {
+   "nombre": "Kabuklular",
+   "incluye": ["karides", "ıstakoz", "yengeç", "kerevit"]
+  },
+  "huevo": {
+   "nombre": "Yumurta",
+   "incluye": ["yumurta", "mayonez"]
+  },
+  "pescado": {
+   "nombre": "Balık",
+   "incluye": ["hamsi", "levrek", "çipura", "somon", "palamut", "mezgit", "ton balığı", "balık", "sardalya", "uskumru", "lüfer", "alabalık", "istavrit"]
+  },
+  "cacahuete": {
+   "nombre": "Yer fıstığı",
+   "incluye": ["yer fıstığı", "fıstık ezmesi"]
+  },
+  "soja": {
+   "nombre": "Soya",
+   "incluye": ["soya", "tofu"]
+  },
+  "lacteos": {
+   "nombre": "Süt",
+   "incluye": ["süt", "yoğurt", "ayran", "peynir", "kaşar", "tereyağ", "kaymak", "krema", "labne", "=lor", "lor peyniri", "beğendi", "puding", "=kek", "bisküvi"],
+   "excluye": ["hindistan cevizi sütü", "badem sütü", "yulaf sütü", "laktozsuz", "fındık kreması"]
+  },
+  "frutos_cascara": {
+   "nombre": "Sert kabuklu meyveler",
+   "incluye": ["ceviz", "fındık", "badem", "antep fıstığı", "çam fıstığı", "kaju", "kuruyemiş"],
+   "excluye": ["hindistan cevizi"]
+  },
+  "apio": {
+   "nombre": "Kereviz",
+   "incluye": ["kereviz", "et suyu", "tavuk suyu", "hazır çorba"]
+  },
+  "mostaza": {
+   "nombre": "Hardal",
+   "incluye": ["hardal"]
+  },
+  "sesamo": {
+   "nombre": "Susam",
+   "incluye": ["susam", "tahin", "simit"]
+  },
+  "sulfitos": {
+   "nombre": "Sülfitler",
+   "incluye": ["şarap", "sirke", "kuru kayısı", "kuru üzüm"]
+  },
+  "altramuces": {
+   "nombre": "Acı bakla",
+   "incluye": ["acı bakla", "termiye"]
+  },
+  "moluscos": {
+   "nombre": "Yumuşakçalar",
+   "incluye": ["midye", "kalamar", "ahtapot", "stiridye", "sübye", "salyangoz"]
+  }
+ },
+ "reglas_dieta": {
+  "cerdo": ["domuz", "jambon", "bacon", "salam"],
+  "carne": ["=et", "kıyma", "tavuk", "=hindi", "hindi füme", "kuzu", "dana", "=köfte", "sucuk", "pastırma", "sosis", "ciğer", "kuşbaşı", "biftek", "pirzola", "incik", "baget", "kanat", "=but", "tavuk suyu", "et suyu", "jelatin", "kavurma"],
+  "pescado_alergenos": ["pescado", "crustaceos", "moluscos"],
+  "animal_alergenos": ["huevo", "lacteos"],
+  "animal": ["=bal", "jelatin"],
+  "sin_gluten": ["gluten"],
+  "sin_lactosa": ["lacteos"]
+ },
+ "dietas": {
+  "vegetariana": "Vejetaryen",
+  "vegana": "Vegan",
+  "sin_gluten": "Glutensiz",
+  "sin_lactosa": "Laktozsuz"
+ },
+ "promo": {
+  "desarrollador": "JUAN OROZCO GONZALEZ",
+  "tienda": "https://play.google.com/store/apps/details?id=es.juanorozco.cook",
+  "solo_android_apps": true,
+  "mensajes": [
+   {
+    "id": "gracias-1",
+    "primer_inicio": 5,
+    "cada": 5,
+    "max": 3,
+    "acciones": ["apps", "compartir"],
+    "ayuda_ajustes": true,
+    "titulo": "Cook'u kullandığınız için teşekkürler!",
+    "texto": "Cook'u yükleyip kullandığınız için teşekkür ederiz. Haftalık yemeklerinizi ve alışverişinizi planlamanıza yardımcı olmasını umuyoruz."
+   }
+  ]
+ },
+ "secciones": [
+  {
+   "id": "fruta",
+   "nombre": "Meyve ve sebze",
+   "claves": ["domates", "soğan", "sarımsak", "biber", "salatalık", "kabak", "patlıcan", "havuç", "spanak", "ıspanak", "pırasa", "lahana", "karnabahar", "brokoli", "fasulye", "bezelye", "bamya", "kereviz", "marul", "roka", "maydanoz", "dereotu", "nane", "limon", "mantar", "elma", "armut", "portakal", "mandalina", "muz", "üzüm", "çilek", "kiraz", "şeftali", "kayısı", "karpuz", "kavun", "nar", "incir", "ayva", "patates", "enginar", "semizotu", "turp", "meyve", "sebze"]
+  },
+  {
+   "id": "pan",
+   "nombre": "Fırın",
+   "claves": ["ekmek", "pide", "lavaş", "yufka", "simit", "poğaça", "bazlama", "galeta", "kırıntı"]
+  },
+  {
+   "id": "carne",
+   "nombre": "Et ve tavuk",
+   "claves": ["=et", "kıyma", "kuşbaşı", "biftek", "pirzola", "incik", "tavuk", "hindi", "sucuk", "pastırma", "sosis", "=köfte", "ciğer", "kuzu", "dana", "=but", "baget", "kanat"]
+  },
+  {
+   "id": "pescado",
+   "nombre": "Balık ve deniz ürünleri",
+   "claves": ["hamsi", "levrek", "çipura", "somon", "palamut", "mezgit", "balık", "karides", "kalamar", "midye", "ahtapot", "sardalya", "uskumru"]
+  },
+  {
+   "id": "lacteos",
+   "nombre": "Süt ürünleri ve kahvaltılık",
+   "claves": ["süt", "yoğurt", "ayran", "kaymak", "krema", "tereyağ", "peynir", "kaşar", "=lor", "labne", "zeytin", "=bal", "reçel", "tahin", "pekmez", "helva", "margarin", "yumurta"]
+  },
+  {
+   "id": "despensa",
+   "nombre": "Temel gıda",
+   "claves": ["pirinç", "bulgur", "mercimek", "nohut", "kuru fasulye", "barbunya", "şehriye", "erişte", "spagetti", "makarna", "kuskus", "=un", "mısır unu", "rmik", "nişasta", "kabartma", "maya", "vanilin", "şeker", "yağ", "=tuz", "karabiber", "pul biber", "toz biber", "kimyon", "kekik", "kuru nane", "sumak", "tarçın", "sot", "yenibahar", "defne", "baharat", "et suyu", "tavuk suyu", "ceviz", "fındık", "badem", "fıstık", "kuru üzüm", "kuru kayısı", "tarhana"]
+  },
+  {
+   "id": "conservas",
+   "nombre": "Salça, konserve ve soslar",
+   "claves": ["salça", "konserve", "püre", "közlenmiş", "turşu", "ketçap", "mayonez", "hardal", "nar ekşisi", "sirke", "hazır çorba", "=sos", "sosu"]
+  },
+  {
+   "id": "desayuno",
+   "nombre": "Çay, kahve ve tatlı",
+   "claves": ["=çay", "kahve", "kakao", "çikolata", "bisküvi", "=kek", "lokum", "kurabiye", "gevrek", "yulaf", "puding"]
+  },
+  {
+   "id": "aperitivos",
+   "nombre": "Atıştırmalık",
+   "claves": ["leblebi", "çekirdek", "cips", "kraker", "patlamış", "kuruyemiş"]
+  },
+  {
+   "id": "bebidas",
+   "nombre": "İçecekler",
+   "claves": ["=su", "maden suyu", "meyve suyu", "gazlı", "şalgam", "limonata", "soğuk çay", "kola", "gazoz"]
+  },
+  {
+   "id": "congelados",
+   "nombre": "Dondurulmuş",
+   "claves": ["dondurulmuş", "dondurma", "mantı"]
+  },
+  {
+   "id": "limpieza",
+   "nombre": "Temizlik",
+   "claves": ["kâğıt havlu", "kağıt havlu", "peçete", "deterjan", "yumuşatıcı", "tablet", "çamaşır suyu", "temizleyici", "slak mendil", "sünger", "çöp", "folyo", "streç", "poşet", "pişirme kâğıdı", "eldiven"]
+  },
+  {
+   "id": "higiene",
+   "nombre": "Kişisel bakım",
+   "claves": ["şampuan", "saç kremi", "duş", "sabun", "deodorant", "diş", "tıraş", "nemlendirici", "güneş kremi", "saç kremi", "pişik kremi", "kulak", "mendil", "ped", "kolonya", "tuvalet kâğıdı", "tuvalet kağıdı"]
+  },
+  {
+   "id": "bebe",
+   "nombre": "Bebek",
+   "claves": ["bebek", "mama", "devam sütü", "pişik"]
+  },
+  {
+   "id": "mascotas",
+   "nombre": "Evcil hayvan",
+   "claves": ["kedi", "köpek"]
+  },
+  {
+   "id": "farmacia",
+   "nombre": "Eczane",
+   "claves": ["ağrı", "ateş", "ilaç", "pastil", "vitamin", "yara bandı", "termometre"]
+  },
+  {
+   "id": "hogar",
+   "nombre": "Ev ve yaşam",
+   "claves": ["=pil", "ampul", "=mum", "çakmak", "kibrit", "kablo", "=bant", "=çiçek", "kömür"]
+  },
+  {
+   "id": "papeleria",
+   "nombre": "Kırtasiye",
+   "claves": ["fotokopi", "defter", "kalem", "yapıştırıcı", "zarf", "hediye"]
+  },
+  {
+   "id": "otros",
+   "nombre": "Diğer",
+   "claves": []
+  }
+ ],
+ "orden_busqueda": ["bebe", "mascotas", "farmacia", "limpieza", "higiene", "congelados", "hogar", "papeleria", "aperitivos", "desayuno", "bebidas", "conservas", "pescado", "carne", "pan", "lacteos", "fruta", "despensa"],
+ "otros": "otros",
+ "iconos": [[
+   "🥟", "mantı"
+  ], [
+   "🍦", "dondurma"
+  ], [
+   "🍟", "dondurulmuş patates", "cips"
+  ], [
+   "🪥", "diş macunu", "diş fırçası", "diş ipi"
+  ], [
+   "🧻", "tuvalet kâğıdı", "kâğıt havlu", "peçete", "kâğıt mendil"
+  ], [
+   "🧽", "sünger"
+  ], [
+   "🗑️", "çöp"
+  ], [
+   "🪒", "tıraş"
+  ], [
+   "🩹", "yara bandı", "ped"
+  ], [
+   "👶", "bebek bezi", "bebek ıslak"
+  ], [
+   "🍼", "mama", "devam sütü"
+  ], [
+   "📦", "folyo", "streç", "poşet", "pişirme kâğıdı"
+  ], [
+   "💊", "ağrı", "ateş", "ilaç", "pastil", "vitamin"
+  ], [
+   "🧴", "deterjan", "yumuşatıcı", "çamaşır suyu", "temizleyici", "slak mendil", "şampuan", "saç kremi", "duş", "sıvı sabun", "deodorant", "nemlendirici", "güneş kremi", "saç kremi", "pişik kremi", "kolonya"
+  ], [
+   "🧼", "kalıp sabun"
+  ], [
+   "🥫", "salça", "konserve", "püre", "közlenmiş", "turşu", "ketçap", "mayonez", "hardal", "hazır çorba"
+  ], [
+   "🍶", "nar ekşisi", "sirke"
+  ], [
+   "🍝", "makarna", "spagetti", "şehriye", "erişte"
+  ], [
+   "🫓", "yufka", "pide", "lavaş", "bazlama", "gözleme"
+  ], [
+   "🥯", "simit"
+  ], [
+   "🥐", "poğaça", "börek"
+  ], [
+   "🍿", "patlamış"
+  ], [
+   "🍠", "tatlı patates"
+  ], [
+   "🥔", "patates"
+  ], [
+   "🍅", "domates"
+  ], [
+   "🧅", "soğan"
+  ], [
+   "🧄", "sarımsak"
+  ], [
+   "🌶️", "acı biber", "pul biber", "toz biber", "sot"
+  ], [
+   "🫑", "biber"
+  ], [
+   "🥒", "salatalık", "kabak", "turşu"
+  ], [
+   "🍆", "patlıcan"
+  ], [
+   "🥕", "havuç"
+  ], [
+   "🥦", "karnabahar", "brokoli"
+  ], [
+   "🥬", "spanak", "ıspanak", "pırasa", "lahana", "marul", "roka", "kereviz", "semizotu"
+  ], [
+   "🍄", "mantar"
+  ], [
+   "🌽", "mısır"
+  ], [
+   "🥑", "avokado"
+  ], [
+   "🍋", "limon"
+  ], [
+   "🍊", "portakal", "mandalina"
+  ], [
+   "🍎", "elma", "nar"
+  ], [
+   "🍐", "armut", "ayva"
+  ], [
+   "🍌", "muz"
+  ], [
+   "🍇", "üzüm", "incir"
+  ], [
+   "🍓", "çilek", "reçel"
+  ], [
+   "🍒", "kiraz", "vişne"
+  ], [
+   "🍑", "şeftali", "kayısı"
+  ], [
+   "🍉", "karpuz"
+  ], [
+   "🍈", "kavun"
+  ], [
+   "🌱", "taze fasulye", "bezelye", "bamya"
+  ], [
+   "🫘", "mercimek", "nohut", "fasulye", "barbunya", "leblebi"
+  ], [
+   "🧀", "peynir", "kaşar", "=lor", "labne"
+  ], [
+   "🌿", "maydanoz", "dereotu", "nane", "kekik", "defne", "fesleğen"
+  ], [
+   "🫒", "zeytin"
+  ], [
+   "🌻", "ayçiçek", "çekirdek"
+  ], [
+   "🥚", "yumurta"
+  ], [
+   "🧈", "tereyağ", "margarin"
+  ], [
+   "🥛", "süt", "yoğurt", "ayran", "kaymak", "krema"
+  ], [
+   "🍞", "ekmek", "galeta", "kırıntı"
+  ], [
+   "🍚", "pirinç", "kuskus"
+  ], [
+   "🌾", "bulgur", "=un", "rmik", "nişasta", "yulaf", "tarhana"
+  ], [
+   "🍪", "bisküvi", "kurabiye", "kraker"
+  ], [
+   "🍰", "=kek", "helva"
+  ], [
+   "🍮", "puding"
+  ], [
+   "🍗", "tavuk", "hindi"
+  ], [
+   "🌭", "sucuk", "sosis"
+  ], [
+   "🍖", "pastırma"
+  ], [
+   "🦐", "karides"
+  ], [
+   "🦑", "kalamar", "ahtapot"
+  ], [
+   "🦪", "midye"
+  ], [
+   "🐟", "hamsi", "levrek", "çipura", "somon", "palamut", "mezgit", "balık", "ton"
+  ], [
+   "🥩", "=et", "kıyma", "kuşbaşı", "biftek", "pirzola", "incik", "kuzu", "dana", "=köfte", "ciğer"
+  ], [
+   "🔋", "pil"
+  ], [
+   "💡", "ampul"
+  ], [
+   "🕯️", "mum", "çakmak", "kibrit"
+  ], [
+   "🔥", "kömür"
+  ], [
+   "🐶", "köpek"
+  ], [
+   "🐱", "kedi"
+  ], [
+   "☕", "kahve"
+  ], [
+   "🍵", "çay"
+  ], [
+   "🥤", "gazlı", "şalgam", "kola"
+  ], [
+   "🧃", "meyve suyu", "limonata"
+  ], [
+   "💧", "=su", "maden suyu"
+  ], [
+   "🍯", "=bal", "pekmez"
+  ], [
+   "🍫", "çikolata", "kakao", "fındık kreması"
+  ], [
+   "🥜", "ceviz", "fındık", "badem", "fıstık", "kuruyemiş"
+  ], [
+   "🌰", "tahin", "susam"
+  ], [
+   "🍬", "şeker", "lokum"
+  ], [
+   "🧂", "=tuz", "karabiber", "kimyon", "sumak", "tarçın", "yenibahar", "kabartma", "maya", "vanilin", "baharat"
+  ], [
+   "🍲", "et suyu", "tavuk suyu", "çorba"
+  ], [
+   "✉️", "zarf"
+  ], [
+   "🎁", "hediye"
+  ], [
+   "📄", "fotokopi"
+  ], [
+   "📓", "defter"
+  ], [
+   "🖊️", "tükenmez"
+  ], [
+   "✏️", "kurşun kalem"
+  ]],
+ "emojis": ["🍅", "🧅", "🧄", "🫑", "🌶️", "🥒", "🍆", "🥔", "🥕", "🥦", "🥬", "🍄", "🌽", "🥑", "🍋", "🍊", "🍎", "🍐", "🍌", "🍇", "🍓", "🍒", "🍑", "🥭", "🍍", "🥝", "🍉", "🍈", "🫐", "🥥", "🎃", "🌱", "🫘", "🌿", "🌰", "🥜", "🫒", "🍞", "🥖", "🥐", "🥯", "🫓", "🥨", "🍝", "🍚", "🍜", "🌾", "🍪", "🧁", "🍰", "🍫", "🍬", "🍯", "🥚", "🥛", "🧀", "🧈", "🍦", "🍗", "🍖", "🥩", "🥓", "🌭", "🍔", "🍕", "🌮", "🌯", "🥪", "🥗", "🍲", "🥘", "🍳", "🐟", "🐠", "🦐", "🦑", "🐙", "🦪", "🦀", "🦞", "🥫", "🧂", "🍶", "🍷", "🍺", "🥃", "🧃", "🥤", "☕", "🍵", "💧", "🧊", "🧴", "🧼", "🧽", "🧻", "🧹", "🧺", "🧤", "🪥", "🪒", "🩹", "💊", "👶", "🐶", "🐱", "🗑️", "📦", "🛒", "🔋", "💡", "🕯️", "🌸", "⭐", "🥟", "🍟", "🍿", "🍼", "🔥", "🍮", "🌻"],
+ "insignias": {
+  "🥛": [[
+    "🚫", "laktozsuz"
+   ], [
+    "½", "yarım yağlı"
+   ], [
+    "🥄", "yoğurt", "süzme"
+   ], [
+    "🧊", "ayran"
+   ], [
+    "🍰", "krema", "kaymak"
+   ]],
+  "🧀": [[
+    "⚪", "beyaz peynir"
+   ], [
+    "🟡", "kaşar"
+   ], [
+    "🧈", "krem peynir", "labne"
+   ], [
+    "🥣", "lor"
+   ], [
+    "🐐", "tulum"
+   ]],
+  "🥫": [[
+    "🍅", "domates salçası", "domates püresi", "ketçap"
+   ], [
+    "🌶️", "biber salçası", "közlenmiş"
+   ], [
+    "🫘", "nohut", "fasulye"
+   ], [
+    "🌽", "mısır"
+   ], [
+    "🥒", "turşu"
+   ], [
+    "🥚", "mayonez"
+   ], [
+    "🌭", "hardal"
+   ], [
+    "🍲", "çorba"
+   ]],
+  "🍗": [[
+    "🦃", "hindi"
+   ], [
+    "🍖", "but", "baget"
+   ]],
+  "🥩": [[
+    "🐮", "dana"
+   ], [
+    "🐑", "kuzu"
+   ], [
+    "🍲", "kuşbaşı"
+   ], [
+    "⚫", "kıyma"
+   ], [
+    "🫀", "ciğer"
+   ]],
+  "🫑": [[
+    "🟢", "sivri"
+   ], [
+    "🔴", "kapya"
+   ]],
+  "🧅": [[
+    "🟣", "kırmızı soğan"
+   ], [
+    "🌱", "taze soğan"
+   ]],
+  "🍞": [[
+    "🌾", "tam buğday"
+   ], [
+    "🥣", "kırıntı"
+   ]],
+  "🫓": [[
+    "🥙", "lavaş"
+   ], [
+    "📜", "yufka"
+   ]],
+  "🍚": [[
+    "🌾", "osmancık"
+   ]],
+  "🌾": [[
+    "🍲", "tarhana"
+   ], [
+    "🥣", "yulaf"
+   ], [
+    "🥘", "köftelik"
+   ], [
+    "🍚", "pilavlık"
+   ]],
+  "🫘": [[
+    "🔴", "kırmızı mercimek", "barbunya"
+   ], [
+    "🟢", "yeşil mercimek"
+   ], [
+    "⚪", "kuru fasulye"
+   ], [
+    "🟡", "nohut"
+   ]],
+  "🧂": [[
+    "⚫", "karabiber"
+   ], [
+    "🟤", "kimyon", "tarçın"
+   ], [
+    "🟣", "sumak"
+   ], [
+    "🧁", "kabartma", "maya", "vanilin"
+   ]],
+  "🍶": [[
+    "🍎", "elma sirkesi"
+   ], [
+    "🔴", "nar ekşisi"
+   ]],
+  "🍲": [[
+    "🐔", "tavuk"
+   ], [
+    "🐮", "et suyu"
+   ]],
+  "🧴": [[
+    "🍽️", "bulaşık"
+   ], [
+    "👕", "çamaşır", "yumuşatıcı"
+   ], [
+    "🦠", "çamaşır suyu"
+   ], [
+    "🪟", "cam"
+   ], [
+    "✨", "yüzey"
+   ], [
+    "💇", "şampuan", "saç kremi"
+   ], [
+    "🚿", "duş"
+   ], [
+    "✋", "sıvı sabun"
+   ], [
+    "💨", "deodorant"
+   ], [
+    "☀️", "güneş"
+   ], [
+    "🍋", "kolonya"
+   ], [
+    "👶", "pişik", "bebek şampuanı"
+   ]],
+  "🧻": [[
+    "🍳", "kâğıt havlu"
+   ], [
+    "🍽️", "peçete"
+   ], [
+    "🤧", "mendil"
+   ]],
+  "📦": [[
+    "✨", "folyo"
+   ], [
+    "🧊", "streç", "poşet"
+   ], [
+    "🧁", "pişirme"
+   ]],
+  "💊": [[
+    "🌡️", "ateş"
+   ], [
+    "🤧", "soğuk algınlığı", "pastil"
+   ], [
+    "🍊", "vitamin"
+   ]],
+  "🫒": [[
+    "⚫", "siyah zeytin"
+   ], [
+    "🟢", "yeşil zeytin"
+   ], [
+    "🌿", "sızma"
+   ]],
+  "🍯": [[
+    "🍇", "pekmez"
+   ]],
+  "🍵": [[
+    "🌿", "bitki"
+   ], [
+    "🧊", "soğuk"
+   ]],
+  "☕": [[
+    "🇹🇷", "türk kahvesi"
+   ], [
+    "⚡", "hazır"
+   ]],
+  "🐱": [[
+    "🥫", "yaş"
+   ], [
+    "🏖️", "kum"
+   ]],
+  "🐶": [[
+    "🦴", "ödül"
+   ]],
+  "💧": [[
+    "✨", "maden"
+   ]],
+  "🥬": [[
+    "🍃", "ıspanak", "spanak", "roka"
+   ], [
+    "🥗", "marul"
+   ], [
+    "🟢", "pırasa"
+   ]],
+  "🥦": [[
+    "🧊", "dondurulmuş"
+   ]],
+  "🍝": [[
+    "🍜", "şehriye", "erişte"
+   ]]
+ },
+ "catalogo": [
+  {
+   "id": "basicos",
+   "nombre": "Temel ürünler",
+   "corto": "Temel",
+   "items": ["Ekmek|🍞", "Süt|🥛", "Yumurta|🥚", "Beyaz peynir|🧀", "Domates|🍅", "Soğan|🧅", "Patates|🥔", "Tavuk göğsü|🍗", "Kıyma|🥩", "Pirinç|🍚", "Makarna|🍝", "Ayçiçek yağı|🌻", "Çay|🍵", "Şeker|🍬", "Tuvalet kâğıdı|🧻", "Bulaşık deterjanı|🧴"]
+  },
+  {
+   "id": "fruta",
+   "nombre": "Meyve ve sebze",
+   "corto": "Manav",
+   "items": ["Salkım domates|🍅", "Çeri domates|🍅", "Kuru soğan|🧅", "Taze soğan|🧅", "Kırmızı soğan|🧅", "Sarımsak|🧄", "Sivri biber|🫑", "Çarliston biber|🫑", "Dolmalık biber|🫑", "Kapya biber|🫑", "Acı biber|🌶️", "Salatalık|🥒", "Kabak|🥒", "Patlıcan|🍆", "Havuç|🥕", "Ispanak|🥬", "Pırasa|🥬", "Lahana|🥬", "Karnabahar|🥦", "Brokoli|🥦", "Taze fasulye|🌱", "Bezelye|🌱", "Bamya|🌱", "Kereviz|🥬", "Marul|🥬", "Roka|🥬", "Maydanoz|🌿", "Dereotu|🌿", "Nane|🌿", "Limon|🍋", "Mantar|🍄", "Elma|🍎", "Armut|🍐", "Portakal|🍊", "Mandalina|🍊", "Muz|🍌", "Üzüm|🍇", "Çilek|🍓", "Kiraz|🍒", "Şeftali|🍑", "Kayısı|🍑", "Karpuz|🍉", "Kavun|🍈", "Nar|🍎", "İncir|🍇", "Ayva|🍐"]
+  },
+  {
+   "id": "pan",
+   "nombre": "Fırın",
+   "corto": "Fırın",
+   "items": ["Somun ekmek|🍞", "Tam buğday ekmeği|🍞", "Pide|🫓", "Lavaş|🫓", "Yufka|🫓", "Simit|🥯", "Poğaça|🥐", "Bazlama|🫓", "Galeta|🍞", "Ekmek kırıntısı|🍞"]
+  },
+  {
+   "id": "carne",
+   "nombre": "Et ve tavuk",
+   "corto": "Kasap",
+   "items": ["Dana kıyma|🥩", "Kuzu kıyma|🥩", "Kuşbaşı et|🥩", "Dana biftek|🥩", "Kuzu pirzola|🥩", "Kuzu incik|🥩", "Tavuk but|🍗", "Tavuk baget|🍗", "Tavuk kanat|🍗", "Bütün tavuk|🍗", "Hindi füme|🍗", "Sucuk|🌭", "Pastırma|🍖", "Dana sosis|🌭", "Köfte|🥩", "Ciğer|🥩"]
+  },
+  {
+   "id": "pescado",
+   "nombre": "Balık ve deniz ürünleri",
+   "corto": "Balık",
+   "items": ["Hamsi|🐟", "Levrek|🐟", "Çipura|🐟", "Somon|🐟", "Palamut|🐟", "Mezgit|🐟", "Karides|🦐", "Kalamar|🦑", "Midye|🦪", "Ton balığı konservesi|🥫"]
+  },
+  {
+   "id": "lacteos",
+   "nombre": "Süt ürünleri ve kahvaltılık",
+   "corto": "Kahvaltılık",
+   "items": ["Tam yağlı süt|🥛", "Yarım yağlı süt|🥛", "Laktozsuz süt|🥛", "Yoğurt|🥛", "Süzme yoğurt|🥛", "Ayran|🥛", "Kaymak|🥛", "Krema|🥛", "Tereyağı|🧈", "Kaşar peyniri|🧀", "Tulum peyniri|🧀", "Lor peyniri|🧀", "Krem peynir|🧀", "Labne|🧀", "Siyah zeytin|🫒", "Yeşil zeytin|🫒", "Bal|🍯", "Reçel|🍓", "Tahin|🌰", "Pekmez|🍯", "Fındık kreması|🍫", "Tahin helva|🍰", "Margarin|🧈"]
+  },
+  {
+   "id": "despensa",
+   "nombre": "Temel gıda",
+   "corto": "Temel gıda",
+   "items": ["Baldo pirinç|🍚", "Osmancık pirinç|🍚", "Pilavlık bulgur|🌾", "Köftelik bulgur|🌾", "Kırmızı mercimek|🫘", "Yeşil mercimek|🫘", "Nohut|🫘", "Kuru fasulye|🫘", "Barbunya|🫘", "Şehriye|🍝", "Erişte|🍝", "Spagetti|🍝", "Kuskus|🍚", "Un|🌾", "İrmik|🌾", "Nişasta|🌾", "Mısır unu|🌽", "Tarhana|🌾", "Kabartma tozu|🧂", "Maya|🧂", "Vanilin|🧂", "Toz şeker|🍬", "Pudra şekeri|🍬", "Zeytinyağı|🫒", "Mısır yağı|🌽", "Tuz|🧂", "Karabiber|🧂", "Pul biber|🌶️", "Kırmızı toz biber|🌶️", "Kimyon|🧂", "Kekik|🌿", "Kuru nane|🌿", "Sumak|🧂", "Tarçın|🧂", "İsot|🌶️", "Yenibahar|🧂", "Defne yaprağı|🌿", "Et suyu tablet|🍲", "Tavuk suyu|🍲", "Ceviz|🥜", "Fındık|🥜", "Badem|🥜", "Antep fıstığı|🥜", "Çam fıstığı|🥜", "Kuru üzüm|🍇", "Kuru kayısı|🍑", "Ceviz içi|🥜"]
+  },
+  {
+   "id": "conservas",
+   "nombre": "Salça, konserve ve soslar",
+   "corto": "Konserve",
+   "items": ["Domates salçası|🥫", "Biber salçası|🥫", "Domates püresi|🥫", "Konserve nohut|🥫", "Konserve fasulye|🥫", "Közlenmiş biber|🥫", "Turşu|🥫", "Ketçap|🥫", "Mayonez|🥫", "Hardal|🥫", "Nar ekşisi|🍶", "Sirke|🍶", "Elma sirkesi|🍶", "Sızma zeytinyağı|🫒", "Mısır konservesi|🥫", "Hazır çorba|🥫"]
+  },
+  {
+   "id": "desayuno",
+   "nombre": "Çay, kahve ve tatlı",
+   "corto": "Çay ve kahve",
+   "items": ["Siyah çay|🍵", "Bitki çayı|🍵", "Türk kahvesi|☕", "Hazır kahve|☕", "Filtre kahve|☕", "Kakao|🍫", "Çikolata|🍫", "Bisküvi|🍪", "Kek|🍰", "Lokum|🍬", "Kurabiye|🍪", "Mısır gevreği|🥣", "Yulaf ezmesi|🥣", "Puding|🍮"]
+  },
+  {
+   "id": "aperitivos",
+   "nombre": "Atıştırmalık",
+   "corto": "Atıştırmalık",
+   "items": ["Leblebi|🥜", "Ay çekirdeği|🌻", "Kabak çekirdeği|🎃", "Cips|🍿", "Kraker|🍪", "Patlamış mısır|🍿", "Kuruyemiş karışık|🥜"]
+  },
+  {
+   "id": "bebidas",
+   "nombre": "İçecekler",
+   "corto": "İçecek",
+   "items": ["Su|💧", "Maden suyu|💧", "Meyve suyu|🧃", "Gazlı içecek|🥤", "Şalgam|🥤", "Limonata|🧃", "Soğuk çay|🍵"]
+  },
+  {
+   "id": "congelados",
+   "nombre": "Dondurulmuş",
+   "corto": "Dondurulmuş",
+   "items": ["Dondurulmuş sebze|🥦", "Dondurulmuş bezelye|🌱", "Dondurulmuş patates|🍟", "Mantı|🥟", "Dondurulmuş börek|🥐", "Dondurma|🍦"]
+  },
+  {
+   "id": "limpieza",
+   "nombre": "Temizlik",
+   "corto": "Temizlik",
+   "items": ["Kâğıt havlu|🧻", "Peçete|🧻", "Çamaşır deterjanı|🧴", "Yumuşatıcı|🧴", "Bulaşık makinesi tableti|🧴", "Çamaşır suyu|🧴", "Yüzey temizleyici|🧴", "Cam temizleyici|🧴", "Islak mendil|🧴", "Sünger|🧽", "Çöp torbası|🗑️", "Alüminyum folyo|📦", "Streç film|📦", "Buzdolabı poşeti|📦", "Pişirme kâğıdı|📦", "Bulaşık eldiveni|🧤"]
+  },
+  {
+   "id": "higiene",
+   "nombre": "Kişisel bakım",
+   "corto": "Kişisel bakım",
+   "items": ["Şampuan|🧴", "Saç kremi|🧴", "Duş jeli|🧴", "Kalıp sabun|🧼", "Sıvı sabun|🧴", "Deodorant|🧴", "Diş macunu|🪥", "Diş fırçası|🪥", "Diş ipi|🪥", "Tıraş bıçağı|🪒", "Tıraş köpüğü|🪒", "Nemlendirici krem|🧴", "Güneş kremi|🧴", "Kulak çubuğu|🧴", "Kâğıt mendil|🧻", "Hijyenik ped|🩹", "Kolonya|🧴"]
+  },
+  {
+   "id": "bebe",
+   "nombre": "Bebek",
+   "corto": "Bebek",
+   "items": ["Bebek bezi|👶", "Bebek ıslak mendili|👶", "Bebek maması|🍼", "Devam sütü|🍼", "Pişik kremi|🧴", "Bebek şampuanı|🧴"]
+  },
+  {
+   "id": "mascotas",
+   "nombre": "Evcil hayvan",
+   "corto": "Evcil hayvan",
+   "items": ["Kedi maması|🐱", "Yaş kedi maması|🐱", "Kedi kumu|🐱", "Köpek maması|🐶", "Köpek ödülü|🐶"]
+  },
+  {
+   "id": "farmacia",
+   "nombre": "Eczane",
+   "corto": "Eczane",
+   "items": ["Ağrı kesici|💊", "Ateş düşürücü|💊", "Soğuk algınlığı ilacı|💊", "Boğaz pastili|💊", "Vitamin|💊", "Yara bandı|🩹", "Termometre|💊"]
+  },
+  {
+   "id": "hogar",
+   "nombre": "Ev ve yaşam",
+   "corto": "Ev",
+   "items": ["Pil|🔋", "Ampul|💡", "Mum|🕯️", "Çakmak|🕯️", "Kibrit|🕯️", "Uzatma kablosu|🔌", "Bant|📦", "Çiçek|🌸", "Mangal kömürü|🔥"]
+  },
+  {
+   "id": "papeleria",
+   "nombre": "Kırtasiye",
+   "corto": "Kırtasiye",
+   "items": ["Fotokopi kâğıdı|📄", "Defter|📓", "Tükenmez kalem|🖊️", "Kurşun kalem|✏️", "Yapıştırıcı|📎", "Zarf|✉️", "Hediye paketi|🎁"]
+  }
+ ],
+ "catalogo_rapido": ["basicos", "limpieza", "higiene"],
+ "recetas": [
+  {
+   "id": "mercimek-corbasi",
+   "nombre": "Mercimek çorbası",
+   "tipo": "ambas",
+   "minutos": 40,
+   "ingredientes": ["Kırmızı mercimek: 1 su bardağı", "Soğan: 1", "Havuç: 1", "Patates: 1", "Tereyağı: 1 yemek kaşığı", "Un: 1 yemek kaşığı", "Domates salçası: 1 tatlı kaşığı", "Kimyon", "Pul biber", "Limon: 1", "Tuz"],
+   "pasos": "Soğanı tereyağında kavurun, unu ve salçayı ekleyip çevirin. Yıkanmış mercimeği, doğranmış havuç ve patatesi, 5 su bardağı sıcak suyu ekleyip 30 dakika pişirin. Blenderdan geçirin, tuz ve kimyonla tatlandırın. Pul biberli tereyağı ve limonla servis edin."
+  },
+  {
+   "id": "ezogelin-corbasi",
+   "nombre": "Ezogelin çorbası",
+   "tipo": "ambas",
+   "minutos": 35,
+   "ingredientes": ["Kırmızı mercimek: ¾ su bardağı", "Pilavlık bulgur: 2 yemek kaşığı", "Baldo pirinç: 1 yemek kaşığı", "Soğan: 1", "Domates salçası: 1 yemek kaşığı", "Biber salçası: 1 tatlı kaşığı", "Tereyağı: 1 yemek kaşığı", "Kuru nane", "Pul biber", "Tuz"],
+   "pasos": "Soğanı tereyağında kavurun, salçaları ekleyin. Mercimek, bulgur, pirinç ve 5 su bardağı suyu ekleyip 30 dakika pişirin. Kuru nane ve pul biberle tatlandırın."
+  },
+  {
+   "id": "tavuk-suyu-corbasi",
+   "nombre": "Tavuk suyu çorbası",
+   "tipo": "comida",
+   "minutos": 30,
+   "ingredientes": ["Tavuk göğsü: 250 g", "Şehriye: ½ su bardağı", "Havuç: 1", "Limon: 1", "Yumurta: 1", "Un: 1 yemek kaşığı", "Tereyağı: 1 yemek kaşığı", "Maydanoz", "Tuz"],
+   "pasos": "Tavuğu 5 su bardağı suda 20 dakika haşlayıp didikleyin. Suya rendelenmiş havucu ve şehriyeyi ekleyin. Yumurta, un ve limonu çırpıp bir kepçe sıcak suyla ılıtın, çorbaya ekleyin. Tavuğu ve maydanozu katıp kaynatın."
+  },
+  {
+   "id": "yayla-corbasi",
+   "nombre": "Yayla çorbası",
+   "tipo": "comida",
+   "minutos": 40,
+   "ingredientes": ["Yoğurt: 1 su bardağı", "Baldo pirinç: ¼ su bardağı", "Yumurta: 1", "Un: 1 yemek kaşığı", "Tereyağı: 1 yemek kaşığı", "Kuru nane", "Tuz"],
+   "pasos": "Pirinci 4 su bardağı suda yumuşayana kadar haşlayın. Yoğurt, yumurta ve unu çırpın, sıcak suyla ılıtıp tencereye ekleyin ve karıştırarak kaynatın. Tereyağında kuru naneyi kızdırıp üzerine gezdirin."
+  },
+  {
+   "id": "domates-corbasi",
+   "nombre": "Domates çorbası",
+   "tipo": "ambas",
+   "minutos": 35,
+   "ingredientes": ["Domates: 4", "Un: 1 yemek kaşığı", "Tereyağı: 1 yemek kaşığı", "Süt: 1 su bardağı", "Kaşar peyniri: 50 g", "Tuz", "Karabiber"],
+   "pasos": "Tereyağında unu kavurun, rendelenmiş domatesi ekleyip 5 dakika pişirin. 3 su bardağı su ekleyip 15 dakika kaynatın, blenderdan geçirin. Sütü ekleyin, rendelenmiş kaşarla servis edin."
+  },
+  {
+   "id": "kuru-fasulye",
+   "nombre": "Kuru fasulye",
+   "tipo": "cena",
+   "minutos": 50,
+   "ingredientes": ["Kuru fasulye: 1 su bardağı", "Kuşbaşı et: 150 g", "Soğan: 1", "Domates salçası: 1 yemek kaşığı", "Biber salçası: 1 tatlı kaşığı", "Tereyağı: 1 yemek kaşığı", "Pul biber", "Tuz"],
+   "pasos": "Fasulyeyi bir gece suda bekletin ve 30 dakika haşlayın. Eti tereyağında kavurun, soğanı ve salçaları ekleyin. Fasulyeyi ve 3 su bardağı sıcak suyu ekleyip yumuşayana kadar kısık ateşte pişirin. Pilavla servis edin."
+  },
+  {
+   "id": "pirinc-pilavi",
+   "nombre": "Pirinç pilavı",
+   "tipo": "ambas",
+   "minutos": 30,
+   "ingredientes": ["Baldo pirinç: 1 su bardağı", "Şehriye: 2 yemek kaşığı", "Tereyağı: 1 yemek kaşığı", "Tuz"],
+   "pasos": "Pirinci ılık tuzlu suda 15 dakika bekletip süzün. Şehriyeyi tereyağında kızartın, pirinci ekleyip çevirin. 1,5 su bardağı sıcak su ve tuz ekleyin, kısık ateşte suyunu çekene kadar pişirin. 10 dakika demlendirin."
+  },
+  {
+   "id": "bulgur-pilavi",
+   "nombre": "Bulgur pilavı",
+   "tipo": "ambas",
+   "minutos": 30,
+   "ingredientes": ["Pilavlık bulgur: 1 su bardağı", "Soğan: 1", "Sivri biber: 2", "Domates: 1", "Biber salçası: 1 tatlı kaşığı", "Tereyağı: 1 yemek kaşığı", "Tuz"],
+   "pasos": "Soğan ve biberi tereyağında kavurun, domatesi ve salçayı ekleyin. Bulguru ekleyip çevirin, 2 su bardağı sıcak su ve tuz ekleyin. Kısık ateşte suyunu çekene kadar pişirip demlendirin."
+  },
+  {
+   "id": "karniyarik",
+   "nombre": "Karnıyarık",
+   "tipo": "cena",
+   "minutos": 60,
+   "ingredientes": ["Patlıcan: 4", "Dana kıyma: 200 g", "Soğan: 1", "Domates: 2", "Sivri biber: 2", "Sarımsak: 2 diş", "Domates salçası: 1 yemek kaşığı", "Maydanoz", "Ayçiçek yağı", "Tuz", "Karabiber"],
+   "pasos": "Patlıcanları alacalı soyup kızartın. Kıymayı soğan, biber ve sarımsakla kavurun, domatesi ekleyin. Patlıcanları ortadan yarıp harcı doldurun, üzerine domates ve biber koyun. Salçalı suyu dökün ve 180 °C fırında 25 dakika pişirin."
+  },
+  {
+   "id": "imam-bayildi",
+   "nombre": "İmam bayıldı",
+   "tipo": "cena",
+   "minutos": 50,
+   "ingredientes": ["Patlıcan: 4", "Soğan: 2", "Domates: 2", "Sarımsak: 4 diş", "Sivri biber: 2", "Maydanoz", "Toz şeker: 1 çay kaşığı", "Zeytinyağı: ½ su bardağı", "Tuz"],
+   "pasos": "Patlıcanları alacalı soyup zeytinyağında hafifçe kızartın. Halka doğranmış soğan, sarımsak, biber ve domatesi zeytinyağında soteleyin, şeker, tuz ve maydanozu ekleyin. Patlıcanları yarıp harcı doldurun, biraz su ekleyip kısık ateşte 30 dakika pişirin. Soğuk servis edin."
+  },
+  {
+   "id": "firinda-tavuk-ve-patates",
+   "nombre": "Fırında tavuk ve patates",
+   "tipo": "ambas",
+   "minutos": 45,
+   "ingredientes": ["Tavuk but: 4", "Patates: 3", "Soğan: 1", "Sivri biber: 3", "Domates salçası: 1 yemek kaşığı", "Zeytinyağı: 3 yemek kaşığı", "Kekik", "Pul biber", "Tuz"],
+   "pasos": "Salçayı zeytinyağı, baharatlar ve biraz suyla karıştırın. Tavuğu ve doğranmış patates, soğan ve biberi bu sosla harmanlayıp tepsiye dizin. 200 °C fırında 40 dakika pişirin."
+  },
+  {
+   "id": "izgara-kofte-ve-piyaz",
+   "nombre": "Izgara köfte ve piyaz",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Dana kıyma: 300 g", "Soğan: 1", "Ekmek kırıntısı: 3 yemek kaşığı", "Kimyon", "Karabiber", "Kuru fasulye: ½ su bardağı", "Kırmızı soğan: 1", "Maydanoz", "Sumak", "Limon: 1", "Zeytinyağı", "Tuz"],
+   "pasos": "Kıymayı rendelenmiş soğan, ekmek kırıntısı, kimyon, tuz ve karabiberle yoğurup köfte şekli verin, tavada veya ızgarada pişirin. Haşlanmış fasulyeyi piyazlık soğan, maydanoz, sumak, limon ve zeytinyağıyla karıştırın."
+  },
+  {
+   "id": "etli-nohut",
+   "nombre": "Etli nohut",
+   "tipo": "cena",
+   "minutos": 60,
+   "ingredientes": ["Nohut: 1 su bardağı", "Kuşbaşı et: 200 g", "Soğan: 1", "Domates salçası: 1 yemek kaşığı", "Tereyağı: 1 yemek kaşığı", "Pul biber", "Tuz"],
+   "pasos": "Nohudu bir gece suda bekletip haşlayın. Eti tereyağında suyunu çekene kadar kavurun, soğanı ve salçayı ekleyin. Nohudu ve 3 su bardağı sıcak suyu ekleyip 40 dakika pişirin. Pilavla servis edin."
+  },
+  {
+   "id": "menemen",
+   "nombre": "Menemen",
+   "tipo": "ambas",
+   "minutos": 35,
+   "ingredientes": ["Yumurta: 4", "Domates: 3", "Sivri biber: 3", "Soğan: 1", "Tereyağı: 1 yemek kaşığı", "Pul biber", "Tuz", "Ekmek"],
+   "pasos": "Biberi ve isteğe göre soğanı tereyağında kavurun. Rendelenmiş domatesi ekleyip suyunu çekene kadar pişirin. Yumurtaları kırıp hafifçe karıştırın, pul biber ve tuzla tatlandırın. Sıcak ekmekle servis edin."
+  },
+  {
+   "id": "coban-salatasi",
+   "nombre": "Çoban salatası",
+   "tipo": "comida",
+   "minutos": 20,
+   "ingredientes": ["Domates: 3", "Salatalık: 2", "Sivri biber: 2", "Kırmızı soğan: 1", "Maydanoz", "Limon: 1", "Zeytinyağı: 3 yemek kaşığı", "Tuz"],
+   "pasos": "Domates, salatalık, biber ve soğanı küçük doğrayın. Maydanozu ince kıyın. Limon suyu, zeytinyağı ve tuzla karıştırıp hemen servis edin."
+  },
+  {
+   "id": "kisir",
+   "nombre": "Kısır",
+   "tipo": "ambas",
+   "minutos": 30,
+   "ingredientes": ["Köftelik bulgur: 1 su bardağı", "Domates salçası: 1 yemek kaşığı", "Biber salçası: 1 tatlı kaşığı", "Taze soğan: 3", "Maydanoz", "Nane", "Nar ekşisi: 2 yemek kaşığı", "Limon: 1", "Zeytinyağı: 3 yemek kaşığı", "Marul", "Tuz"],
+   "pasos": "Bulguru 1 su bardağı kaynar suyla ıslatıp 15 dakika bekletin. Salçaları ekleyip yoğurun. İnce kıyılmış yeşillikleri, nar ekşisi, limon ve zeytinyağını katın. Marul yapraklarıyla servis edin."
+  },
+  {
+   "id": "zeytinyagli-taze-fasulye",
+   "nombre": "Zeytinyağlı taze fasulye",
+   "tipo": "ambas",
+   "minutos": 45,
+   "ingredientes": ["Taze fasulye: 500 g", "Soğan: 1", "Domates: 2", "Zeytinyağı: ⅓ su bardağı", "Toz şeker: 1 çay kaşığı", "Tuz"],
+   "pasos": "Soğanı zeytinyağında hafifçe kavurun, ayıklanmış fasulyeyi ekleyin. Domates, şeker, tuz ve yarım su bardağı su ekleyip kapağı kapalı kısık ateşte 35 dakika pişirin. Ilık veya soğuk servis edin."
+  },
+  {
+   "id": "tavuk-sote",
+   "nombre": "Tavuk sote",
+   "tipo": "cena",
+   "minutos": 50,
+   "ingredientes": ["Tavuk göğsü: 400 g", "Kapya biber: 1", "Sivri biber: 2", "Soğan: 1", "Domates: 2", "Mantar: 150 g", "Domates salçası: 1 tatlı kaşığı", "Tereyağı: 1 yemek kaşığı", "Kekik", "Tuz"],
+   "pasos": "Tavuğu kuşbaşı doğrayıp suyunu çekene kadar soteleyin. Soğan, biberler ve mantarı ekleyin, ardından domates ve salçayı. 10 dakika pişirip kekik ve tuzla tatlandırın. Pilavla servis edin."
+  },
+  {
+   "id": "manti",
+   "nombre": "Mantı",
+   "tipo": "ambas",
+   "minutos": 60,
+   "ingredientes": ["Mantı: 500 g", "Süzme yoğurt: 1 su bardağı", "Sarımsak: 2 diş", "Tereyağı: 2 yemek kaşığı", "Domates salçası: 1 tatlı kaşığı", "Pul biber", "Kuru nane", "Tuz"],
+   "pasos": "Mantıyı tuzlu kaynar suda paketteki süre kadar haşlayın. Yoğurdu ezilmiş sarımsakla karıştırın. Tereyağında salça, pul biber ve naneyi kızdırın. Mantının üzerine yoğurt ve sosu dökün."
+  },
+  {
+   "id": "sebzeli-turlu",
+   "nombre": "Sebzeli türlü",
+   "tipo": "cena",
+   "minutos": 45,
+   "ingredientes": ["Patlıcan: 1", "Kabak: 1", "Patates: 2", "Taze fasulye: 200 g", "Soğan: 1", "Dolmalık biber: 1", "Domates: 2", "Domates salçası: 1 yemek kaşığı", "Zeytinyağı: 4 yemek kaşığı", "Tuz"],
+   "pasos": "Sebzeleri iri doğrayın. Soğanı zeytinyağında kavurun, salçayı ekleyin. Sert sebzelerden başlayarak tüm sebzeleri ve 1 su bardağı suyu ekleyin. Kapağı kapalı 35 dakika pişirin."
+  },
+  {
+   "id": "ispanakli-yumurta",
+   "nombre": "Ispanaklı yumurta",
+   "tipo": "ambas",
+   "minutos": 40,
+   "ingredientes": ["Ispanak: 500 g", "Soğan: 1", "Pirinç: 2 yemek kaşığı", "Domates salçası: 1 tatlı kaşığı", "Yumurta: 2", "Tereyağı: 1 yemek kaşığı", "Yoğurt", "Tuz"],
+   "pasos": "Soğanı tereyağında kavurun, salçayı ve doğranmış ıspanağı ekleyin. Pirinci ve yarım su bardağı suyu ekleyip 15 dakika pişirin. Yumurtaları üzerine kırıp kapağı kapatın. Yoğurtla servis edin."
+  },
+  {
+   "id": "patlican-musakka",
+   "nombre": "Patlıcan musakka",
+   "tipo": "cena",
+   "minutos": 50,
+   "ingredientes": ["Patlıcan: 3", "Dana kıyma: 200 g", "Soğan: 1", "Domates: 2", "Sivri biber: 2", "Domates salçası: 1 yemek kaşığı", "Ayçiçek yağı", "Tuz", "Karabiber"],
+   "pasos": "Patlıcanları kalın doğrayıp kızartın. Kıymayı soğan ve biberle kavurun, domates ve salçayı ekleyin. Tepsiye patlıcan ve kıymayı kat kat dizin, 1 su bardağı su ekleyip 180 °C fırında 25 dakika pişirin."
+  },
+  {
+   "id": "peynirli-gozleme",
+   "nombre": "Peynirli gözleme",
+   "tipo": "comida",
+   "minutos": 20,
+   "ingredientes": ["Yufka: 2", "Beyaz peynir: 150 g", "Maydanoz", "Tereyağı: 1 yemek kaşığı"],
+   "pasos": "Yufkaları dörde katlayıp ortasına ufalanmış peynir ve maydanoz koyun, kapatın. Yağsız tavada iki yüzü de kızarana kadar pişirin, üzerine tereyağı sürün."
+  },
+  {
+   "id": "kiymali-borek",
+   "nombre": "Kıymalı börek",
+   "tipo": "cena",
+   "minutos": 60,
+   "ingredientes": ["Yufka: 3", "Dana kıyma: 200 g", "Soğan: 1", "Yumurta: 1", "Süt: ½ su bardağı", "Ayçiçek yağı: ¼ su bardağı", "Tuz", "Karabiber"],
+   "pasos": "Kıymayı soğanla kavurup tatlandırın. Süt, yağ ve yumurtanın yarısını çırpın. Yufkaları sosla yağlayıp kıymayla rulo yapın, tepsiye kıvırın. Kalan yumurtayı sürüp 180 °C fırında 35 dakika pişirin."
+  },
+  {
+   "id": "firinda-sebzeli-somon",
+   "nombre": "Fırında sebzeli somon",
+   "tipo": "ambas",
+   "minutos": 35,
+   "ingredientes": ["Somon: 400 g", "Patates: 2", "Kabak: 1", "Havuç: 1", "Limon: 1", "Dereotu", "Zeytinyağı", "Tuz", "Karabiber"],
+   "pasos": "Sebzeleri doğrayıp zeytinyağı ve tuzla tepsiye yayın, 200 °C fırında 15 dakika pişirin. Somonu limon ve dereotuyla tatlandırıp ekleyin, 15 dakika daha pişirin."
+  },
+  {
+   "id": "hamsi-tava",
+   "nombre": "Hamsi tava",
+   "tipo": "cena",
+   "minutos": 30,
+   "ingredientes": ["Hamsi: 500 g", "Mısır unu: ½ su bardağı", "Ayçiçek yağı", "Kırmızı soğan: 1", "Roka", "Limon: 1", "Tuz"],
+   "pasos": "Hamsileri temizleyip tuzlayın, mısır ununa bulayın. Kızgın yağda iki yüzünü kızartın. Kırmızı soğan, roka ve limonla servis edin."
+  },
+  {
+   "id": "levrek-bugulama",
+   "nombre": "Levrek buğulama",
+   "tipo": "ambas",
+   "minutos": 30,
+   "ingredientes": ["Levrek: 2", "Domates: 2", "Sivri biber: 2", "Soğan: 1", "Sarımsak: 2 diş", "Mantar: 100 g", "Limon: 1", "Zeytinyağı", "Maydanoz", "Tuz"],
+   "pasos": "Tencereye soğan, biber, mantar ve sarımsağı dizin, üzerine balığı ve domates dilimlerini koyun. Limon suyu, zeytinyağı ve yarım su bardağı su ekleyip kapağı kapalı 20 dakika pişirin."
+  },
+  {
+   "id": "firinda-kofte-patates",
+   "nombre": "Fırında köfte patates",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Dana kıyma: 300 g", "Patates: 3", "Soğan: 1", "Domates: 2", "Sivri biber: 3", "Ekmek kırıntısı: 3 yemek kaşığı", "Domates salçası: 1 yemek kaşığı", "Kimyon", "Tuz", "Karabiber"],
+   "pasos": "Kıymayı rendelenmiş soğan, ekmek kırıntısı ve baharatlarla yoğurun. Tepsiye köfte, dilim patates, domates ve biberleri dizin. Salçalı suyu dökün ve 200 °C fırında 40 dakika pişirin."
+  },
+  {
+   "id": "tavuk-durum",
+   "nombre": "Tavuk dürüm",
+   "tipo": "comida",
+   "minutos": 25,
+   "ingredientes": ["Tavuk göğsü: 300 g", "Lavaş: 2", "Domates: 1", "Marul", "Turşu", "Yoğurt: 3 yemek kaşığı", "Sarımsak: 1 diş", "Pul biber", "Kimyon", "Tuz"],
+   "pasos": "Tavuğu ince şeritler halinde doğrayıp baharatlarla soteleyin. Yoğurdu sarımsakla karıştırın. Lavaşa tavuk, marul, domates, turşu ve sosu koyup dürün."
+  },
+  {
+   "id": "zeytinyagli-biber-dolmasi",
+   "nombre": "Zeytinyağlı biber dolması",
+   "tipo": "ambas",
+   "minutos": 45,
+   "ingredientes": ["Dolmalık biber: 6", "Baldo pirinç: ¾ su bardağı", "Soğan: 2", "Domates: 1", "Çam fıstığı: 1 yemek kaşığı", "Kuru üzüm: 1 yemek kaşığı", "Nane", "Tarçın", "Yenibahar", "Zeytinyağı: ⅓ su bardağı", "Limon: 1", "Tuz"],
+   "pasos": "Soğanı zeytinyağında kavurun, fıstık, pirinç, üzüm ve baharatları ekleyin, yarım su bardağı suyla 5 dakika pişirin. Biberleri doldurup domates dilimiyle kapatın. Tencereye dizip 1 su bardağı su ve limonla kısık ateşte 35 dakika pişirin."
+  },
+  {
+   "id": "etli-biber-dolmasi",
+   "nombre": "Etli biber dolması",
+   "tipo": "cena",
+   "minutos": 50,
+   "ingredientes": ["Dolmalık biber: 6", "Dana kıyma: 200 g", "Baldo pirinç: ½ su bardağı", "Soğan: 1", "Domates salçası: 1 yemek kaşığı", "Nane", "Tuz", "Karabiber", "Yoğurt"],
+   "pasos": "Kıyma, pirinç, rendelenmiş soğan, yarım salça, nane ve baharatları yoğurun. Biberleri doldurup tencereye dizin. Kalan salçalı suyu ekleyip 40 dakika pişirin. Yoğurtla servis edin."
+  },
+  {
+   "id": "mercimek-koftesi",
+   "nombre": "Mercimek köftesi",
+   "tipo": "ambas",
+   "minutos": 40,
+   "ingredientes": ["Kırmızı mercimek: 1 su bardağı", "Köftelik bulgur: 1 su bardağı", "Soğan: 1", "Domates salçası: 1 yemek kaşığı", "Biber salçası: 1 yemek kaşığı", "Taze soğan: 3", "Maydanoz", "Kimyon", "Pul biber", "Zeytinyağı: 3 yemek kaşığı", "Marul", "Limon: 1", "Tuz"],
+   "pasos": "Mercimeği 2,5 su bardağı suda haşlayın, sıcakken bulguru ekleyip kapağı kapatın. Soğanı zeytinyağında kavurup salçaları ekleyin, karışıma katın. Yeşillik ve baharatlarla yoğurup şekil verin. Marul ve limonla servis edin."
+  },
+  {
+   "id": "hunkar-begendi",
+   "nombre": "Hünkar beğendi",
+   "tipo": "cena",
+   "minutos": 45,
+   "ingredientes": ["Kuşbaşı et: 300 g", "Patlıcan: 3", "Soğan: 1", "Domates: 1", "Tereyağı: 2 yemek kaşığı", "Un: 2 yemek kaşığı", "Süt: 1 su bardağı", "Kaşar peyniri: 50 g", "Tuz"],
+   "pasos": "Eti soğanla kavurup domates ve suyla yumuşayana kadar pişirin. Patlıcanları közleyip doğrayın. Tereyağında unu kavurun, patlıcan ve sütü ekleyip koyulaştırın, kaşarı katın. Beğendinin üzerine eti koyarak servis edin."
+  },
+  {
+   "id": "firin-makarna",
+   "nombre": "Fırın makarna",
+   "tipo": "ambas",
+   "minutos": 30,
+   "ingredientes": ["Makarna: 250 g", "Süt: 1 su bardağı", "Yumurta: 2", "Kaşar peyniri: 100 g", "Beyaz peynir: 50 g", "Tereyağı: 1 yemek kaşığı", "Tuz"],
+   "pasos": "Makarnayı haşlayıp süzün. Süt ve yumurtayı çırpın, peynirlerin yarısını katın. Makarnayla karıştırıp yağlanmış kaba alın, kalan kaşarı serpin. 180 °C fırında 25 dakika pişirin."
+  },
+  {
+   "id": "yogurtlu-makarna",
+   "nombre": "Yoğurtlu makarna",
+   "tipo": "comida",
+   "minutos": 25,
+   "ingredientes": ["Makarna: 250 g", "Yoğurt: 1 su bardağı", "Sarımsak: 1 diş", "Tereyağı: 1 yemek kaşığı", "Pul biber", "Kuru nane", "Tuz"],
+   "pasos": "Makarnayı haşlayın. Yoğurdu sarımsakla karıştırıp makarnanın üzerine dökün. Tereyağında pul biber ve naneyi kızdırıp gezdirin."
+  },
+  {
+   "id": "tas-kebabi",
+   "nombre": "Tas kebabı",
+   "tipo": "cena",
+   "minutos": 50,
+   "ingredientes": ["Kuşbaşı et: 400 g", "Soğan: 2", "Domates: 2", "Sivri biber: 2", "Domates salçası: 1 yemek kaşığı", "Tereyağı: 1 yemek kaşığı", "Kekik", "Karabiber", "Tuz"],
+   "pasos": "Eti tereyağında suyunu çekene kadar kavurun. Soğanı ve biberi ekleyin, ardından salçayı ve domatesi. 1,5 su bardağı sıcak su ekleyip kapağı kapalı et yumuşayana kadar 40 dakika pişirin. Pilavla servis edin."
+  },
+  {
+   "id": "orman-kebabi",
+   "nombre": "Orman kebabı",
+   "tipo": "ambas",
+   "minutos": 60,
+   "ingredientes": ["Kuşbaşı et: 400 g", "Patates: 2", "Havuç: 1", "Bezelye: ½ su bardağı", "Soğan: 1", "Domates salçası: 1 yemek kaşığı", "Tereyağı: 1 yemek kaşığı", "Defne yaprağı: 1", "Tuz", "Karabiber"],
+   "pasos": "Eti soğanla kavurun, salçayı ekleyin. Sıcak su ve defne yaprağıyla 30 dakika pişirin. Küp doğranmış patates, havuç ve bezelyeyi ekleyip sebzeler yumuşayana kadar pişirin."
+  },
+  {
+   "id": "tavuklu-pilav",
+   "nombre": "Tavuklu pilav",
+   "tipo": "cena",
+   "minutos": 45,
+   "ingredientes": ["Tavuk göğsü: 300 g", "Baldo pirinç: 1 su bardağı", "Nohut: ½ su bardağı", "Tereyağı: 1 yemek kaşığı", "Karabiber", "Tuz"],
+   "pasos": "Tavuğu tuzlu suda haşlayıp didikleyin, suyunu saklayın. Pirinci tereyağında kavurup 1,5 su bardağı tavuk suyu ile pişirin. Haşlanmış nohut ve tavuğu üzerine koyup karabiberle servis edin."
+  },
+  {
+   "id": "sucuklu-yumurta",
+   "nombre": "Sucuklu yumurta",
+   "tipo": "ambas",
+   "minutos": 30,
+   "ingredientes": ["Sucuk: 150 g", "Yumurta: 4", "Tereyağı: 1 tatlı kaşığı", "Ekmek", "Domates: 1", "Salatalık: 1"],
+   "pasos": "Sucuğu dilimleyip tavada tereyağında hafifçe çevirin. Yumurtaları kırıp beyazı pişene kadar bekleyin. Ekmek, domates ve salatalıkla servis edin."
+  },
+  {
+   "id": "patates-salatasi",
+   "nombre": "Patates salatası",
+   "tipo": "comida",
+   "minutos": 30,
+   "ingredientes": ["Patates: 4", "Kırmızı soğan: 1", "Taze soğan: 3", "Maydanoz", "Dereotu", "Limon: 1", "Zeytinyağı: 3 yemek kaşığı", "Pul biber", "Tuz"],
+   "pasos": "Patatesleri haşlayıp küp doğrayın. Doğranmış soğanlar ve yeşilliklerle karıştırın. Limon, zeytinyağı, pul biber ve tuzla tatlandırın."
+  },
+  {
+   "id": "pirasa-yemegi",
+   "nombre": "Pırasa yemeği",
+   "tipo": "ambas",
+   "minutos": 40,
+   "ingredientes": ["Pırasa: 3", "Havuç: 1", "Baldo pirinç: 2 yemek kaşığı", "Limon: ½", "Zeytinyağı: ¼ su bardağı", "Toz şeker: 1 çay kaşığı", "Tuz"],
+   "pasos": "Pırasaları halka, havucu dilim doğrayın. Zeytinyağında 5 dakika çevirin, pirinç, şeker, tuz ve 1 su bardağı suyu ekleyip kısık ateşte 30 dakika pişirin. Limonla servis edin."
+  },
+  {
+   "id": "firinda-tavuk-kanat",
+   "nombre": "Fırında tavuk kanat",
+   "tipo": "cena",
+   "minutos": 45,
+   "ingredientes": ["Tavuk kanat: 700 g", "Yoğurt: 3 yemek kaşığı", "Domates salçası: 1 yemek kaşığı", "Zeytinyağı: 2 yemek kaşığı", "Pul biber", "Kekik", "Sarımsak: 2 diş", "Patates: 2", "Tuz"],
+   "pasos": "Kanatları yoğurt, salça, zeytinyağı, sarımsak ve baharatlarla 15 dakika marine edin. Doğranmış patatesle tepsiye dizip 200 °C fırında 35 dakika pişirin."
+  },
+  {
+   "id": "kabak-dolmasi",
+   "nombre": "Kabak dolması",
+   "tipo": "ambas",
+   "minutos": 50,
+   "ingredientes": ["Kabak: 4", "Dana kıyma: 150 g", "Baldo pirinç: ⅓ su bardağı", "Soğan: 1", "Domates: 1", "Nane", "Domates salçası: 1 tatlı kaşığı", "Yoğurt", "Tuz", "Karabiber"],
+   "pasos": "Kabakları oyun. Kıyma, pirinç, rendelenmiş soğan, domates, nane ve baharatları yoğurup kabaklara doldurun. Tencereye dizip salçalı suyla 40 dakika pişirin. Yoğurtla servis edin."
+  },
+  {
+   "id": "kabak-mucver",
+   "nombre": "Kabak mücver",
+   "tipo": "comida",
+   "minutos": 30,
+   "ingredientes": ["Kabak: 3", "Yumurta: 2", "Un: ½ su bardağı", "Beyaz peynir: 100 g", "Taze soğan: 2", "Dereotu", "Ayçiçek yağı", "Yoğurt", "Tuz"],
+   "pasos": "Kabakları rendeleyip suyunu sıkın. Yumurta, un, peynir, soğan ve dereotuyla karıştırın. Kızgın yağda kaşıkla dökerek iki yüzünü kızartın. Yoğurtla servis edin."
+  },
+  {
+   "id": "karides-guvec",
+   "nombre": "Karides güveç",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Karides: 400 g", "Domates: 2", "Sivri biber: 2", "Sarımsak: 3 diş", "Mantar: 100 g", "Tereyağı: 1 yemek kaşığı", "Kaşar peyniri: 80 g", "Pul biber", "Tuz"],
+   "pasos": "Karidesleri tereyağında sarımsakla çevirin. Doğranmış domates, biber ve mantarı ekleyip 5 dakika pişirin. Güveç kabına alıp kaşar serpin, 200 °C fırında 10 dakika pişirin."
+  },
+  {
+   "id": "barbunya-pilaki",
+   "nombre": "Barbunya pilaki",
+   "tipo": "ambas",
+   "minutos": 40,
+   "ingredientes": ["Barbunya: 1 su bardağı", "Soğan: 1", "Havuç: 1", "Patates: 1", "Sarımsak: 2 diş", "Domates salçası: 1 yemek kaşığı", "Zeytinyağı: ⅓ su bardağı", "Toz şeker: 1 çay kaşığı", "Maydanoz", "Tuz"],
+   "pasos": "Barbunyayı bir gece ıslatıp yarı yumuşayana kadar haşlayın. Soğan ve sarımsağı zeytinyağında kavurun, salça, havuç ve patatesi ekleyin. Barbunya, şeker ve suyla 30 dakika pişirin. Soğuk servis edin."
+  },
+  {
+   "id": "cokertme-kebabi",
+   "nombre": "Çökertme kebabı",
+   "tipo": "cena",
+   "minutos": 30,
+   "ingredientes": ["Dana biftek: 300 g", "Patates: 3", "Süzme yoğurt: 1 su bardağı", "Sarımsak: 1 diş", "Domates salçası: 1 tatlı kaşığı", "Tereyağı: 1 yemek kaşığı", "Ayçiçek yağı", "Pul biber", "Tuz"],
+   "pasos": "Patatesleri kibrit gibi doğrayıp kızartın. Eti ince şeritler halinde doğrayıp tereyağında soteleyin, salçayı ekleyin. Tabağa patates, sarımsaklı yoğurt ve eti sırayla koyun."
+  },
+  {
+   "id": "domatesli-bulgur-salatasi",
+   "nombre": "Domatesli bulgur salatası",
+   "tipo": "comida",
+   "minutos": 25,
+   "ingredientes": ["Pilavlık bulgur: ¾ su bardağı", "Domates: 2", "Salatalık: 1", "Taze soğan: 2", "Maydanoz", "Nane", "Limon: 1", "Zeytinyağı", "Tuz"],
+   "pasos": "Bulguru haşlayıp soğutun. Küçük doğranmış sebzeler ve yeşilliklerle karıştırın. Limon, zeytinyağı ve tuzla tatlandırın."
+  },
+  {
+   "id": "arnavut-cigeri",
+   "nombre": "Arnavut ciğeri",
+   "tipo": "ambas",
+   "minutos": 35,
+   "ingredientes": ["Ciğer: 300 g", "Un: 3 yemek kaşığı", "Kimyon", "Kırmızı soğan: 1", "Maydanoz", "Sumak", "Patates: 2", "Ayçiçek yağı", "Tuz"],
+   "pasos": "Ciğeri küçük küp doğrayıp una bulayın ve kızgın yağda kısa sürede kızartın. Kızarmış küp patatesle karıştırın. Sumaklı soğan ve maydanozla servis edin."
+  },
+  {
+   "id": "firinda-cipura",
+   "nombre": "Fırında çipura",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Çipura: 2", "Limon: 1", "Sarımsak: 2 diş", "Defne yaprağı: 2", "Zeytinyağı", "Roka", "Kırmızı soğan: 1", "Tuz"],
+   "pasos": "Balıkların içine limon, sarımsak ve defne koyun, zeytinyağı ve tuz sürün. 200 °C fırında 25 dakika pişirin. Roka ve soğan salatasıyla servis edin."
+  },
+  {
+   "id": "kiymali-patates-oturtma",
+   "nombre": "Kıymalı patates oturtma",
+   "tipo": "ambas",
+   "minutos": 35,
+   "ingredientes": ["Patates: 3", "Dana kıyma: 200 g", "Soğan: 1", "Sivri biber: 2", "Domates: 1", "Domates salçası: 1 yemek kaşığı", "Ayçiçek yağı", "Tuz", "Karabiber"],
+   "pasos": "Patatesleri dilimleyip hafifçe kızartın. Kıymayı soğan, biber ve domatesle kavurun. Tepsiye patatesleri dizip üzerine kıymayı koyun, salçalı suyu döküp 180 °C fırında 20 dakika pişirin."
+  },
+  {
+   "id": "sigara-boregi",
+   "nombre": "Sigara böreği",
+   "tipo": "comida",
+   "minutos": 20,
+   "ingredientes": ["Yufka: 2", "Beyaz peynir: 150 g", "Maydanoz", "Ayçiçek yağı", "Domates: 1", "Salatalık: 1"],
+   "pasos": "Yufkaları üçgen dilimleyin. Ufalanmış peynir ve maydanozu geniş uca koyup sigara gibi sarın, ucunu suyla yapıştırın. Kızgın yağda kızartın. Domates ve salatalıkla servis edin."
+  },
+  {
+   "id": "tavuk-sis",
+   "nombre": "Tavuk şiş",
+   "tipo": "cena",
+   "minutos": 45,
+   "ingredientes": ["Tavuk göğsü: 400 g", "Yoğurt: 3 yemek kaşığı", "Domates salçası: 1 tatlı kaşığı", "Zeytinyağı: 2 yemek kaşığı", "Sarımsak: 2 diş", "Kekik", "Pul biber", "Sivri biber: 3", "Domates: 2", "Lavaş: 2", "Tuz"],
+   "pasos": "Tavuğu kuşbaşı doğrayıp yoğurt, salça, zeytinyağı, sarımsak ve baharatlarla 20 dakika marine edin. Şişlere dizin, ızgarada veya fırında 15 dakika pişirin. Biber, domates ve lavaşla servis edin."
+  },
+  {
+   "id": "yesil-mercimek-yemegi",
+   "nombre": "Yeşil mercimek yemeği",
+   "tipo": "ambas",
+   "minutos": 35,
+   "ingredientes": ["Yeşil mercimek: 1 su bardağı", "Soğan: 1", "Havuç: 1", "Baldo pirinç: 2 yemek kaşığı", "Domates salçası: 1 yemek kaşığı", "Zeytinyağı: 3 yemek kaşığı", "Pul biber", "Tuz"],
+   "pasos": "Soğan ve havucu zeytinyağında kavurun, salçayı ekleyin. Mercimek ve 4 su bardağı suyu ekleyip 20 dakika pişirin, pirinci ekleyip 10 dakika daha pişirin."
+  },
+  {
+   "id": "humus-ve-sebze",
+   "nombre": "Humus ve sebze",
+   "tipo": "comida",
+   "minutos": 25,
+   "ingredientes": ["Nohut: 1 su bardağı", "Tahin: 3 yemek kaşığı", "Limon: 1", "Sarımsak: 1 diş", "Kimyon", "Zeytinyağı", "Salatalık: 1", "Havuç: 1", "Pide: 1", "Tuz"],
+   "pasos": "Haşlanmış nohudu tahin, limon, sarımsak, kimyon ve biraz suyla pürüzsüz olana kadar çekin. Zeytinyağı gezdirin. Çubuk doğranmış sebzeler ve pideyle servis edin."
+  },
+  {
+   "id": "firinda-kuzu-incik",
+   "nombre": "Fırında kuzu incik",
+   "tipo": "cena",
+   "minutos": 50,
+   "ingredientes": ["Kuzu incik: 2", "Soğan: 2", "Patates: 2", "Havuç: 1", "Domates salçası: 1 yemek kaşığı", "Sarımsak: 4 diş", "Kekik", "Defne yaprağı: 2", "Tuz", "Karabiber"],
+   "pasos": "İncikleri tencerede her tarafı kızarana kadar mühürleyin. Soğan, sarımsak ve salçayı ekleyin, sıcak su ve defneyle 1,5 saat kısık ateşte pişirin. Patates ve havucu ekleyip fırında 30 dakika daha pişirin."
+  },
+  {
+   "id": "tavuklu-sebzeli-eriste",
+   "nombre": "Tavuklu sebzeli erişte",
+   "tipo": "ambas",
+   "minutos": 30,
+   "ingredientes": ["Erişte: 200 g", "Tavuk göğsü: 250 g", "Kapya biber: 1", "Mantar: 100 g", "Soğan: 1", "Tereyağı: 1 yemek kaşığı", "Tuz", "Karabiber"],
+   "pasos": "Erişteyi haşlayın. Tavuğu şerit doğrayıp tereyağında soteleyin, soğan, biber ve mantarı ekleyin. Erişteyle karıştırıp karabiberle servis edin."
+  },
+  {
+   "id": "peynirli-omlet",
+   "nombre": "Peynirli omlet",
+   "tipo": "comida",
+   "minutos": 20,
+   "ingredientes": ["Yumurta: 4", "Beyaz peynir: 80 g", "Maydanoz", "Tereyağı: 1 tatlı kaşığı", "Domates: 1", "Siyah zeytin", "Ekmek"],
+   "pasos": "Yumurtaları çırpıp ufalanmış peynir ve maydanozu ekleyin. Tereyağında iki yüzünü pişirin. Domates, zeytin ve ekmekle servis edin."
+  },
+  {
+   "id": "kalamar-tava",
+   "nombre": "Kalamar tava",
+   "tipo": "cena",
+   "minutos": 35,
+   "ingredientes": ["Kalamar: 400 g", "Un: ½ su bardağı", "Maden suyu: ½ su bardağı", "Ayçiçek yağı", "Limon: 1", "Roka", "Tuz"],
+   "pasos": "Kalamarları halka doğrayın. Un, tuz ve maden suyuyla akışkan bir hamur yapın. Kalamarları hamura batırıp kızgın yağda kızartın. Limon ve rokayla servis edin."
+  },
+  {
+   "id": "etli-kuru-bamya",
+   "nombre": "Etli kuru bamya",
+   "tipo": "ambas",
+   "minutos": 40,
+   "ingredientes": ["Bamya: 300 g", "Kuşbaşı et: 200 g", "Soğan: 1", "Domates: 2", "Domates salçası: 1 yemek kaşığı", "Limon: 1", "Tereyağı: 1 yemek kaşığı", "Tuz"],
+   "pasos": "Bamyaları limonlu suda bekletin. Eti tereyağında kavurup soğan ve salçayı ekleyin, sıcak suyla 20 dakika pişirin. Bamya ve domatesi ekleyip kısık ateşte 20 dakika daha pişirin."
+  },
+  {
+   "id": "ton-balikli-salata",
+   "nombre": "Ton balıklı salata",
+   "tipo": "comida",
+   "minutos": 25,
+   "ingredientes": ["Ton balığı konservesi: 1", "Marul: ½", "Domates: 2", "Salatalık: 1", "Mısır konservesi: ½", "Kırmızı soğan: 1", "Limon: 1", "Zeytinyağı", "Tuz"],
+   "pasos": "Sebzeleri doğrayın. Ton balığı ve mısırı ekleyin. Limon, zeytinyağı ve tuzla karıştırıp servis edin."
+  },
+  {
+   "id": "hamsili-pilav",
+   "nombre": "Hamsili pilav",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Hamsi: 400 g", "Baldo pirinç: 1 su bardağı", "Soğan: 1", "Çam fıstığı: 1 yemek kaşığı", "Kuru üzüm: 1 yemek kaşığı", "Dereotu", "Tarçın", "Yenibahar", "Tereyağı: 1 yemek kaşığı", "Tuz"],
+   "pasos": "İç pilavı hazırlayın: soğanı tereyağında kavurun, fıstık, pirinç, üzüm ve baharatlarla 1,5 su bardağı suda pişirin. Yağlanmış kalıba temizlenmiş hamsileri dizin, pilavı doldurup üzerini hamsiyle kapatın. 200 °C fırında 20 dakika pişirin."
+  },
+  {
+   "id": "kasarli-tost-ve-corba",
+   "nombre": "Kaşarlı tost ve çorba",
+   "tipo": "ambas",
+   "minutos": 30,
+   "ingredientes": ["Tam buğday ekmeği: 4", "Kaşar peyniri: 100 g", "Sucuk: 50 g", "Tereyağı", "Kırmızı mercimek: ½ su bardağı", "Soğan: 1", "Tuz"],
+   "pasos": "Mercimeği soğanla 4 su bardağı suda 25 dakika pişirip ezin. Ekmeklerin arasına kaşar ve sucuk koyup tereyağıyla tost makinesinde veya tavada kızartın."
+  },
+  {
+   "id": "izmir-kofte",
+   "nombre": "İzmir köfte",
+   "tipo": "cena",
+   "minutos": 50,
+   "ingredientes": ["Dana kıyma: 300 g", "Patates: 3", "Sivri biber: 3", "Domates: 2", "Soğan: 1", "Ekmek kırıntısı: 3 yemek kaşığı", "Domates salçası: 1 yemek kaşığı", "Kimyon", "Ayçiçek yağı", "Tuz", "Karabiber"],
+   "pasos": "Kıymayı soğan, ekmek kırıntısı ve baharatlarla yoğurup uzun köfteler yapın, hafifçe kızartın. Patatesleri parmak doğrayıp kızartın. Tepsiye köfte, patates, biber ve domatesi dizin, salçalı suyu dökün. 190 °C fırında 25 dakika pişirin."
+  },
+  {
+   "id": "eksili-kofte",
+   "nombre": "Ekşili köfte",
+   "tipo": "ambas",
+   "minutos": 45,
+   "ingredientes": ["Dana kıyma: 250 g", "Baldo pirinç: 3 yemek kaşığı", "Soğan: 1", "Havuç: 1", "Patates: 1", "Un: 2 yemek kaşığı", "Yumurta: 1", "Limon: 1", "Maydanoz", "Tuz", "Karabiber"],
+   "pasos": "Kıyma, pirinç, rendelenmiş soğan ve baharatlarla küçük köfteler yapıp una bulayın. Doğranmış havuç ve patatesi 5 su bardağı suda 10 dakika kaynatın, köfteleri ekleyip 20 dakika pişirin. Yumurta ve limonla terbiye yapıp ekleyin."
+  },
+  {
+   "id": "tarhana-corbasi",
+   "nombre": "Tarhana çorbası",
+   "tipo": "comida",
+   "minutos": 40,
+   "ingredientes": ["Tarhana: 3 yemek kaşığı", "Domates salçası: 1 tatlı kaşığı", "Tereyağı: 1 yemek kaşığı", "Sarımsak: 1 diş", "Kuru nane", "Tuz"],
+   "pasos": "Tarhanayı bir su bardağı suda 10 dakika bekletin. Tereyağında salça ve sarımsağı kavurun, tarhanayı ve 4 su bardağı suyu ekleyip karıştırarak 15 dakika pişirin. Naneyle servis edin."
+  },
+  {
+   "id": "kiymali-pide",
+   "nombre": "Kıymalı pide",
+   "tipo": "ambas",
+   "minutos": 40,
+   "ingredientes": ["Pide: 2", "Dana kıyma: 200 g", "Soğan: 1", "Domates: 1", "Sivri biber: 2", "Maydanoz", "Yumurta: 1", "Tereyağı: 1 yemek kaşığı", "Tuz", "Karabiber"],
+   "pasos": "Kıymayı ince doğranmış soğan, domates, biber, maydanoz ve baharatlarla karıştırın. Pidelerin üzerine yayın. 220 °C fırında 15 dakika pişirin, üzerine tereyağı sürün."
+  },
+  {
+   "id": "ev-usulu-iskender",
+   "nombre": "Ev usulü İskender",
+   "tipo": "cena",
+   "minutos": 30,
+   "ingredientes": ["Dana biftek: 300 g", "Pide: 1", "Domates salçası: 1 yemek kaşığı", "Tereyağı: 2 yemek kaşığı", "Süzme yoğurt: 1 su bardağı", "Sivri biber: 2", "Domates: 1", "Tuz"],
+   "pasos": "Eti çok ince şeritler halinde doğrayıp tavada soteleyin. Pideyi küp doğrayıp tabağa yayın. Salçayı biraz su ve tereyağıyla sos yapıp pidelerin üzerine dökün. Eti, yoğurdu ve közlenmiş biber-domatesi ekleyin, üzerine kızgın tereyağı gezdirin."
+  },
+  {
+   "id": "ali-nazik",
+   "nombre": "Ali nazik",
+   "tipo": "ambas",
+   "minutos": 40,
+   "ingredientes": ["Dana kıyma: 250 g", "Patlıcan: 3", "Süzme yoğurt: 1 su bardağı", "Sarımsak: 2 diş", "Soğan: 1", "Domates salçası: 1 tatlı kaşığı", "Tereyağı: 1 yemek kaşığı", "Pul biber", "Tuz"],
+   "pasos": "Patlıcanları közleyip kabuklarını soyun, doğrayın ve sarımsaklı yoğurtla karıştırın. Kıymayı soğan ve salçayla kavurun. Yoğurtlu patlıcanın üzerine kıymayı koyup pul biberli tereyağı gezdirin."
+  },
+  {
+   "id": "saksuka",
+   "nombre": "Şakşuka",
+   "tipo": "comida",
+   "minutos": 30,
+   "ingredientes": ["Patlıcan: 2", "Kabak: 1", "Patates: 1", "Domates: 2", "Sarımsak: 2 diş", "Domates salçası: 1 tatlı kaşığı", "Ayçiçek yağı", "Zeytinyağı", "Tuz"],
+   "pasos": "Patlıcan, kabak ve patatesi küp doğrayıp kızartın. Zeytinyağında sarımsak, salça ve rendelenmiş domatesle sos hazırlayın. Kızarmış sebzelerin üzerine döküp ılık servis edin."
+  },
+  {
+   "id": "cilbir",
+   "nombre": "Çılbır",
+   "tipo": "ambas",
+   "minutos": 30,
+   "ingredientes": ["Yumurta: 4", "Süzme yoğurt: 1 su bardağı", "Sarımsak: 1 diş", "Tereyağı: 1 yemek kaşığı", "Pul biber", "Sirke: 1 yemek kaşığı", "Ekmek", "Tuz"],
+   "pasos": "Yoğurdu sarımsak ve tuzla karıştırıp tabaklara yayın. Sirkeli kaynar suda yumurtaları 3 dakika poşe edin ve yoğurdun üzerine koyun. Pul biberli tereyağı gezdirip ekmekle servis edin."
+  },
+  {
+   "id": "mantarli-tavuk",
+   "nombre": "Mantarlı tavuk",
+   "tipo": "cena",
+   "minutos": 45,
+   "ingredientes": ["Tavuk göğsü: 400 g", "Mantar: 250 g", "Soğan: 1", "Krema: ½ su bardağı", "Tereyağı: 1 yemek kaşığı", "Kaşar peyniri: 50 g", "Kekik", "Tuz", "Karabiber"],
+   "pasos": "Tavuğu doğrayıp tereyağında soteleyin. Soğan ve mantarı ekleyin, suyunu çekene kadar pişirin. Kremayı ekleyip 5 dakika kaynatın, kaşar serpip eritin. Pilav veya makarnayla servis edin."
+  },
+  {
+   "id": "kiymali-ispanak",
+   "nombre": "Kıymalı ıspanak",
+   "tipo": "ambas",
+   "minutos": 35,
+   "ingredientes": ["Ispanak: 500 g", "Dana kıyma: 150 g", "Soğan: 1", "Domates salçası: 1 tatlı kaşığı", "Baldo pirinç: 2 yemek kaşığı", "Tereyağı: 1 yemek kaşığı", "Yoğurt", "Tuz"],
+   "pasos": "Kıymayı soğanla kavurun, salçayı ekleyin. Doğranmış ıspanak, pirinç ve yarım su bardağı suyu ekleyip 15 dakika pişirin. Yoğurtla servis edin."
+  },
+  {
+   "id": "firinda-karnabahar",
+   "nombre": "Fırında karnabahar",
+   "tipo": "cena",
+   "minutos": 45,
+   "ingredientes": ["Karnabahar: 1", "Süt: 1,5 su bardağı", "Un: 2 yemek kaşığı", "Tereyağı: 2 yemek kaşığı", "Kaşar peyniri: 100 g", "Tuz", "Karabiber"],
+   "pasos": "Karnabaharı çiçeklerine ayırıp 5 dakika haşlayın. Tereyağında unu kavurup sütü ekleyin ve koyulaştırın. Karnabaharı kaba dizip sosu ve kaşarı üzerine koyun. 200 °C fırında 20 dakika pişirin."
+  },
+  {
+   "id": "zeytinyagli-lahana-sarmasi",
+   "nombre": "Zeytinyağlı lahana sarması",
+   "tipo": "ambas",
+   "minutos": 60,
+   "ingredientes": ["Lahana: ½", "Baldo pirinç: ¾ su bardağı", "Soğan: 2", "Domates salçası: 1 yemek kaşığı", "Nane", "Pul biber", "Zeytinyağı: ⅓ su bardağı", "Limon: 1", "Tuz"],
+   "pasos": "Lahana yapraklarını haşlayın. Soğanı zeytinyağında kavurup salça, pirinç ve baharatları ekleyin. Yapraklara harç koyup sarın, tencereye dizin. Limon ve 1,5 su bardağı suyla kısık ateşte 45 dakika pişirin."
+  },
+  {
+   "id": "gavurdagi-salatasi",
+   "nombre": "Gavurdağı salatası",
+   "tipo": "comida",
+   "minutos": 25,
+   "ingredientes": ["Domates: 3", "Salatalık: 1", "Sivri biber: 2", "Kırmızı soğan: 1", "Ceviz içi: ½ su bardağı", "Maydanoz", "Nar ekşisi: 2 yemek kaşığı", "Zeytinyağı: 2 yemek kaşığı", "Sumak", "Tuz"],
+   "pasos": "Sebzeleri çok küçük doğrayın, cevizi iri kırın. Nar ekşisi, zeytinyağı, sumak ve tuzla karıştırın."
+  },
+  {
+   "id": "patlican-kebabi",
+   "nombre": "Patlıcan kebabı",
+   "tipo": "cena",
+   "minutos": 35,
+   "ingredientes": ["Patlıcan: 2", "Dana kıyma: 300 g", "Soğan: 1", "Domates: 2", "Sivri biber: 3", "Pul biber", "Kimyon", "Tuz", "Lavaş: 2"],
+   "pasos": "Kıymayı rendelenmiş soğan ve baharatlarla yoğurup ceviz büyüklüğünde köfteler yapın. Kalın dilimlenmiş patlıcanla şişlere dizin. Domates ve biberle birlikte fırında veya ızgarada 25 dakika pişirin. Lavaşla servis edin."
+  },
+  {
+   "id": "taze-fasulyeli-kuzu",
+   "nombre": "Taze fasulyeli kuzu",
+   "tipo": "ambas",
+   "minutos": 50,
+   "ingredientes": ["Taze fasulye: 400 g", "Kuzu kıyma: 150 g", "Soğan: 1", "Domates: 2", "Domates salçası: 1 tatlı kaşığı", "Tereyağı: 1 yemek kaşığı", "Tuz"],
+   "pasos": "Kıymayı tereyağında soğanla kavurun, salçayı ekleyin. Fasulye, domates ve 1 su bardağı suyu ekleyip kapağı kapalı 35 dakika pişirin."
+  },
+  {
+   "id": "mercimekli-bulgur-pilavi",
+   "nombre": "Mercimekli bulgur pilavı",
+   "tipo": "comida",
+   "minutos": 30,
+   "ingredientes": ["Yeşil mercimek: ½ su bardağı", "Pilavlık bulgur: 1 su bardağı", "Soğan: 2", "Tereyağı: 2 yemek kaşığı", "Yoğurt", "Tuz", "Karabiber"],
+   "pasos": "Mercimeği yarı yumuşayana kadar haşlayın. Bir soğanı tereyağında kavurup bulguru, mercimeği ve 2 su bardağı sıcak suyu ekleyin, suyunu çekene kadar pişirin. Diğer soğanı ince doğrayıp kızartın, pilavın üzerine koyun. Yoğurtla servis edin."
+  },
+  {
+   "id": "balik-corbasi",
+   "nombre": "Balık çorbası",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Mezgit: 300 g", "Patates: 1", "Havuç: 1", "Soğan: 1", "Sarımsak: 1 diş", "Limon: 1", "Yumurta: 1", "Un: 1 yemek kaşığı", "Zeytinyağı: 2 yemek kaşığı", "Maydanoz", "Tuz"],
+   "pasos": "Balığı 5 su bardağı suda haşlayıp kılçıklarını ayıklayın. Suya doğranmış sebzeleri ekleyip 15 dakika pişirin. Yumurta, un ve limonla terbiye yapıp ekleyin, balığı ve maydanozu katın."
+  },
+  {
+   "id": "tavuk-kavurma",
+   "nombre": "Tavuk kavurma",
+   "tipo": "ambas",
+   "minutos": 45,
+   "ingredientes": ["Tavuk but: 500 g", "Soğan: 1", "Kapya biber: 1", "Sivri biber: 2", "Domates: 1", "Tereyağı: 1 yemek kaşığı", "Kekik", "Pul biber", "Tuz"],
+   "pasos": "Tavuğu kemiklerinden ayırıp doğrayın, kendi suyunu çekene kadar tereyağında kavurun. Soğan ve biberleri ekleyin, domatesi ekleyip 10 dakika pişirin. Bulgur pilavıyla servis edin."
+  },
+  {
+   "id": "kumpir",
+   "nombre": "Kumpir",
+   "tipo": "comida",
+   "minutos": 30,
+   "ingredientes": ["Patates: 2", "Tereyağı: 1 yemek kaşığı", "Kaşar peyniri: 80 g", "Mısır konservesi: ½", "Turşu", "Siyah zeytin", "Dana sosis: 2", "Ketçap", "Mayonez"],
+   "pasos": "Patatesleri folyoya sarıp 200 °C fırında 60 dakika pişirin. Ortadan yarıp içini tereyağı ve kaşarla ezin. Mısır, doğranmış turşu, zeytin, kızarmış sosis ve soslarla doldurun."
+  },
+  {
+   "id": "sebzeli-kuskus-ve-kofte",
+   "nombre": "Sebzeli kuskus ve köfte",
+   "tipo": "cena",
+   "minutos": 35,
+   "ingredientes": ["Kuskus: 1 su bardağı", "Dana kıyma: 250 g", "Kapya biber: 1", "Bezelye: ½ su bardağı", "Havuç: 1", "Tereyağı: 1 yemek kaşığı", "Kimyon", "Tuz"],
+   "pasos": "Kıymayı baharatlarla yoğurup küçük köfteler yapın ve tavada pişirin. Havuç, biber ve bezelyeyi tereyağında soteleyin, kuskusu ve 1,5 su bardağı sıcak suyu ekleyip demlendirin. Köftelerle servis edin."
+  },
+  {
+   "id": "etli-taze-bezelye",
+   "nombre": "Etli taze bezelye",
+   "tipo": "ambas",
+   "minutos": 50,
+   "ingredientes": ["Bezelye: 400 g", "Kuşbaşı et: 200 g", "Patates: 1", "Havuç: 1", "Soğan: 1", "Domates salçası: 1 tatlı kaşığı", "Tereyağı: 1 yemek kaşığı", "Dereotu", "Tuz"],
+   "pasos": "Eti tereyağında kavurup soğan ve salçayı ekleyin, sıcak suyla 25 dakika pişirin. Bezelye, patates ve havucu ekleyip 20 dakika daha pişirin. Dereotuyla servis edin."
+  },
+  {
+   "id": "kahvalti-tabagi",
+   "nombre": "Kahvaltı tabağı",
+   "tipo": "comida",
+   "minutos": 20,
+   "ingredientes": ["Yumurta: 4", "Beyaz peynir: 100 g", "Kaşar peyniri: 60 g", "Siyah zeytin", "Yeşil zeytin", "Domates: 2", "Salatalık: 1", "Bal", "Tereyağı", "Simit: 2"],
+   "pasos": "Yumurtaları rafadan veya katı haşlayın. Peynirler, zeytinler, dilimlenmiş domates ve salatalık, bal ve tereyağıyla tabakları hazırlayın. Taze simitle servis edin."
+  },
+  {
+   "id": "firinda-mezgit-ve-sebze",
+   "nombre": "Fırında mezgit ve sebze",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Mezgit: 500 g", "Patates: 2", "Soğan: 1", "Domates: 2", "Sivri biber: 2", "Limon: 1", "Zeytinyağı", "Defne yaprağı: 2", "Tuz"],
+   "pasos": "Patatesleri ince dilimleyip tepsiye yayın, üzerine soğan, domates ve biberi dizin. Balıkları koyup limon, zeytinyağı, defne ve tuz ekleyin. 200 °C fırında 30 dakika pişirin."
+  },
+  {
+   "id": "patatesli-yumurta",
+   "nombre": "Patatesli yumurta",
+   "tipo": "ambas",
+   "minutos": 35,
+   "ingredientes": ["Patates: 3", "Yumurta: 4", "Soğan: 1", "Ayçiçek yağı", "Pul biber", "Tuz"],
+   "pasos": "Patatesleri küp doğrayıp soğanla birlikte yağda kızartın. Yumurtaları kırıp karıştırarak pişirin. Pul biber ve tuzla servis edin."
+  },
+  {
+   "id": "sulu-kofte",
+   "nombre": "Sulu köfte",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Dana kıyma: 250 g", "Baldo pirinç: 2 yemek kaşığı", "Soğan: 1", "Patates: 2", "Domates salçası: 1 yemek kaşığı", "Un: 1 yemek kaşığı", "Kuru nane", "Tuz", "Karabiber"],
+   "pasos": "Kıyma, pirinç, rendelenmiş soğan ve baharatlarla fındık büyüklüğünde köfteler yapıp una bulayın. Salçayı yağda kavurun, 4 su bardağı su ve doğranmış patatesi ekleyin. Kaynayınca köfteleri ekleyip 25 dakika pişirin, naneyle servis edin."
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "version": 2,
+ "version": 3,
  "id": "id-ID",
  "pais": "ID",
  "idioma": "id-ID",
@@ -234,7 +234,8 @@
   "aqui": "Sudah di sini",
   "anadida_menu": "Masuk ke menu: {d} · {m}",
   "act_lista": "Versi baru Cook sudah diunduh.",
-  "act_reiniciar": "Mulai ulang"
+  "act_reiniciar": "Mulai ulang",
+  "f_internacional": "🌍 Internasional"
  },
  "unidades": {
   "por_defecto": "buah",
@@ -355,8 +356,8 @@
  "alergenos": {
   "gluten": {
    "nombre": "Gluten (gandum)",
-   "incluye": ["terigu", "=mi", "mie", "roti", "makaroni", "spageti", "kulit lumpia", "tepung bumbu", "cakwe", "biskuit", "wafer", "sereal", "oatmeal", "kecap asin", "kecap inggris", "saus tiram", "bumbu kari", "kari bubuk"],
-   "excluye": ["bihun", "soun", "kwetiau", "tepung beras", "tapioka", "maizena"]
+   "incluye": ["terigu", "=mi", "mie", "roti", "makaroni", "spageti", "kulit lumpia", "tepung bumbu", "cakwe", "biskuit", "wafer", "sereal", "oatmeal", "kecap asin", "kecap inggris", "saus tiram", "bumbu kari", "kari bubuk", "bulgur", "couscous", "lasagna", "kulit pastry", "roti pita"],
+   "excluye": ["bihun", "soun", "kwetiau", "tepung beras", "tapioka", "maizena", "kertas nasi"]
   },
   "crustaceos": {
    "nombre": "Krustasea",
@@ -372,7 +373,7 @@
   },
   "pescado": {
    "nombre": "Ikan",
-   "incluye": ["ikan", "teri", "sarden", "tuna", "tongkol", "kembung", "nila", "lele", "bandeng", "kakap", "kecap ikan", "siomay"]
+   "incluye": ["ikan", "=teri", "sarden", "tuna", "tongkol", "kembung", "nila", "lele", "bandeng", "kakap", "kecap ikan", "siomay"]
   },
   "cacahuete": {
    "nombre": "Kacang tanah",
@@ -923,13 +924,13 @@
    "id": "fruta",
    "nombre": "Sayur dan buah",
    "corto": "Sayur & buah",
-   "items": ["Bawang bombay|🧅", "Daun bawang|🧅", "Cabai rawit|🌶️", "Cabai hijau|🌶️", "Tomat|🍅", "Kentang|🥔", "Wortel|🥕", "Kol|🥬", "Sawi hijau|🥬", "Sawi putih|🥬", "Kangkung|🥬", "Bayam|🥬", "Selada|🥬", "Brokoli|🥦", "Kembang kol|🥦", "Buncis|🌱", "Kacang panjang|🌱", "Tauge|🌱", "Labu siam|🥒", "Terong|🍆", "Timun|🥒", "Jagung manis|🌽", "Jamur tiram|🍄", "Labu kuning|🎃", "Jahe|🌿", "Lengkuas|🌿", "Kunyit|🌿", "Kencur|🌿", "Serai|🌿", "Daun salam|🌿", "Daun jeruk|🌿", "Kemangi|🌿", "Seledri|🌿", "Daun pandan|🌿", "Jeruk nipis|🍋", "Jeruk limau|🍋", "Pisang|🍌", "Pepaya|🍈", "Mangga|🥭", "Nanas|🍍", "Semangka|🍉", "Melon|🍈", "Jeruk|🍊", "Apel|🍎", "Anggur|🍇", "Alpukat|🥑", "Salak|🍐", "Kelapa parut|🥥", "Melinjo|🌰", "Petai|🌱", "Paprika|🫑", "Daun pisang|🍃", "Nangka muda|🍈", "Tomat hijau|🍅", "Belimbing wuluh|🍏", "Jengkol|🌰", "Temu kunci|🌿", "Daun kari|🌿", "Daun kunyit|🌿", "Daun singkong|🥬", "Oyong|🥒", "Pare|🥒", "Jamur kancing|🍄", "Jamur kuping|🍄", "Bunga sedap malam|🌼"]
+   "items": ["Bawang bombay|🧅", "Daun bawang|🧅", "Cabai rawit|🌶️", "Cabai hijau|🌶️", "Tomat|🍅", "Kentang|🥔", "Wortel|🥕", "Kol|🥬", "Sawi hijau|🥬", "Sawi putih|🥬", "Kangkung|🥬", "Bayam|🥬", "Selada|🥬", "Brokoli|🥦", "Kembang kol|🥦", "Buncis|🌱", "Kacang panjang|🌱", "Tauge|🌱", "Labu siam|🥒", "Terong|🍆", "Timun|🥒", "Jagung manis|🌽", "Jamur tiram|🍄", "Labu kuning|🎃", "Jahe|🌿", "Lengkuas|🌿", "Kunyit|🌿", "Kencur|🌿", "Serai|🌿", "Daun salam|🌿", "Daun jeruk|🌿", "Kemangi|🌿", "Seledri|🌿", "Daun pandan|🌿", "Jeruk nipis|🍋", "Jeruk limau|🍋", "Pisang|🍌", "Pepaya|🍈", "Mangga|🥭", "Nanas|🍍", "Semangka|🍉", "Melon|🍈", "Jeruk|🍊", "Apel|🍎", "Anggur|🍇", "Alpukat|🥑", "Salak|🍐", "Kelapa parut|🥥", "Melinjo|🌰", "Petai|🌱", "Paprika|🫑", "Daun pisang|🍃", "Nangka muda|🍈", "Tomat hijau|🍅", "Belimbing wuluh|🍏", "Jengkol|🌰", "Temu kunci|🌿", "Daun kari|🌿", "Daun kunyit|🌿", "Daun singkong|🥬", "Oyong|🥒", "Pare|🥒", "Jamur kancing|🍄", "Jamur kuping|🍄", "Bunga sedap malam|🌼", "Zukini|🥒", "Peterseli|🌿", "Daun ketumbar|🌿", "Daun mint|🌿", "Dill|🌿", "Lobak|🥕", "Blueberry|🫐", "Delima|🍎", "Pir|🍐", "Jeruk lemon|🍋"]
   },
   {
    "id": "pan",
    "nombre": "Roti",
    "corto": "Roti",
-   "items": ["Roti tawar|🍞", "Roti gandum|🍞", "Roti manis|🥐", "Roti burger|🍞", "Tepung roti|🍞", "Cakwe|🥖", "Lontong|🍙", "Kulit lumpia|🫓"]
+   "items": ["Roti tawar|🍞", "Roti gandum|🍞", "Roti manis|🥐", "Roti burger|🍞", "Tepung roti|🍞", "Cakwe|🥖", "Lontong|🍙", "Kulit lumpia|🫓", "Tortila jagung|🫓", "Roti pita|🫓"]
   },
   {
    "id": "carne",
@@ -947,19 +948,19 @@
    "id": "lacteos",
    "nombre": "Telur, susu dan olahan",
    "corto": "Susu & telur",
-   "items": ["Susu UHT|🥛", "Susu kental manis|🥛", "Susu bubuk|🥛", "Yoghurt|🥛", "Keju|🧀", "Mentega|🧈", "Margarin|🧈", "Santan|🥥", "Telur bebek|🥚", "Telur puyuh|🥚", "Telur asin|🥚"]
+   "items": ["Susu UHT|🥛", "Susu kental manis|🥛", "Susu bubuk|🥛", "Yoghurt|🥛", "Keju|🧀", "Mentega|🧈", "Margarin|🧈", "Santan|🥥", "Telur bebek|🥚", "Telur puyuh|🥚", "Telur asin|🥚", "Krim masak|🥛", "Keju mozzarella|🧀", "Keju feta|🧀"]
   },
   {
    "id": "despensa",
    "nombre": "Sembako dan bahan kue",
    "corto": "Sembako",
-   "items": ["Beras merah|🍚", "Ketan|🍚", "Tepung terigu|🌾", "Tepung beras|🌾", "Tepung tapioka|🌾", "Tepung maizena|🌽", "Tepung bumbu|🌾", "Bihun|🍜", "Mi telur|🍜", "Soun|🍜", "Spageti|🍝", "Makaroni|🍝", "Kwetiau|🍜", "Kluwek|🌰", "Kari bubuk|🧂", "Merica hitam|🧂", "Gula merah|🍬", "Gula aren|🍬", "Kacang tanah|🥜", "Kacang hijau|🫘", "Kacang merah|🫘", "Kemiri|🌰", "Ketumbar|🧂", "Merica|🧂", "Jintan|🧂", "Pala|🧂", "Kayu manis|🧂", "Cengkih|🧂", "Kapulaga|🧂", "Bunga lawang|🧂", "Asam jawa|🍶", "Kaldu bubuk|🍲", "Bawang goreng|🧅", "Minyak kelapa|🥥", "Minyak wijen|🫒", "Ragi|🧂", "Baking powder|🧂", "Vanili|🧂", "Agar-agar|🍮", "Cabai kering|🌶️", "Wijen|🌰", "Minyak samin|🧈", "Misoa|🍜", "Koya|🧂", "Oncom|🫘"]
+   "items": ["Beras merah|🍚", "Ketan|🍚", "Tepung terigu|🌾", "Tepung beras|🌾", "Tepung tapioka|🌾", "Tepung maizena|🌽", "Tepung bumbu|🌾", "Bihun|🍜", "Mi telur|🍜", "Soun|🍜", "Spageti|🍝", "Makaroni|🍝", "Kwetiau|🍜", "Kluwek|🌰", "Kari bubuk|🧂", "Merica hitam|🧂", "Gula merah|🍬", "Gula aren|🍬", "Kacang tanah|🥜", "Kacang hijau|🫘", "Kacang merah|🫘", "Kemiri|🌰", "Ketumbar|🧂", "Merica|🧂", "Jintan|🧂", "Pala|🧂", "Kayu manis|🧂", "Cengkih|🧂", "Kapulaga|🧂", "Bunga lawang|🧂", "Asam jawa|🍶", "Kaldu bubuk|🍲", "Bawang goreng|🧅", "Minyak kelapa|🥥", "Minyak wijen|🫒", "Ragi|🧂", "Baking powder|🧂", "Vanili|🧂", "Agar-agar|🍮", "Cabai kering|🌶️", "Wijen|🌰", "Minyak samin|🧈", "Misoa|🍜", "Koya|🧂", "Oncom|🫘", "Minyak zaitun|🫒", "Paprika bubuk|🌶️", "Thyme kering|🌿", "Oregano kering|🌿", "Lentil merah|🥣", "Lentil hijau|🥣", "Kacang arab|🥣", "Bulgur|🌾", "Couscous|🌾", "Lembaran lasagna|🍝", "Kismis|🍇", "Nori|🍙", "Garam masala|🧂", "Kaldu ayam|🍲", "Kaldu sapi|🍲", "Kertas nasi|🍙"]
   },
   {
    "id": "conservas",
    "nombre": "Bumbu, saus dan kaleng",
    "corto": "Bumbu & saus",
-   "items": ["Kecap asin|🍶", "Kecap inggris|🍶", "Saus tiram|🍶", "Saus sambal|🥫", "Saus tomat|🥫", "Sambal terasi|🥫", "Terasi|🧂", "Petis|🍶", "Cuka|🍶", "Mayones|🥫", "Bumbu rendang instan|🥫", "Bumbu nasi goreng|🥫", "Bumbu kari|🥫", "Sarden kaleng|🥫", "Tuna kaleng|🥫", "Kacang polong kaleng|🥫"]
+   "items": ["Kecap asin|🍶", "Kecap inggris|🍶", "Saus tiram|🍶", "Saus sambal|🥫", "Saus tomat|🥫", "Sambal terasi|🥫", "Terasi|🧂", "Petis|🍶", "Cuka|🍶", "Mayones|🥫", "Bumbu rendang instan|🥫", "Bumbu nasi goreng|🥫", "Bumbu kari|🥫", "Sarden kaleng|🥫", "Tuna kaleng|🥫", "Kacang polong kaleng|🥫", "Zaitun hitam|🫒", "Zaitun hijau|🫒", "Mustard|🥫", "Pasta tomat|🍅", "Kecap ikan|🐟", "Saus hoisin|🥫", "Gochujang|🌶️", "Pasta kari hijau|🥫"]
   },
   {
    "id": "desayuno",
@@ -971,7 +972,7 @@
    "id": "aperitivos",
    "nombre": "Camilan",
    "corto": "Camilan",
-   "items": ["Kerupuk|🍘", "Keripik singkong|🍟", "Keripik kentang|🍟", "Emping|🍘", "Kacang atom|🥜", "Rempeyek|🍘"]
+   "items": ["Kerupuk|🍘", "Keripik singkong|🍟", "Keripik kentang|🍟", "Emping|🍘", "Kacang atom|🥜", "Rempeyek|🍘", "Kacang mete|🥜"]
   },
   {
    "id": "bebidas",
@@ -983,7 +984,7 @@
    "id": "congelados",
    "nombre": "Makanan beku",
    "corto": "Beku",
-   "items": ["Nugget ayam|🍗", "Sosis beku|🌭", "Bakso|🍡", "Kentang goreng beku|🍟", "Siomay beku|🥟", "Dimsum beku|🥟", "Es krim|🍦"]
+   "items": ["Nugget ayam|🍗", "Sosis beku|🌭", "Bakso|🍡", "Kentang goreng beku|🍟", "Siomay beku|🥟", "Dimsum beku|🥟", "Es krim|🍦", "Sayuran beku|🥦", "Kulit pastry|🥧"]
   },
   {
    "id": "limpieza",
@@ -3461,6 +3462,908 @@
    "minutos": 30,
    "ingredientes": ["Beras: 250 g", "Santan: 400 ml", "Daun salam: 2 lembar", "Serai: 1 batang", "Dada ayam: 200 g", "Bawang merah: 4 siung", "Bawang putih: 2 siung", "Kecap manis: 1 sdm", "Minyak goreng", "Garam"],
    "pasos": "Masak beras dengan santan, salam, serai, dan garam. Tumis ayam suwir dengan bawang dan kecap. Sajikan bersama."
+  }
+ ],
+ "recetas_internacionales": [
+  {
+   "id": "intl-es-tortilla-spanyol-telur-dadar-kentang",
+   "origen": "Spanyol",
+   "nombre": "Tortilla Spanyol (telur dadar kentang)",
+   "tipo": "ambas",
+   "minutos": 40,
+   "ingredientes": ["Kentang: 4", "Telur ayam: 5 butir", "Bawang bombay: 1", "Minyak zaitun", "Garam"],
+   "pasos": "Goreng irisan tipis kentang dan bawang dalam banyak minyak zaitun dengan api kecil sampai empuk. Tiriskan, campur dengan telur kocok dan garam, masak dadar di kedua sisi."
+  },
+  {
+   "id": "intl-es-paella-ayam-dan-sayuran",
+   "origen": "Spanyol",
+   "nombre": "Paella ayam dan sayuran",
+   "tipo": "ambas",
+   "minutos": 50,
+   "ingredientes": ["Beras: 1 gelas", "Paha ayam: 400 g", "Buncis: 100 g", "Paprika: 1", "Tomat: 2", "Paprika bubuk", "Kunyit", "Kaldu ayam: 3 gelas", "Bawang putih: 2 siung", "Minyak zaitun", "Garam"],
+   "pasos": "Goreng ayam di wajan lebar, tambahkan sayuran, bawang putih, tomat parut, dan paprika bubuk. Masukkan beras, kaldu panas, dan kunyit, masak 18 menit tanpa diaduk. Diamkan 5 menit."
+  },
+  {
+   "id": "intl-es-gazpacho-andalusia",
+   "origen": "Spanyol",
+   "nombre": "Gazpacho Andalusia",
+   "tipo": "comida",
+   "minutos": 15,
+   "ingredientes": ["Tomat: 6", "Paprika hijau: 1", "Timun: 1", "Bawang putih: 1 siung", "Roti tawar: 1 lembar", "Cuka: 2 sdm", "Minyak zaitun: 4 sdm", "Garam"],
+   "pasos": "Blender semua bahan dengan sedikit air dingin sampai halus. Saring bila suka dan dinginkan."
+  },
+  {
+   "id": "intl-es-pisto-tumis-sayur-spanyol-dengan-telur",
+   "origen": "Spanyol",
+   "nombre": "Pisto (tumis sayur Spanyol) dengan telur",
+   "tipo": "ambas",
+   "minutos": 40,
+   "ingredientes": ["Zukini: 1", "Terong: 1", "Paprika: 2", "Bawang bombay: 1", "Tomat: 4", "Telur ayam: 2 butir", "Minyak zaitun", "Garam"],
+   "pasos": "Tumis bawang dan paprika, tambahkan terong dan zukini potong dadu, lalu tomat. Masak 25 menit, sajikan dengan telur ceplok."
+  },
+  {
+   "id": "intl-es-albondigas-bola-daging-saus-spanyol",
+   "origen": "Spanyol",
+   "nombre": "Albóndigas (bola daging saus Spanyol)",
+   "tipo": "cena",
+   "minutos": 50,
+   "ingredientes": ["Daging giling: 350 g", "Telur ayam: 1 butir", "Tepung roti: 3 sdm", "Bawang putih: 2 siung", "Peterseli", "Bawang bombay: 1", "Wortel: 1", "Tomat: 2", "Tepung terigu", "Kaldu sapi: 1 ¼ gelas", "Kentang: 2", "Minyak zaitun", "Garam"],
+   "pasos": "Campur daging dengan telur, tepung roti, bawang putih, dan peterseli, bentuk bola, balur tepung dan goreng. Buat saus dari bawang, wortel, dan tomat, blender dengan kaldu, masak bola daging di dalamnya 20 menit. Sajikan dengan kentang goreng."
+  },
+  {
+   "id": "intl-es-ayam-bawang-putih-ala-spanyol-pollo-al-ajillo",
+   "origen": "Spanyol",
+   "nombre": "Ayam bawang putih ala Spanyol (pollo al ajillo)",
+   "tipo": "cena",
+   "minutos": 35,
+   "ingredientes": ["Paha ayam: 600 g", "Bawang putih: 8 siung", "Daun salam: 1 lembar", "Thyme kering", "Jeruk lemon: 1", "Kaldu ayam: ⅔ gelas", "Peterseli", "Minyak zaitun", "Garam"],
+   "pasos": "Goreng potongan ayam yang diberi garam. Masukkan bawang putih utuh, daun salam, dan thyme, tuang kaldu dan air lemon, masak 20 menit sampai menyusut. Sajikan dengan peterseli."
+  },
+  {
+   "id": "intl-es-udang-bawang-putih-gambas-al-ajillo",
+   "origen": "Spanyol",
+   "nombre": "Udang bawang putih (gambas al ajillo)",
+   "tipo": "ambas",
+   "minutos": 15,
+   "ingredientes": ["Udang: 350 g", "Bawang putih: 5 siung", "Cabai kering: 1 sdt", "Peterseli", "Roti tawar", "Minyak zaitun", "Garam"],
+   "pasos": "Panaskan banyak minyak zaitun dengan irisan bawang putih dan cabai. Masukkan udang kupas dengan garam 2 menit. Sajikan di wajan dengan peterseli dan roti."
+  },
+  {
+   "id": "intl-es-sup-lentil-spanyol",
+   "origen": "Spanyol",
+   "nombre": "Sup lentil Spanyol",
+   "tipo": "ambas",
+   "minutos": 50,
+   "ingredientes": ["Lentil hijau: 1 gelas", "Kentang: 1", "Wortel: 2", "Bawang bombay: 1", "Paprika: 1", "Bawang putih: 2 siung", "Daun salam: 1 lembar", "Paprika bubuk", "Minyak zaitun", "Garam"],
+   "pasos": "Tumis bawang, paprika, dan bawang putih, tambahkan paprika bubuk, lentil, sayuran, daun salam, dan air sampai terendam. Masak dengan api kecil 40 menit."
+  },
+  {
+   "id": "intl-mx-tostada-tinga-ayam",
+   "origen": "Meksiko",
+   "nombre": "Tostada tinga ayam",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Dada ayam: 350 g", "Tomat: 3", "Bawang bombay: 1", "Bawang putih: 2 siung", "Cabai kering: 1 sdt", "Tortila jagung: 6", "Krim masak", "Selada", "Minyak goreng", "Garam"],
+   "pasos": "Rebus dan suwir ayam. Blender tomat, bawang putih, dan cabai. Tumis irisan bawang, masukkan saus dan ayam, masak 10 menit. Sajikan di atas tortila renyah dengan selada dan krim."
+  },
+  {
+   "id": "intl-mx-enchilada-ayam-saus-hijau",
+   "origen": "Meksiko",
+   "nombre": "Enchilada ayam saus hijau",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Dada ayam: 250 g", "Tortila jagung: 8", "Tomat hijau: 500 g", "Cabai hijau: 2", "Bawang bombay: 1", "Bawang putih: 1 siung", "Daun ketumbar", "Krim masak", "Keju: 80 g", "Minyak goreng", "Garam"],
+   "pasos": "Rebus tomat hijau dan cabai, blender dengan bawang, bawang putih, dan daun ketumbar, masak saus 10 menit. Lunakkan tortila dalam minyak panas, isi ayam, gulung, siram saus, krim, dan keju."
+  },
+  {
+   "id": "intl-mx-chiles-rellenos-paprika-isi-keju",
+   "origen": "Meksiko",
+   "nombre": "Chiles rellenos (paprika isi keju)",
+   "tipo": "cena",
+   "minutos": 50,
+   "ingredientes": ["Paprika: 4", "Keju mozzarella: 150 g", "Telur ayam: 3 butir", "Tepung terigu", "Tomat: 3", "Bawang bombay: ½", "Bawang putih: 1 siung", "Minyak goreng", "Garam"],
+   "pasos": "Bakar paprika dan kupas kulitnya, belah dan isi keju. Balur tepung, celup ke putih telur kocok, lalu goreng. Sajikan dalam saus tomat, bawang, dan bawang putih."
+  },
+  {
+   "id": "intl-mx-pozole-ayam",
+   "origen": "Meksiko",
+   "nombre": "Pozole ayam",
+   "tipo": "ambas",
+   "minutos": 45,
+   "ingredientes": ["Paha ayam: 450 g", "Jagung manis: 2", "Cabai kering: 1 sdm", "Bawang putih: 3 siung", "Bawang bombay: 1", "Oregano kering", "Kol: ¼", "Lobak: 1", "Jeruk nipis: 1", "Garam"],
+   "pasos": "Rebus ayam dengan bawang dan bawang putih 30 menit, suwir. Haluskan cabai dengan bawang putih, masukkan ke kuah bersama jagung pipil, masak 15 menit. Sajikan dengan kol, lobak, oregano, dan jeruk nipis."
+  },
+  {
+   "id": "intl-mx-sup-tortila-meksiko",
+   "origen": "Meksiko",
+   "nombre": "Sup tortila Meksiko",
+   "tipo": "comida",
+   "minutos": 30,
+   "ingredientes": ["Tortila jagung: 6", "Tomat: 3", "Bawang bombay: ½", "Bawang putih: 1 siung", "Kaldu ayam: 4 gelas", "Alpukat: 1", "Keju: 60 g", "Krim masak", "Minyak goreng", "Garam"],
+   "pasos": "Potong tortila tipis dan goreng. Blender tomat, bawang, dan bawang putih, tumis, tambahkan kaldu dan masak 10 menit. Sajikan dengan tortila goreng, alpukat, keju, dan krim."
+  },
+  {
+   "id": "intl-mx-nasi-merah-ala-meksiko",
+   "origen": "Meksiko",
+   "nombre": "Nasi merah ala Meksiko",
+   "tipo": "ambas",
+   "minutos": 30,
+   "ingredientes": ["Beras: 1 gelas", "Tomat: 2", "Bawang bombay: ½", "Bawang putih: 1 siung", "Wortel: 1", "Kacang polong: ½ gelas", "Kaldu ayam: 2 gelas", "Minyak goreng", "Garam"],
+   "pasos": "Sangrai beras dalam minyak sampai keemasan. Tambahkan tomat yang diblender dengan bawang dan bawang putih, sayuran, dan kaldu, tutup dan masak 18 menit."
+  },
+  {
+   "id": "intl-mx-chilaquiles-saus-merah",
+   "origen": "Meksiko",
+   "nombre": "Chilaquiles saus merah",
+   "tipo": "comida",
+   "minutos": 25,
+   "ingredientes": ["Tortila jagung: 8", "Tomat: 3", "Cabai kering: 1 sdm", "Bawang putih: 1 siung", "Bawang bombay: ½", "Telur ayam: 2 butir", "Krim masak", "Keju: 50 g", "Minyak goreng", "Garam"],
+   "pasos": "Potong tortila segitiga dan goreng. Blender tomat, cabai, bawang putih, dan bawang, masak saus 10 menit. Aduk keripik tortila dalam saus sesaat sebelum disajikan, beri telur ceplok, krim, dan keju."
+  },
+  {
+   "id": "intl-mx-taco-daging-sapi",
+   "origen": "Meksiko",
+   "nombre": "Taco daging sapi",
+   "tipo": "cena",
+   "minutos": 30,
+   "ingredientes": ["Daging sapi: 350 g", "Tortila jagung: 8", "Bawang bombay: 1", "Daun ketumbar", "Jeruk nipis: 1", "Cabai hijau: 1", "Tomat: 2", "Minyak goreng", "Garam"],
+   "pasos": "Buat salsa dari tomat, bawang, cabai, daun ketumbar, garam, dan jeruk nipis. Cincang daging dan masak di api besar. Sajikan dalam tortila hangat dengan bawang, daun ketumbar, dan salsa."
+  },
+  {
+   "id": "intl-us-makaroni-keju-panggang-mac-and-cheese",
+   "origen": "Amerika Serikat",
+   "nombre": "Makaroni keju panggang (mac and cheese)",
+   "tipo": "ambas",
+   "minutos": 25,
+   "ingredientes": ["Makaroni: 200 g", "Keju: 150 g", "Susu UHT: 2 gelas", "Mentega: 2 sdm", "Tepung terigu: 2 sdm", "Mustard: 1 sdt", "Tepung roti", "Garam"],
+   "pasos": "Rebus makaroni. Buat saus putih dari mentega, tepung, dan susu, lelehkan mustard dan keju parut. Aduk dengan makaroni, taburi tepung roti, panggang 10 menit pada 200 °C."
+  },
+  {
+   "id": "intl-us-chicken-pot-pie-pai-ayam-amerika",
+   "origen": "Amerika Serikat",
+   "nombre": "Chicken pot pie (pai ayam Amerika)",
+   "tipo": "cena",
+   "minutos": 60,
+   "ingredientes": ["Dada ayam: 350 g", "Sayuran beku: 2 gelas", "Bawang bombay: 1", "Mentega: 3 sdm", "Tepung terigu: 3 sdm", "Kaldu ayam: 1 ½ gelas", "Susu UHT: ½ gelas", "Kulit pastry: 1 lembar", "Telur ayam: 1 butir", "Garam"],
+   "pasos": "Tumis bawang dengan mentega, tambahkan tepung, lalu kaldu dan susu sampai kental. Masukkan ayam potong dadu dan sayuran. Tuang ke pinggan, tutup dengan kulit pastry, olesi telur, panggang 30 menit pada 200 °C."
+  },
+  {
+   "id": "intl-us-cheeseburger-rumahan",
+   "origen": "Amerika Serikat",
+   "nombre": "Cheeseburger rumahan",
+   "tipo": "ambas",
+   "minutos": 25,
+   "ingredientes": ["Daging giling: 400 g", "Roti burger: 4", "Keju: 4 lembar", "Selada", "Tomat: 1", "Bawang bombay merah: 1", "Acar timun", "Saus tomat", "Mustard", "Garam"],
+   "pasos": "Bumbui daging dengan garam dan bentuk 4 patty, masak di wajan kedua sisi, beri keju di menit terakhir. Sajikan dalam roti panggang dengan selada, tomat, bawang, acar, dan saus."
+  },
+  {
+   "id": "intl-us-ayam-panggang-saus-barbeku",
+   "origen": "Amerika Serikat",
+   "nombre": "Ayam panggang saus barbeku",
+   "tipo": "cena",
+   "minutos": 50,
+   "ingredientes": ["Paha ayam: 600 g", "Saus tomat: ½ gelas", "Cuka: 2 sdm", "Madu: 2 sdm", "Kecap inggris: 1 sdm", "Paprika bubuk", "Bawang putih: 1 siung", "Kol: ¼", "Wortel: 1", "Mayones", "Garam"],
+   "pasos": "Buat saus barbeku dari saus tomat, cuka, madu, kecap inggris, paprika bubuk, dan bawang putih. Lumuri ayam, panggang 35 menit pada 200 °C. Sajikan dengan coleslaw dari kol dan wortel serut dengan mayones."
+  },
+  {
+   "id": "intl-us-chili-con-carne-amerika",
+   "origen": "Amerika Serikat",
+   "nombre": "Chili con carne Amerika",
+   "tipo": "ambas",
+   "minutos": 50,
+   "ingredientes": ["Daging giling: 350 g", "Kacang merah: 1 gelas", "Tomat: 3", "Bawang bombay: 1", "Paprika: 1", "Bawang putih: 2 siung", "Jintan", "Paprika bubuk", "Cabai kering", "Keju: 50 g", "Garam"],
+   "pasos": "Tumis daging dengan bawang, paprika, dan bawang putih. Tambahkan rempah, tomat, dan kacang merah rebus, masak dengan api kecil 30 menit. Sajikan dengan keju parut."
+  },
+  {
+   "id": "intl-us-clam-chowder-sup-kerang-krim",
+   "origen": "Amerika Serikat",
+   "nombre": "Clam chowder (sup kerang krim)",
+   "tipo": "comida",
+   "minutos": 35,
+   "ingredientes": ["Kerang: 400 g", "Kentang: 2", "Bawang bombay: 1", "Seledri: 2 batang", "Mentega: 2 sdm", "Tepung terigu: 2 sdm", "Susu UHT: 2 gelas", "Krim masak: ½ gelas", "Thyme kering", "Garam"],
+   "pasos": "Rebus kerang dengan sedikit air sampai terbuka, ambil dagingnya dan simpan kaldunya. Tumis bawang dan seledri dengan mentega, tambahkan tepung, lalu susu dan kaldu kerang. Masak kentang potong dadu 15 menit, masukkan kerang dan krim."
+  },
+  {
+   "id": "intl-us-pancake-blueberry",
+   "origen": "Amerika Serikat",
+   "nombre": "Pancake blueberry",
+   "tipo": "comida",
+   "minutos": 25,
+   "ingredientes": ["Tepung terigu: 1 ½ gelas", "Baking powder: 2 sdt", "Telur ayam: 1 butir", "Susu UHT: 1 gelas", "Mentega: 2 sdm", "Gula pasir: 1 sdm", "Blueberry: 1 gelas", "Madu"],
+   "pasos": "Campur tepung, baking powder, dan gula, tambahkan telur, susu, dan mentega leleh. Tuang adonan ke wajan, taburi blueberry, masak kedua sisi. Sajikan dengan madu."
+  },
+  {
+   "id": "intl-us-salad-cobb",
+   "origen": "Amerika Serikat",
+   "nombre": "Salad Cobb",
+   "tipo": "comida",
+   "minutos": 20,
+   "ingredientes": ["Dada ayam: 250 g", "Selada: 1", "Telur ayam: 2 butir", "Alpukat: 1", "Tomat: 2", "Daging asap sapi: 80 g", "Keju biru: 50 g", "Minyak zaitun", "Cuka", "Mustard", "Garam"],
+   "pasos": "Panggang ayam dan rebus telur. Tata ayam, telur, alpukat, tomat, daging asap, dan keju berbaris di atas selada. Sajikan dengan saus minyak zaitun, cuka, dan mustard."
+  },
+  {
+   "id": "intl-tr-mercimek-corbasi-sup-lentil-merah-turki",
+   "origen": "Turki",
+   "nombre": "Mercimek çorbası (sup lentil merah Turki)",
+   "tipo": "ambas",
+   "minutos": 40,
+   "ingredientes": ["Lentil merah: 1 gelas", "Bawang bombay: 1", "Wortel: 1", "Kentang: 1", "Mentega: 2 sdm", "Pasta tomat: 1 sdm", "Jintan", "Paprika bubuk", "Jeruk lemon: 1", "Garam"],
+   "pasos": "Tumis bawang dengan mentega dan pasta tomat, tambahkan lentil, wortel, kentang, dan 5 gelas air, masak 30 menit. Blender, sajikan dengan mentega paprika dan lemon."
+  },
+  {
+   "id": "intl-tr-karniyarik-terong-isi-daging-turki",
+   "origen": "Turki",
+   "nombre": "Karnıyarık (terong isi daging Turki)",
+   "tipo": "cena",
+   "minutos": 60,
+   "ingredientes": ["Terong: 3", "Daging giling: 250 g", "Bawang bombay: 1", "Tomat: 2", "Paprika hijau: 2", "Bawang putih: 2 siung", "Pasta tomat: 1 sdm", "Peterseli", "Minyak zaitun", "Garam"],
+   "pasos": "Kupas terong berselang-seling dan goreng. Masak daging dengan bawang, paprika, bawang putih, dan tomat. Belah terong, isi, beri tomat dan paprika, tuang air dengan pasta tomat, panggang 25 menit pada 180 °C."
+  },
+  {
+   "id": "intl-tr-imam-bayildi-terong-bawang-tomat",
+   "origen": "Turki",
+   "nombre": "İmam bayıldı (terong bawang tomat)",
+   "tipo": "ambas",
+   "minutos": 50,
+   "ingredientes": ["Terong: 3", "Bawang bombay: 2", "Tomat: 2", "Bawang putih: 4 siung", "Paprika hijau: 2", "Peterseli", "Gula pasir: 1 sdt", "Minyak zaitun: ½ gelas", "Garam"],
+   "pasos": "Goreng sebentar terong yang dikupas berselang-seling. Masak bawang, bawang putih, paprika, dan tomat dalam minyak dengan gula dan peterseli. Isi terong yang dibelah, masak tertutup dengan sedikit air 30 menit. Sajikan dingin."
+  },
+  {
+   "id": "intl-tr-izmir-kofte-bola-daging-dan-kentang",
+   "origen": "Turki",
+   "nombre": "İzmir köfte (bola daging dan kentang)",
+   "tipo": "cena",
+   "minutos": 50,
+   "ingredientes": ["Daging giling: 350 g", "Kentang: 3", "Paprika hijau: 3", "Tomat: 2", "Bawang bombay: 1", "Tepung roti: 3 sdm", "Jintan", "Pasta tomat: 1 sdm", "Minyak zaitun", "Garam"],
+   "pasos": "Bentuk köfte lonjong dari daging, bawang, tepung roti, dan jintan, goreng. Goreng sebentar kentang potong. Susun di pinggan dengan paprika dan tomat, tuang air dengan pasta tomat, panggang 25 menit."
+  },
+  {
+   "id": "intl-tr-menemen-orak-arik-telur-turki",
+   "origen": "Turki",
+   "nombre": "Menemen (orak-arik telur Turki)",
+   "tipo": "ambas",
+   "minutos": 20,
+   "ingredientes": ["Telur ayam: 4 butir", "Tomat: 3", "Paprika hijau: 2", "Bawang bombay: 1", "Mentega: 1 sdm", "Cabai kering", "Roti tawar", "Garam"],
+   "pasos": "Tumis paprika dan bawang dengan mentega, masukkan tomat parut dan masak sampai kental. Masukkan telur dan aduk perlahan agar tetap lembut. Sajikan dengan roti."
+  },
+  {
+   "id": "intl-tr-kisir-salad-bulgur-turki",
+   "origen": "Turki",
+   "nombre": "Kısır (salad bulgur Turki)",
+   "tipo": "comida",
+   "minutos": 25,
+   "ingredientes": ["Bulgur: ¾ gelas", "Pasta tomat: 2 sdm", "Daun bawang: 3 batang", "Peterseli", "Daun mint", "Jeruk lemon: 1", "Delima: ½", "Minyak zaitun: 4 sdm", "Jintan", "Selada", "Garam"],
+   "pasos": "Rendam bulgur dalam air mendidih 15 menit dan uleni dengan pasta tomat. Tambahkan daun cincang, daun bawang, lemon, minyak, jintan, dan delima. Sajikan di daun selada."
+  },
+  {
+   "id": "intl-tr-tavuk-sis-sate-ayam-turki",
+   "origen": "Turki",
+   "nombre": "Tavuk şiş (sate ayam Turki)",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Dada ayam: 400 g", "Yoghurt: ½ gelas", "Pasta tomat: 1 sdm", "Bawang putih: 2 siung", "Paprika bubuk", "Oregano kering", "Paprika hijau: 2", "Tomat: 2", "Roti pita: 2", "Minyak zaitun", "Garam"],
+   "pasos": "Rendam ayam potong dadu dengan yoghurt, pasta tomat, bawang putih, minyak, dan rempah 30 menit. Tusuk dan panggang dengan paprika dan tomat. Sajikan dengan roti pita."
+  },
+  {
+   "id": "intl-tr-etli-nohut-kacang-arab-dengan-daging",
+   "origen": "Turki",
+   "nombre": "Etli nohut (kacang arab dengan daging)",
+   "tipo": "cena",
+   "minutos": 60,
+   "ingredientes": ["Kacang arab: 1 ½ gelas", "Daging sapi: 250 g", "Bawang bombay: 1", "Pasta tomat: 1 sdm", "Mentega: 1 sdm", "Paprika bubuk", "Beras: 1 gelas", "Garam"],
+   "pasos": "Goreng daging dengan mentega, tambahkan bawang dan pasta tomat, beri air sampai terendam. Masak 40 menit, masukkan kacang arab rebus dan masak 15 menit lagi. Sajikan dengan nasi."
+  },
+  {
+   "id": "intl-it-spageti-aglio-olio",
+   "origen": "Italia",
+   "nombre": "Spageti aglio olio",
+   "tipo": "ambas",
+   "minutos": 15,
+   "ingredientes": ["Spageti: 200 g", "Bawang putih: 4 siung", "Cabai kering: 1 sdt", "Peterseli", "Minyak zaitun: 4 sdm", "Keju: 40 g", "Garam"],
+   "pasos": "Rebus spageti. Tumis irisan bawang putih dan cabai kering dalam minyak zaitun dengan api kecil. Campur dengan spageti, sedikit air rebusan, dan peterseli. Sajikan dengan keju parut."
+  },
+  {
+   "id": "intl-it-pasta-arrabbiata",
+   "origen": "Italia",
+   "nombre": "Pasta arrabbiata",
+   "tipo": "ambas",
+   "minutos": 25,
+   "ingredientes": ["Makaroni: 200 g", "Tomat: 4", "Bawang putih: 2 siung", "Cabai merah: 1", "Peterseli", "Minyak zaitun", "Keju: 40 g", "Garam"],
+   "pasos": "Tumis bawang putih dan cabai, masukkan tomat cincang dan masak 15 menit. Aduk dengan pasta matang, sajikan dengan peterseli dan keju."
+  },
+  {
+   "id": "intl-it-lasagna-daging-sapi",
+   "origen": "Italia",
+   "nombre": "Lasagna daging sapi",
+   "tipo": "cena",
+   "minutos": 80,
+   "ingredientes": ["Lembaran lasagna: 8 lembar", "Daging giling: 300 g", "Tomat: 4", "Bawang bombay: 1", "Wortel: 1", "Susu UHT: 2 gelas", "Mentega: 2 sdm", "Tepung terigu: 2 sdm", "Keju mozzarella: 100 g", "Garam"],
+   "pasos": "Masak daging dengan bawang, wortel, dan tomat 30 menit. Buat saus putih dari mentega, tepung, dan susu. Susun lasagna, daging, saus putih, dan keju berlapis. Panggang 30 menit pada 190 °C."
+  },
+  {
+   "id": "intl-it-risotto-jamur",
+   "origen": "Italia",
+   "nombre": "Risotto jamur",
+   "tipo": "cena",
+   "minutos": 35,
+   "ingredientes": ["Beras: 1 gelas", "Jamur kancing: 250 g", "Bawang bombay: 1", "Kaldu ayam: 4 gelas", "Mentega: 2 sdm", "Keju: 50 g", "Minyak zaitun", "Garam"],
+   "pasos": "Tumis bawang dan jamur. Masukkan beras, lalu tuang kaldu panas sedikit demi sedikit sambil diaduk sekitar 18 menit. Angkat, aduk dengan mentega dan keju."
+  },
+  {
+   "id": "intl-it-piza-margherita-rumahan",
+   "origen": "Italia",
+   "nombre": "Piza margherita rumahan",
+   "tipo": "ambas",
+   "minutos": 40,
+   "ingredientes": ["Tepung terigu: 2 gelas", "Ragi: 1 sdt", "Tomat: 2", "Keju mozzarella: 150 g", "Kemangi", "Oregano kering", "Minyak zaitun", "Garam"],
+   "pasos": "Uleni tepung, ragi, garam, dan air hangat, diamkan 1 jam. Gilas tipis, beri tomat parut, oregano, dan keju. Panggang 12–15 menit pada 240 °C, taburi kemangi."
+  },
+  {
+   "id": "intl-it-ayam-cacciatore",
+   "origen": "Italia",
+   "nombre": "Ayam cacciatore",
+   "tipo": "cena",
+   "minutos": 50,
+   "ingredientes": ["Paha ayam: 600 g", "Tomat: 4", "Bawang bombay: 1", "Paprika: 1", "Jamur kancing: 150 g", "Bawang putih: 2 siung", "Oregano kering", "Minyak zaitun", "Garam"],
+   "pasos": "Goreng ayam sampai kecokelatan. Tumis bawang, paprika, bawang putih, dan jamur, tambahkan tomat dan oregano. Masukkan ayam, tutup, masak 35 menit."
+  },
+  {
+   "id": "intl-it-pasta-pesto-kemangi",
+   "origen": "Italia",
+   "nombre": "Pasta pesto kemangi",
+   "tipo": "ambas",
+   "minutos": 20,
+   "ingredientes": ["Spageti: 200 g", "Kemangi: 2 ikat", "Kacang tanah sangrai: 2 sdm", "Keju: 40 g", "Bawang putih: 1 siung", "Minyak zaitun: 6 sdm", "Garam"],
+   "pasos": "Haluskan kemangi, kacang, bawang putih, keju, dan minyak zaitun. Aduk dengan spageti panas dan sedikit air rebusan."
+  },
+  {
+   "id": "intl-it-gnocchi-kentang-saus-tomat",
+   "origen": "Italia",
+   "nombre": "Gnocchi kentang saus tomat",
+   "tipo": "ambas",
+   "minutos": 30,
+   "ingredientes": ["Kentang: 3", "Tepung terigu: 1 gelas", "Telur ayam: 1 butir", "Tomat: 4", "Bawang putih: 2 siung", "Kemangi", "Keju mozzarella: 100 g", "Minyak zaitun", "Garam"],
+   "pasos": "Haluskan kentang rebus, uleni dengan tepung dan telur, potong kecil-kecil dan rebus sampai mengapung. Aduk dengan saus tomat dan panggang 5 menit dengan keju."
+  },
+  {
+   "id": "intl-it-sup-pasta-dan-kacang-pasta-e-fagioli",
+   "origen": "Italia",
+   "nombre": "Sup pasta dan kacang (pasta e fagioli)",
+   "tipo": "comida",
+   "minutos": 35,
+   "ingredientes": ["Makaroni: 100 g", "Kacang merah: 1 gelas", "Tomat: 2", "Bawang bombay: 1", "Wortel: 1", "Seledri: 2 batang", "Kaldu ayam: 4 gelas", "Minyak zaitun", "Garam"],
+   "pasos": "Tumis bawang, wortel, dan seledri, tambahkan tomat, kaldu, dan kacang merah rebus, masak 10 menit. Masukkan makaroni dan masak sampai empuk. Sup harus kental."
+  },
+  {
+   "id": "intl-fr-ratatouille",
+   "origen": "Prancis",
+   "nombre": "Ratatouille",
+   "tipo": "ambas",
+   "minutos": 60,
+   "ingredientes": ["Terong: 1", "Zukini: 1", "Paprika: 1", "Bawang bombay: 1", "Tomat: 3", "Bawang putih: 2 siung", "Thyme kering", "Minyak zaitun", "Garam"],
+   "pasos": "Potong dadu semua sayuran. Tumis bawang dan paprika, tambahkan terong dan zukini, lalu tomat, bawang putih, dan thyme. Masak dengan api kecil 40 menit."
+  },
+  {
+   "id": "intl-fr-quiche-bayam",
+   "origen": "Prancis",
+   "nombre": "Quiche bayam",
+   "tipo": "ambas",
+   "minutos": 60,
+   "ingredientes": ["Tepung terigu: 1 ½ gelas", "Mentega: 100 g", "Bayam: 1 ikat", "Telur ayam: 3 butir", "Krim masak: 1 gelas", "Keju: 80 g", "Garam"],
+   "pasos": "Buat adonan dari tepung, mentega, dan sedikit air, ratakan di loyang. Tumis bayam dan susun di atasnya. Kocok telur, krim, keju, dan garam, tuang. Panggang 35 menit pada 180 °C."
+  },
+  {
+   "id": "intl-fr-ayam-fricassee-saus-krim-jamur",
+   "origen": "Prancis",
+   "nombre": "Ayam fricassée saus krim jamur",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Dada ayam: 400 g", "Jamur kancing: 250 g", "Bawang bombay: 1", "Krim masak: 1 gelas", "Mentega: 1 sdm", "Tepung terigu: 1 sdm", "Kaldu ayam: 1 gelas", "Beras: 1 gelas", "Peterseli", "Garam"],
+   "pasos": "Goreng ayam dengan mentega. Masukkan bawang dan jamur, taburi tepung, tuang kaldu dan krim, masak 15 menit. Sajikan dengan nasi dan peterseli."
+  },
+  {
+   "id": "intl-fr-sup-bawang-prancis",
+   "origen": "Prancis",
+   "nombre": "Sup bawang Prancis",
+   "tipo": "comida",
+   "minutos": 60,
+   "ingredientes": ["Bawang bombay: 4", "Mentega: 2 sdm", "Tepung terigu: 1 sdm", "Kaldu sapi: 4 gelas", "Roti tawar: 4 lembar", "Keju: 80 g", "Thyme kering", "Garam"],
+   "pasos": "Karamelkan bawang dalam mentega dengan api kecil 30 menit. Tambahkan tepung dan kaldu, masak 15 menit. Tuang ke mangkuk, beri roti panggang dan keju, panggang sampai keju meleleh."
+  },
+  {
+   "id": "intl-fr-gratin-kentang",
+   "origen": "Prancis",
+   "nombre": "Gratin kentang",
+   "tipo": "cena",
+   "minutos": 70,
+   "ingredientes": ["Kentang: 4", "Krim masak: 1 gelas", "Susu UHT: 1 gelas", "Bawang putih: 1 siung", "Mentega: 1 sdm", "Garam"],
+   "pasos": "Iris kentang tipis. Olesi pinggan dengan bawang putih dan mentega, susun kentang, tuang krim dan susu yang sudah diberi garam. Panggang 60 menit pada 170 °C."
+  },
+  {
+   "id": "intl-fr-salad-nicoise",
+   "origen": "Prancis",
+   "nombre": "Salad niçoise",
+   "tipo": "comida",
+   "minutos": 20,
+   "ingredientes": ["Tuna kaleng: 2", "Telur ayam: 2 butir", "Kentang: 2", "Buncis: 100 g", "Tomat: 2", "Zaitun hitam", "Selada", "Cuka", "Minyak zaitun", "Garam"],
+   "pasos": "Rebus telur, kentang, dan buncis. Tata di atas selada bersama tomat, tuna, dan zaitun. Siram minyak zaitun dan cuka."
+  },
+  {
+   "id": "intl-gr-souvlaki-ayam-dengan-saus-tzatziki",
+   "origen": "Yunani",
+   "nombre": "Souvlaki ayam dengan saus tzatziki",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Dada ayam: 400 g", "Yoghurt: 1 gelas", "Timun: 1", "Bawang putih: 2 siung", "Jeruk lemon: 1", "Oregano kering", "Roti pita: 2", "Tomat: 1", "Bawang bombay: 1", "Minyak zaitun", "Garam"],
+   "pasos": "Rendam ayam dengan minyak zaitun, lemon, bawang putih, dan oregano, tusuk dan panggang. Campur yoghurt dengan timun parut dan bawang putih. Sajikan dalam roti pita dengan tomat dan bawang."
+  },
+  {
+   "id": "intl-gr-salad-yunani",
+   "origen": "Yunani",
+   "nombre": "Salad Yunani",
+   "tipo": "comida",
+   "minutos": 15,
+   "ingredientes": ["Tomat: 3", "Timun: 1", "Paprika hijau: 1", "Bawang bombay merah: 1", "Keju feta: 150 g", "Zaitun hitam", "Oregano kering", "Minyak zaitun", "Garam"],
+   "pasos": "Potong sayuran besar-besar, letakkan keju feta dan zaitun di atasnya. Bumbui dengan minyak zaitun, oregano, dan garam."
+  },
+  {
+   "id": "intl-gr-spanakopita-pai-bayam-yunani",
+   "origen": "Yunani",
+   "nombre": "Spanakopita (pai bayam Yunani)",
+   "tipo": "ambas",
+   "minutos": 60,
+   "ingredientes": ["Kulit lumpia: 12 lembar", "Bayam: 2 ikat", "Keju feta: 200 g", "Telur ayam: 2 butir", "Daun bawang: 2 batang", "Dill", "Minyak zaitun"],
+   "pasos": "Tumis bayam dengan daun bawang, campur dengan keju, telur, dan dill. Susun kulit yang diolesi minyak berlapis, ratakan isian, tutup lagi. Panggang 40 menit pada 180 °C."
+  },
+  {
+   "id": "intl-gr-kacang-panggang-ala-yunani-gigantes",
+   "origen": "Yunani",
+   "nombre": "Kacang panggang ala Yunani (gigantes)",
+   "tipo": "ambas",
+   "minutos": 60,
+   "ingredientes": ["Kacang merah: 2 gelas", "Tomat: 4", "Bawang bombay: 1", "Wortel: 1", "Bawang putih: 2 siung", "Dill", "Keju feta: 80 g", "Minyak zaitun", "Garam"],
+   "pasos": "Tumis bawang, wortel, dan bawang putih, tambahkan tomat dan kacang rebus. Panggang dalam pinggan 40 menit pada 180 °C. Sajikan dengan keju feta dan dill."
+  },
+  {
+   "id": "intl-gr-moussaka",
+   "origen": "Yunani",
+   "nombre": "Moussaka",
+   "tipo": "cena",
+   "minutos": 90,
+   "ingredientes": ["Terong: 2", "Kentang: 2", "Daging giling: 300 g", "Tomat: 3", "Bawang bombay: 1", "Kayu manis", "Susu UHT: 2 gelas", "Mentega: 2 sdm", "Tepung terigu: 2 sdm", "Keju: 60 g", "Minyak zaitun", "Garam"],
+   "pasos": "Iris terong dan kentang, panggang sebentar. Masak daging dengan bawang, tomat, dan kayu manis. Susun berlapis, tutup dengan saus putih dan keju. Panggang 40 menit pada 180 °C."
+  },
+  {
+   "id": "intl-ma-tajine-ayam-lemon-dan-zaitun",
+   "origen": "Maroko",
+   "nombre": "Tajine ayam lemon dan zaitun",
+   "tipo": "cena",
+   "minutos": 60,
+   "ingredientes": ["Paha ayam: 600 g", "Bawang bombay: 2", "Jeruk lemon: 1", "Zaitun hijau: 80 g", "Bawang putih: 2 siung", "Jahe", "Kunyit", "Jintan", "Peterseli", "Minyak zaitun", "Garam"],
+   "pasos": "Goreng ayam. Tambahkan bawang, bawang putih, rempah, dan segelas air, tutup dan masak 40 menit. Masukkan irisan lemon dan zaitun, masak 10 menit lagi."
+  },
+  {
+   "id": "intl-ma-sup-harira-maroko",
+   "origen": "Maroko",
+   "nombre": "Sup harira Maroko",
+   "tipo": "comida",
+   "minutos": 50,
+   "ingredientes": ["Lentil merah: ½ gelas", "Kacang arab: ½ gelas", "Tomat: 3", "Bawang bombay: 1", "Seledri: 2 batang", "Peterseli", "Jahe", "Kunyit", "Kayu manis", "Tepung terigu: 1 sdm", "Jeruk lemon: 1", "Minyak zaitun", "Garam"],
+   "pasos": "Tumis bawang dan seledri dengan rempah, tambahkan tomat, lentil, dan 6 gelas air, masak 25 menit. Masukkan kacang arab rebus dan kentalkan dengan tepung yang dilarutkan. Sajikan dengan lemon."
+  },
+  {
+   "id": "intl-ma-couscous-sayur-maroko",
+   "origen": "Maroko",
+   "nombre": "Couscous sayur Maroko",
+   "tipo": "ambas",
+   "minutos": 40,
+   "ingredientes": ["Couscous: 1 gelas", "Zukini: 1", "Wortel: 2", "Kacang arab: ½ gelas", "Bawang bombay: 1", "Labu kuning: 200 g", "Jintan", "Kunyit", "Kaldu ayam: 3 gelas", "Kismis", "Minyak zaitun", "Garam"],
+   "pasos": "Rebus sayuran dalam kaldu berbumbu 20 menit, tambahkan kacang arab rebus. Seduh couscous dengan sebagian kaldu panas. Sajikan dengan sayuran, kuah, dan kismis."
+  },
+  {
+   "id": "intl-ma-tajine-kefta-dengan-telur",
+   "origen": "Maroko",
+   "nombre": "Tajine kefta dengan telur",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Daging giling: 400 g", "Tomat: 4", "Bawang bombay: 1", "Telur ayam: 3 butir", "Jintan", "Paprika bubuk", "Peterseli", "Minyak zaitun", "Garam"],
+   "pasos": "Bentuk bola-bola kecil dari daging, bawang parut, jintan, dan peterseli. Masak dalam saus tomat berbumbu 20 menit. Pecahkan telur di atasnya dan tutup sampai matang."
+  },
+  {
+   "id": "intl-ma-zaalouk-salad-terong-maroko",
+   "origen": "Maroko",
+   "nombre": "Zaalouk (salad terong Maroko)",
+   "tipo": "comida",
+   "minutos": 40,
+   "ingredientes": ["Terong: 2", "Tomat: 3", "Bawang putih: 3 siung", "Jintan", "Paprika bubuk", "Peterseli", "Jeruk lemon: ½", "Minyak zaitun", "Roti tawar", "Garam"],
+   "pasos": "Bakar terong lalu cincang. Masak tomat dengan bawang putih dan rempah, tambahkan terong dan masak 15 menit sambil dihancurkan. Beri lemon dan peterseli, sajikan dengan roti."
+  },
+  {
+   "id": "intl-tn-shakshuka",
+   "origen": "Tunisia",
+   "nombre": "Shakshuka",
+   "tipo": "ambas",
+   "minutos": 30,
+   "ingredientes": ["Telur ayam: 4 butir", "Tomat: 4", "Paprika: 1", "Bawang bombay: 1", "Bawang putih: 2 siung", "Jintan", "Paprika bubuk", "Peterseli", "Roti tawar", "Minyak zaitun", "Garam"],
+   "pasos": "Tumis bawang dan paprika dengan bawang putih dan rempah, tambahkan tomat dan masak 10 menit. Buat lubang, pecahkan telur, tutup sampai matang. Sajikan dengan roti."
+  },
+  {
+   "id": "intl-lb-falafel-dengan-saus-yoghurt",
+   "origen": "Lebanon",
+   "nombre": "Falafel dengan saus yoghurt",
+   "tipo": "ambas",
+   "minutos": 40,
+   "ingredientes": ["Kacang arab: 1 gelas", "Bawang bombay: 1", "Bawang putih: 2 siung", "Peterseli", "Jintan", "Tepung terigu: 2 sdm", "Yoghurt: 1 gelas", "Roti pita: 2", "Minyak goreng", "Garam"],
+   "pasos": "Rendam kacang arab semalam. Haluskan mentah dengan bawang, bawang putih, peterseli, dan jintan, tambahkan tepung, bentuk bola dan goreng. Sajikan dalam roti pita dengan saus yoghurt."
+  },
+  {
+   "id": "intl-lb-tabbouleh",
+   "origen": "Lebanon",
+   "nombre": "Tabbouleh",
+   "tipo": "comida",
+   "minutos": 25,
+   "ingredientes": ["Bulgur: ½ gelas", "Peterseli: 2 ikat", "Daun mint", "Tomat: 2", "Daun bawang: 2 batang", "Jeruk lemon: 2", "Minyak zaitun", "Garam"],
+   "pasos": "Rendam bulgur. Cincang sangat halus peterseli, mint, tomat, dan daun bawang. Aduk dengan banyak lemon, minyak zaitun, dan garam."
+  },
+  {
+   "id": "intl-lb-shawarma-ayam-rumahan",
+   "origen": "Lebanon",
+   "nombre": "Shawarma ayam rumahan",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Paha ayam: 500 g", "Yoghurt: ½ gelas", "Bawang putih: 3 siung", "Jeruk lemon: 1", "Jintan", "Paprika bubuk", "Kunyit", "Roti pita: 2", "Selada", "Tomat: 1", "Garam"],
+   "pasos": "Rendam ayam dengan yoghurt, bawang putih, lemon, dan rempah. Panggang 25 menit pada 230 °C lalu iris. Sajikan dalam roti pita dengan selada, tomat, dan saus yoghurt."
+  },
+  {
+   "id": "intl-lb-mujaddara-nasi-lentil",
+   "origen": "Lebanon",
+   "nombre": "Mujaddara (nasi lentil)",
+   "tipo": "ambas",
+   "minutos": 50,
+   "ingredientes": ["Lentil hijau: ¾ gelas", "Beras: ½ gelas", "Bawang bombay: 3", "Jintan", "Yoghurt", "Minyak zaitun", "Garam"],
+   "pasos": "Rebus lentil 15 menit, tambahkan beras, jintan, dan air, masak sampai beras matang. Sajikan dengan banyak bawang goreng renyah dan yoghurt."
+  },
+  {
+   "id": "intl-in-kari-ayam-india",
+   "origen": "India",
+   "nombre": "Kari ayam India",
+   "tipo": "cena",
+   "minutos": 45,
+   "ingredientes": ["Paha ayam: 500 g", "Bawang bombay: 2", "Tomat: 2", "Bawang putih: 3 siung", "Jahe", "Kari bubuk: 2 sdm", "Yoghurt: ½ gelas", "Beras: 1 gelas", "Daun ketumbar", "Minyak goreng", "Garam"],
+   "pasos": "Tumis bawang dengan bawang putih dan jahe, tambahkan kari bubuk, ayam, dan tomat. Masak 25 menit, tambahkan yoghurt. Sajikan dengan nasi."
+  },
+  {
+   "id": "intl-in-chana-masala-kari-kacang-arab",
+   "origen": "India",
+   "nombre": "Chana masala (kari kacang arab)",
+   "tipo": "ambas",
+   "minutos": 35,
+   "ingredientes": ["Kacang arab: 1 gelas", "Bawang bombay: 1", "Tomat: 3", "Bawang putih: 2 siung", "Jahe", "Garam masala: 1 sdm", "Jintan", "Kunyit", "Daun ketumbar", "Beras: 1 gelas", "Minyak goreng", "Garam"],
+   "pasos": "Tumis bawang, bawang putih, dan jahe dengan rempah, tambahkan tomat dan kacang arab rebus, masak 20 menit. Sajikan dengan nasi."
+  },
+  {
+   "id": "intl-in-dal-tadka-kari-lentil",
+   "origen": "India",
+   "nombre": "Dal tadka (kari lentil)",
+   "tipo": "ambas",
+   "minutos": 40,
+   "ingredientes": ["Lentil merah: 1 gelas", "Bawang bombay: 1", "Tomat: 2", "Bawang putih: 3 siung", "Jahe", "Kunyit", "Jintan", "Cabai kering", "Mentega: 1 sdm", "Beras: 1 gelas", "Garam"],
+   "pasos": "Masak lentil dengan kunyit sampai hancur. Tumis jintan, bawang putih, cabai, bawang, dan tomat dalam mentega, siramkan ke atas lentil. Sajikan dengan nasi."
+  },
+  {
+   "id": "intl-in-butter-chicken",
+   "origen": "India",
+   "nombre": "Butter chicken",
+   "tipo": "cena",
+   "minutos": 50,
+   "ingredientes": ["Dada ayam: 500 g", "Yoghurt: ½ gelas", "Tomat: 3", "Krim masak: ½ gelas", "Mentega: 2 sdm", "Bawang putih: 3 siung", "Jahe", "Garam masala: 1 sdm", "Paprika bubuk", "Beras: 1 gelas", "Garam"],
+   "pasos": "Rendam ayam dengan yoghurt dan rempah, lalu goreng. Buat saus dari mentega, bawang putih, jahe, dan tomat, tambahkan krim dan ayam, masak 15 menit. Sajikan dengan nasi."
+  },
+  {
+   "id": "intl-in-biryani-sayur",
+   "origen": "India",
+   "nombre": "Biryani sayur",
+   "tipo": "ambas",
+   "minutos": 50,
+   "ingredientes": ["Beras: 1 gelas", "Wortel: 1", "Kacang polong: ½ gelas", "Kembang kol: ¼", "Bawang bombay: 2", "Yoghurt: ½ gelas", "Garam masala: 1 sdm", "Kunyit", "Jahe", "Bawang putih: 2 siung", "Daun ketumbar", "Minyak goreng", "Garam"],
+   "pasos": "Goreng bawang sampai kecokelatan. Tumis sayuran dengan bawang putih, jahe, dan rempah, tambahkan yoghurt. Tutup dengan beras setengah matang dan bawang goreng, masak dengan api sangat kecil 20 menit."
+  },
+  {
+   "id": "intl-in-aloo-gobi-kentang-dan-kembang-kol",
+   "origen": "India",
+   "nombre": "Aloo gobi (kentang dan kembang kol)",
+   "tipo": "ambas",
+   "minutos": 35,
+   "ingredientes": ["Kentang: 3", "Kembang kol: 1", "Bawang bombay: 1", "Tomat: 2", "Jahe", "Kunyit", "Jintan", "Garam masala", "Daun ketumbar", "Minyak goreng", "Garam"],
+   "pasos": "Tumis bawang dengan jintan dan jahe, tambahkan rempah dan tomat, lalu kentang dan kembang kol dengan sedikit air. Tutup dan masak 20 menit."
+  },
+  {
+   "id": "intl-in-palak-aloo-kentang-bayam",
+   "origen": "India",
+   "nombre": "Palak aloo (kentang bayam)",
+   "tipo": "ambas",
+   "minutos": 35,
+   "ingredientes": ["Bayam: 2 ikat", "Kentang: 3", "Bawang bombay: 1", "Bawang putih: 2 siung", "Jahe", "Jintan", "Garam masala", "Tomat: 1", "Minyak goreng", "Garam"],
+   "pasos": "Rebus kentang potong dadu. Tumis bawang, bawang putih, jahe, dan rempah, tambahkan tomat dan bayam, haluskan sebagian. Masukkan kentang, masak 5 menit."
+  },
+  {
+   "id": "intl-in-ayam-tikka-panggang",
+   "origen": "India",
+   "nombre": "Ayam tikka panggang",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Dada ayam: 500 g", "Yoghurt: ¾ gelas", "Jeruk lemon: 1", "Bawang putih: 2 siung", "Jahe", "Garam masala: 1 sdm", "Paprika bubuk", "Bawang bombay merah: 1", "Paprika hijau: 1", "Garam"],
+   "pasos": "Rendam ayam potong dadu dengan yoghurt, lemon, dan rempah minimal 30 menit. Tusuk bersama bawang dan paprika, panggang 20 menit pada 230 °C."
+  },
+  {
+   "id": "intl-cn-ayam-kung-pao",
+   "origen": "Tiongkok",
+   "nombre": "Ayam kung pao",
+   "tipo": "cena",
+   "minutos": 25,
+   "ingredientes": ["Dada ayam: 400 g", "Kacang tanah: 50 g", "Cabai kering: 1 sdt", "Bawang putih: 2 siung", "Jahe", "Daun bawang: 2 batang", "Kecap asin: 3 sdm", "Cuka: 1 sdm", "Gula pasir: 1 sdm", "Tepung maizena: 1 sdm", "Beras: 1 gelas", "Minyak goreng"],
+   "pasos": "Tumis ayam potong dadu dengan api besar. Masukkan bawang putih, jahe, cabai, dan daun bawang, lalu kecap, cuka, gula, dan maizena yang dilarutkan. Tambahkan kacang, sajikan dengan nasi."
+  },
+  {
+   "id": "intl-cn-mapo-tahu",
+   "origen": "Tiongkok",
+   "nombre": "Mapo tahu",
+   "tipo": "cena",
+   "minutos": 25,
+   "ingredientes": ["Tahu sutra: 400 g", "Daging giling: 150 g", "Bawang putih: 2 siung", "Jahe", "Daun bawang: 2 batang", "Kecap asin: 2 sdm", "Cabai kering: 1 sdt", "Tepung maizena: 1 sdm", "Beras: 1 gelas", "Minyak goreng"],
+   "pasos": "Tumis daging dengan bawang putih, jahe, dan cabai. Tambahkan kecap, segelas air, dan tahu potong dadu, masak 5 menit. Kentalkan dengan maizena, sajikan dengan daun bawang dan nasi."
+  },
+  {
+   "id": "intl-cn-nasi-goreng-yangzhou-dengan-udang",
+   "origen": "Tiongkok",
+   "nombre": "Nasi goreng Yangzhou dengan udang",
+   "tipo": "ambas",
+   "minutos": 20,
+   "ingredientes": ["Nasi putih: 2 piring", "Telur ayam: 2 butir", "Udang: 150 g", "Kacang polong: ½ gelas", "Wortel: 1", "Daun bawang: 2 batang", "Kecap asin: 2 sdm", "Minyak goreng"],
+   "pasos": "Gunakan nasi dingin. Masak telur, sisihkan. Tumis udang dan sayuran, masukkan nasi dan kecap asin dengan api besar, aduk dengan telur dan daun bawang."
+  },
+  {
+   "id": "intl-cn-sup-asam-pedas-tiongkok",
+   "origen": "Tiongkok",
+   "nombre": "Sup asam pedas Tiongkok",
+   "tipo": "comida",
+   "minutos": 25,
+   "ingredientes": ["Tahu: 150 g", "Jamur kuping: 50 g", "Telur ayam: 1 butir", "Kaldu ayam: 4 gelas", "Kecap asin: 2 sdm", "Cuka: 2 sdm", "Merica", "Tepung maizena: 2 sdm", "Daun bawang: 1 batang"],
+   "pasos": "Panaskan kaldu dengan jamur dan tahu iris. Tambahkan kecap, cuka, dan merica, kentalkan dengan maizena, lalu tuang telur kocok sambil diaduk. Sajikan dengan daun bawang."
+  },
+  {
+   "id": "intl-cn-ikan-kukus-jahe",
+   "origen": "Tiongkok",
+   "nombre": "Ikan kukus jahe",
+   "tipo": "cena",
+   "minutos": 25,
+   "ingredientes": ["Ikan kakap: 2 ekor", "Jahe", "Daun bawang: 3 batang", "Kecap asin: 3 sdm", "Minyak goreng: 2 sdm", "Beras: 1 gelas"],
+   "pasos": "Kukus ikan dengan irisan jahe 10 menit. Taburi daun bawang, siram kecap, lalu minyak yang sangat panas. Sajikan dengan nasi."
+  },
+  {
+   "id": "intl-cn-chow-mein-ayam",
+   "origen": "Tiongkok",
+   "nombre": "Chow mein ayam",
+   "tipo": "ambas",
+   "minutos": 25,
+   "ingredientes": ["Mi telur: 200 g", "Dada ayam: 250 g", "Kol: ¼", "Wortel: 1", "Bawang putih: 2 siung", "Kecap asin: 3 sdm", "Saus tiram: 1 sdm", "Minyak goreng"],
+   "pasos": "Rebus mi. Tumis ayam, lalu sayuran dengan bawang putih. Masukkan mi, kecap, dan saus tiram, aduk dengan api besar."
+  },
+  {
+   "id": "intl-cn-orak-arik-telur-tomat-ala-tiongkok",
+   "origen": "Tiongkok",
+   "nombre": "Orak-arik telur tomat ala Tiongkok",
+   "tipo": "ambas",
+   "minutos": 15,
+   "ingredientes": ["Telur ayam: 4 butir", "Tomat: 3", "Daun bawang: 1 batang", "Gula pasir: 1 sdt", "Beras: 1 gelas", "Minyak goreng", "Garam"],
+   "pasos": "Masak telur setengah matang, sisihkan. Tumis tomat dengan gula dan garam sampai berair, masukkan telur dan daun bawang. Sajikan dengan nasi."
+  },
+  {
+   "id": "intl-jp-oyakodon-nasi-ayam-telur-jepang",
+   "origen": "Jepang",
+   "nombre": "Oyakodon (nasi ayam telur Jepang)",
+   "tipo": "cena",
+   "minutos": 25,
+   "ingredientes": ["Paha ayam: 300 g", "Bawang bombay: 1", "Telur ayam: 3 butir", "Kecap asin: 3 sdm", "Gula pasir: 1 sdm", "Kaldu ayam: ½ gelas", "Beras: 1 gelas", "Daun bawang: 1 batang"],
+   "pasos": "Masak bawang dan ayam dengan kaldu, kecap, dan gula 8 menit. Tuang telur kocok, tutup 1 menit, sajikan di atas nasi."
+  },
+  {
+   "id": "intl-jp-gyudon-nasi-daging-sapi-jepang",
+   "origen": "Jepang",
+   "nombre": "Gyudon (nasi daging sapi Jepang)",
+   "tipo": "cena",
+   "minutos": 25,
+   "ingredientes": ["Daging sapi: 300 g", "Bawang bombay: 1", "Kecap asin: 3 sdm", "Gula pasir: 1 sdm", "Jahe", "Kaldu sapi: ½ gelas", "Beras: 1 gelas", "Telur ayam: 2 butir"],
+   "pasos": "Masak bawang dengan kaldu, kecap, gula, dan jahe, masukkan daging iris tipis selama 2 menit. Sajikan di atas nasi, bisa dengan telur."
+  },
+  {
+   "id": "intl-jp-yakisoba",
+   "origen": "Jepang",
+   "nombre": "Yakisoba",
+   "tipo": "ambas",
+   "minutos": 25,
+   "ingredientes": ["Mi telur: 200 g", "Dada ayam: 200 g", "Kol: ¼", "Wortel: 1", "Bawang bombay: 1", "Kecap inggris: 2 sdm", "Saus tomat: 1 sdm", "Kecap asin: 1 sdm", "Minyak goreng"],
+   "pasos": "Rebus mi. Tumis ayam dan sayuran, masukkan mi dan saus dari kecap inggris, saus tomat, dan kecap asin."
+  },
+  {
+   "id": "intl-jp-kari-jepang-dengan-ayam",
+   "origen": "Jepang",
+   "nombre": "Kari Jepang dengan ayam",
+   "tipo": "cena",
+   "minutos": 45,
+   "ingredientes": ["Paha ayam: 400 g", "Kentang: 2", "Wortel: 1", "Bawang bombay: 1", "Kari bubuk: 2 sdm", "Tepung terigu: 2 sdm", "Mentega: 2 sdm", "Kecap asin: 1 sdm", "Madu: 1 sdm", "Beras: 1 gelas", "Garam"],
+   "pasos": "Tumis ayam dan sayuran, beri air dan masak 20 menit. Buat roux dari mentega, tepung, dan kari, aduk ke dalam rebusan dengan kecap dan madu sampai kental. Sajikan dengan nasi."
+  },
+  {
+   "id": "intl-jp-okonomiyaki",
+   "origen": "Jepang",
+   "nombre": "Okonomiyaki",
+   "tipo": "comida",
+   "minutos": 30,
+   "ingredientes": ["Kol: ¼", "Tepung terigu: 1 gelas", "Telur ayam: 2 butir", "Udang: 100 g", "Daun bawang: 2 batang", "Mayones", "Saus tomat", "Kecap inggris", "Minyak goreng", "Garam"],
+   "pasos": "Campur tepung dengan ⅔ gelas air dan telur, tambahkan kol iris halus, udang, dan daun bawang. Masak dua dadar tebal di wajan. Sajikan dengan saus dan mayones."
+  },
+  {
+   "id": "intl-jp-onigiri-tuna-mayo",
+   "origen": "Jepang",
+   "nombre": "Onigiri tuna mayo",
+   "tipo": "comida",
+   "minutos": 25,
+   "ingredientes": ["Beras: 1 gelas", "Tuna kaleng: 1", "Mayones: 2 sdm", "Nori: 2 lembar", "Timun: 1", "Garam"],
+   "pasos": "Masak nasi dan biarkan hangat. Campur tuna dengan mayones. Bentuk nasi segitiga dengan isian tuna di tengah, bungkus nori, sajikan dengan timun."
+  },
+  {
+   "id": "intl-kr-bibimbap",
+   "origen": "Korea",
+   "nombre": "Bibimbap",
+   "tipo": "cena",
+   "minutos": 35,
+   "ingredientes": ["Beras: 1 gelas", "Daging sapi: 200 g", "Bayam: 1 ikat", "Wortel: 1", "Zukini: 1", "Telur ayam: 2 butir", "Kecap asin: 2 sdm", "Minyak wijen: 1 sdm", "Gochujang: 1 sdm", "Wijen"],
+   "pasos": "Tumis daging dengan kecap, dan tiap sayuran terpisah. Tata di atas nasi panas dengan telur ceplok, wijen, dan gochujang. Aduk saat makan."
+  },
+  {
+   "id": "intl-kr-bulgogi-sapi",
+   "origen": "Korea",
+   "nombre": "Bulgogi sapi",
+   "tipo": "cena",
+   "minutos": 30,
+   "ingredientes": ["Daging sapi: 400 g", "Bawang bombay: 1", "Bawang putih: 3 siung", "Kecap asin: 4 sdm", "Gula pasir: 1 sdm", "Minyak wijen: 1 sdm", "Pir: ½", "Daun bawang: 2 batang", "Beras: 1 gelas", "Wijen"],
+   "pasos": "Rendam daging iris tipis dengan kecap, gula, bawang putih, pir parut, dan minyak wijen 30 menit. Masak dengan bawang di api besar. Sajikan dengan nasi, daun bawang, dan wijen."
+  },
+  {
+   "id": "intl-kr-japchae-soun-goreng-korea",
+   "origen": "Korea",
+   "nombre": "Japchae (soun goreng Korea)",
+   "tipo": "ambas",
+   "minutos": 30,
+   "ingredientes": ["Soun: 150 g", "Daging sapi: 150 g", "Bayam: 1 ikat", "Wortel: 1", "Paprika: 1", "Bawang bombay: 1", "Kecap asin: 3 sdm", "Gula pasir: 1 sdm", "Minyak wijen: 1 sdm", "Wijen"],
+   "pasos": "Rebus soun. Tumis daging dan sayuran satu per satu. Aduk semuanya dengan kecap, gula, dan minyak wijen, taburi wijen."
+  },
+  {
+   "id": "intl-th-pad-thai-udang",
+   "origen": "Thailand",
+   "nombre": "Pad thai udang",
+   "tipo": "cena",
+   "minutos": 25,
+   "ingredientes": ["Kwetiau: 200 g", "Udang: 200 g", "Telur ayam: 2 butir", "Tauge: 1 gelas", "Daun bawang: 2 batang", "Kacang tanah: 40 g", "Kecap ikan: 2 sdm", "Gula merah: 1 sdm", "Asam jawa: 1 sdm", "Jeruk nipis: 1", "Bawang putih: 2 siung", "Minyak goreng"],
+   "pasos": "Rendam mi. Tumis bawang putih dan udang, sisihkan, masak telur. Masukkan mi dengan kecap ikan, gula, dan asam, lalu tauge dan daun bawang. Sajikan dengan kacang dan jeruk nipis."
+  },
+  {
+   "id": "intl-th-kari-hijau-ayam-thailand",
+   "origen": "Thailand",
+   "nombre": "Kari hijau ayam Thailand",
+   "tipo": "cena",
+   "minutos": 30,
+   "ingredientes": ["Dada ayam: 400 g", "Santan: 400 ml", "Pasta kari hijau: 2 sdm", "Terong: 1", "Buncis: 100 g", "Daun jeruk: 3 lembar", "Kemangi", "Kecap ikan: 1 sdm", "Gula merah: 1 sdt", "Beras: 1 gelas"],
+   "pasos": "Tumis pasta kari dengan sedikit santan, masukkan ayam, sisa santan, sayuran, dan daun jeruk. Masak 12 menit, bumbui dengan kecap ikan, gula, dan kemangi. Sajikan dengan nasi."
+  },
+  {
+   "id": "intl-th-pad-kra-pao-ayam-kemangi-thailand",
+   "origen": "Thailand",
+   "nombre": "Pad kra pao (ayam kemangi Thailand)",
+   "tipo": "ambas",
+   "minutos": 20,
+   "ingredientes": ["Daging ayam giling: 300 g", "Bawang putih: 4 siung", "Cabai rawit: 3", "Kemangi: 1 ikat", "Kecap ikan: 1 sdm", "Saus tiram: 1 sdm", "Gula pasir: 1 sdt", "Telur ayam: 2 butir", "Beras: 1 gelas", "Minyak goreng"],
+   "pasos": "Tumis bawang putih dan cabai, masukkan ayam dan saus, masak 5 menit. Tambahkan banyak kemangi. Sajikan dengan nasi dan telur ceplok."
+  },
+  {
+   "id": "intl-th-tom-yum-udang",
+   "origen": "Thailand",
+   "nombre": "Tom yum udang",
+   "tipo": "comida",
+   "minutos": 25,
+   "ingredientes": ["Udang: 250 g", "Jamur tiram: 150 g", "Tomat: 1", "Serai: 2 batang", "Lengkuas", "Daun jeruk: 4 lembar", "Jeruk nipis: 2", "Cabai rawit: 2", "Kecap ikan: 2 sdm", "Daun ketumbar"],
+   "pasos": "Rebus 1 liter air dengan serai, lengkuas, daun jeruk, dan cabai 10 menit. Masukkan jamur, tomat, dan udang selama 3 menit. Bumbui dengan kecap ikan dan jeruk nipis."
+  },
+  {
+   "id": "intl-th-larb-ayam-salad-ayam-thailand",
+   "origen": "Thailand",
+   "nombre": "Larb ayam (salad ayam Thailand)",
+   "tipo": "comida",
+   "minutos": 20,
+   "ingredientes": ["Daging ayam giling: 300 g", "Bawang merah: 4 siung", "Daun mint", "Daun ketumbar", "Jeruk nipis: 2", "Kecap ikan: 2 sdm", "Cabai kering", "Tepung beras sangrai: 1 sdm", "Selada", "Beras ketan: 1 gelas"],
+   "pasos": "Masak ayam dengan sedikit air. Aduk dengan bawang, daun, jeruk nipis, kecap ikan, cabai, dan tepung beras sangrai. Sajikan di daun selada dengan ketan."
+  },
+  {
+   "id": "intl-vn-pho-sapi",
+   "origen": "Vietnam",
+   "nombre": "Pho sapi",
+   "tipo": "comida",
+   "minutos": 45,
+   "ingredientes": ["Bihun: 200 g", "Daging sapi: 200 g", "Kaldu sapi: 6 gelas", "Bawang bombay: 1", "Jahe", "Bunga lawang: 2", "Kayu manis", "Kecap ikan: 2 sdm", "Kemangi", "Tauge: 1 gelas", "Jeruk nipis: 1"],
+   "pasos": "Rebus kaldu dengan bawang dan jahe bakar, bunga lawang, dan kayu manis 30 menit, bumbui kecap ikan. Isi mangkuk dengan bihun dan daging iris tipis mentah, siram kuah mendidih. Sajikan dengan kemangi, tauge, dan jeruk nipis."
+  },
+  {
+   "id": "intl-vn-lumpia-segar-udang-vietnam",
+   "origen": "Vietnam",
+   "nombre": "Lumpia segar udang Vietnam",
+   "tipo": "comida",
+   "minutos": 30,
+   "ingredientes": ["Kertas nasi: 8 lembar", "Udang: 200 g", "Bihun: 80 g", "Selada", "Wortel: 1", "Timun: 1", "Daun mint", "Saus hoisin: 2 sdm", "Selai kacang: 2 sdm"],
+   "pasos": "Rebus udang. Basahi kertas nasi dan isi dengan bihun, sayuran, mint, dan udang, gulung. Buat saus dari hoisin, selai kacang, dan air."
+  },
+  {
+   "id": "intl-vn-bun-ga-salad-bihun-ayam-vietnam",
+   "origen": "Vietnam",
+   "nombre": "Bún gà (salad bihun ayam Vietnam)",
+   "tipo": "comida",
+   "minutos": 25,
+   "ingredientes": ["Bihun: 200 g", "Dada ayam: 300 g", "Selada", "Timun: 1", "Wortel: 1", "Daun mint", "Kacang tanah: 30 g", "Kecap ikan: 2 sdm", "Jeruk nipis: 1", "Gula pasir: 1 sdm", "Bawang putih: 1 siung"],
+   "pasos": "Panggang ayam dan iris. Isi mangkuk dengan bihun, sayuran, dan mint. Buat saus dari kecap ikan, jeruk nipis, gula, bawang putih, dan air, sajikan dengan kacang."
+  },
+  {
+   "id": "intl-pe-lomo-saltado-tumis-daging-peru",
+   "origen": "Peru",
+   "nombre": "Lomo saltado (tumis daging Peru)",
+   "tipo": "cena",
+   "minutos": 30,
+   "ingredientes": ["Daging sapi: 300 g", "Bawang bombay merah: 1", "Tomat: 2", "Cabai hijau: 1", "Kecap asin: 2 sdm", "Cuka: 1 sdm", "Kentang: 3", "Beras: 1 gelas", "Daun ketumbar", "Minyak goreng", "Garam"],
+   "pasos": "Goreng kentang potong panjang. Tumis daging iris di api sangat besar, tambahkan bawang, tomat, dan cabai, lalu kecap dan cuka. Aduk dengan kentang, sajikan dengan nasi."
+  },
+  {
+   "id": "intl-pe-aji-de-gallina-ayam-saus-krim-peru",
+   "origen": "Peru",
+   "nombre": "Ají de gallina (ayam saus krim Peru)",
+   "tipo": "cena",
+   "minutos": 45,
+   "ingredientes": ["Dada ayam: 400 g", "Roti tawar: 3 lembar", "Susu UHT: 1 gelas", "Bawang bombay: 1", "Bawang putih: 2 siung", "Cabai kuning: 2", "Keju: 40 g", "Kacang mete: 3 sdm", "Kentang: 2", "Telur ayam: 2 butir", "Beras: 1 gelas", "Garam"],
+   "pasos": "Rebus dan suwir ayam. Tumis bawang, bawang putih, dan cabai, haluskan dengan roti yang direndam susu, kacang, dan keju, lalu campur dengan ayam. Sajikan dengan kentang, telur rebus, dan nasi."
+  },
+  {
+   "id": "intl-ar-empanada-daging-argentina",
+   "origen": "Argentina",
+   "nombre": "Empanada daging Argentina",
+   "tipo": "ambas",
+   "minutos": 60,
+   "ingredientes": ["Tepung terigu: 2 gelas", "Mentega: 80 g", "Daging giling: 300 g", "Bawang bombay: 2", "Telur ayam: 2 butir", "Zaitun hijau", "Jintan", "Paprika bubuk", "Minyak zaitun", "Garam"],
+   "pasos": "Buat adonan dari tepung, mentega, dan air. Tumis bawang, masukkan daging dan rempah, dinginkan dengan telur rebus dan zaitun. Gilas adonan bulat, isi, lipat, dan panggang 20 menit pada 200 °C."
+  },
+  {
+   "id": "intl-br-moqueca-gulai-ikan-brasil",
+   "origen": "Brasil",
+   "nombre": "Moqueca (gulai ikan Brasil)",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Ikan kakap: 500 g", "Santan: 400 ml", "Tomat: 2", "Paprika: 1", "Bawang bombay: 1", "Bawang putih: 2 siung", "Jeruk nipis: 1", "Daun ketumbar", "Paprika bubuk", "Beras: 1 gelas", "Minyak kelapa", "Garam"],
+   "pasos": "Rendam ikan dengan jeruk nipis dan bawang putih. Susun bawang, paprika, tomat, dan ikan berlapis di panci, tuang santan, masak 20 menit tanpa diaduk. Sajikan dengan nasi."
+  },
+  {
+   "id": "intl-br-galinhada-nasi-ayam-brasil",
+   "origen": "Brasil",
+   "nombre": "Galinhada (nasi ayam Brasil)",
+   "tipo": "ambas",
+   "minutos": 45,
+   "ingredientes": ["Paha ayam: 500 g", "Beras: 1 gelas", "Bawang bombay: 1", "Tomat: 1", "Paprika: 1", "Bawang putih: 2 siung", "Kunyit", "Peterseli", "Kaldu ayam: 2 gelas", "Minyak zaitun", "Garam"],
+   "pasos": "Goreng ayam, tambahkan bawang, paprika, tomat, bawang putih, dan kunyit. Masukkan beras dan kaldu, masak 18 menit. Sajikan dengan peterseli."
+  },
+  {
+   "id": "intl-gb-fish-and-chips-panggang",
+   "origen": "Inggris",
+   "nombre": "Fish and chips panggang",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Ikan dori: 400 g", "Kentang: 3", "Tepung terigu: ½ gelas", "Telur ayam: 1 butir", "Tepung roti: 1 gelas", "Kacang polong: 1 gelas", "Jeruk lemon: 1", "Minyak zaitun", "Garam"],
+   "pasos": "Potong kentang panjang, panggang dengan minyak 30 menit pada 220 °C. Balur ikan dengan tepung, telur, dan tepung roti, panggang 15 menit. Sajikan dengan kacang polong tumbuk dan lemon."
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "version": 2,
+ "version": 3,
  "id": "tr-TR",
  "pais": "TR",
  "idioma": "tr-TR",
@@ -234,7 +234,8 @@
   "aqui": "Zaten burada",
   "anadida_menu": "Menüye eklendi: {d} · {m}",
   "act_lista": "Cook'un yeni sürümü indirildi.",
-  "act_reiniciar": "Yeniden başlat"
+  "act_reiniciar": "Yeniden başlat",
+  "f_internacional": "🌍 Dünya mutfağı"
  },
  "unidades": {
   "por_defecto": "adet",
@@ -335,8 +336,8 @@
  "alergenos": {
   "gluten": {
    "nombre": "Gluten",
-   "incluye": ["=un", "unu", "ekmek", "bulgur", "irmik", "rmik", "makarna", "spagetti", "şehriye", "erişte", "yufka", "pide", "lavaş", "simit", "poğaça", "bazlama", "galeta", "kırıntı", "kuskus", "tarhana", "mantı", "börek", "bisküvi", "=kek", "kurabiye", "yulaf", "arpa", "kraker", "gözleme", "mısır gevreği"],
-   "excluye": ["mısır unu", "pirinç unu", "nişasta", "glutensiz"]
+   "incluye": ["=un", "unu", "ekmek", "bulgur", "irmik", "rmik", "makarna", "spagetti", "şehriye", "erişte", "yufka", "pide", "lavaş", "simit", "poğaça", "bazlama", "galeta", "kırıntı", "kuskus", "tarhana", "mantı", "börek", "bisküvi", "=kek", "kurabiye", "yulaf", "arpa", "kraker", "gözleme", "mısır gevreği", "lazanya"],
+   "excluye": ["mısır unu", "pirinç unu", "nişasta", "glutensiz", "pirinç eriştesi", "pirinç kâğıdı"]
   },
   "crustaceos": {
    "nombre": "Kabuklular",
@@ -360,7 +361,7 @@
   },
   "lacteos": {
    "nombre": "Süt",
-   "incluye": ["süt", "yoğurt", "ayran", "peynir", "kaşar", "tereyağ", "kaymak", "krema", "labne", "=lor", "lor peyniri", "beğendi", "puding", "=kek", "bisküvi"],
+   "incluye": ["süt", "yoğurt", "ayran", "peynir", "kaşar", "tereyağ", "kaymak", "krema", "labne", "=lor", "lor peyniri", "beğendi", "puding", "=kek", "bisküvi", "mozzarella", "rokfor"],
    "excluye": ["hindistan cevizi sütü", "badem sütü", "yulaf sütü", "laktozsuz", "fındık kreması"]
   },
   "frutos_cascara": {
@@ -934,13 +935,13 @@
    "id": "fruta",
    "nombre": "Meyve ve sebze",
    "corto": "Manav",
-   "items": ["Salkım domates|🍅", "Çeri domates|🍅", "Kuru soğan|🧅", "Taze soğan|🧅", "Kırmızı soğan|🧅", "Sarımsak|🧄", "Sivri biber|🫑", "Çarliston biber|🫑", "Dolmalık biber|🫑", "Kapya biber|🫑", "Acı biber|🌶️", "Salatalık|🥒", "Kabak|🥒", "Patlıcan|🍆", "Havuç|🥕", "Ispanak|🥬", "Pırasa|🥬", "Lahana|🥬", "Karnabahar|🥦", "Brokoli|🥦", "Taze fasulye|🌱", "Bezelye|🌱", "Bamya|🌱", "Kereviz|🥬", "Marul|🥬", "Roka|🥬", "Maydanoz|🌿", "Dereotu|🌿", "Nane|🌿", "Limon|🍋", "Mantar|🍄", "Elma|🍎", "Armut|🍐", "Portakal|🍊", "Mandalina|🍊", "Muz|🍌", "Üzüm|🍇", "Çilek|🍓", "Kiraz|🍒", "Şeftali|🍑", "Kayısı|🍑", "Karpuz|🍉", "Kavun|🍈", "Nar|🍎", "İncir|🍇", "Ayva|🍐", "Zencefil|🌿", "Taze bakla|🌱", "Börülce|🌱", "Enginar|🥬", "Semizotu|🥬", "Karalahana|🥬", "Kırmızı lahana|🥬", "Pazı|🥬", "Kırmızı pancar|🍠", "Kabak çiçeği|🌼", "Asma yaprağı|🍃", "Fesleğen|🌿", "Avokado|🥑", "Yeşil biber|🫑"]
+   "items": ["Salkım domates|🍅", "Çeri domates|🍅", "Kuru soğan|🧅", "Taze soğan|🧅", "Kırmızı soğan|🧅", "Sarımsak|🧄", "Sivri biber|🫑", "Çarliston biber|🫑", "Dolmalık biber|🫑", "Kapya biber|🫑", "Acı biber|🌶️", "Salatalık|🥒", "Kabak|🥒", "Patlıcan|🍆", "Havuç|🥕", "Ispanak|🥬", "Pırasa|🥬", "Lahana|🥬", "Karnabahar|🥦", "Brokoli|🥦", "Taze fasulye|🌱", "Bezelye|🌱", "Bamya|🌱", "Kereviz|🥬", "Marul|🥬", "Roka|🥬", "Maydanoz|🌿", "Dereotu|🌿", "Nane|🌿", "Limon|🍋", "Mantar|🍄", "Elma|🍎", "Armut|🍐", "Portakal|🍊", "Mandalina|🍊", "Muz|🍌", "Üzüm|🍇", "Çilek|🍓", "Kiraz|🍒", "Şeftali|🍑", "Kayısı|🍑", "Karpuz|🍉", "Kavun|🍈", "Nar|🍎", "İncir|🍇", "Ayva|🍐", "Zencefil|🌿", "Taze bakla|🌱", "Börülce|🌱", "Enginar|🥬", "Semizotu|🥬", "Karalahana|🥬", "Kırmızı lahana|🥬", "Pazı|🥬", "Kırmızı pancar|🍠", "Kabak çiçeği|🌼", "Asma yaprağı|🍃", "Fesleğen|🌿", "Avokado|🥑", "Yeşil biber|🫑", "Kişniş|🌿", "Turp|🥕", "Yaban mersini|🫐", "Misket limonu|🍋", "Limon otu|🌿", "Yeşil domates|🍅", "Bal kabağı|🎃"]
   },
   {
    "id": "pan",
    "nombre": "Fırın",
    "corto": "Fırın",
-   "items": ["Somun ekmek|🍞", "Tam buğday ekmeği|🍞", "Pide|🫓", "Lavaş|🫓", "Yufka|🫓", "Simit|🥯", "Poğaça|🥐", "Bazlama|🫓", "Galeta|🍞", "Ekmek kırıntısı|🍞", "Hamburger ekmeği|🍞", "Sandviç ekmeği|🥖"]
+   "items": ["Somun ekmek|🍞", "Tam buğday ekmeği|🍞", "Pide|🫓", "Lavaş|🫓", "Yufka|🫓", "Simit|🥯", "Poğaça|🥐", "Bazlama|🫓", "Galeta|🍞", "Ekmek kırıntısı|🍞", "Hamburger ekmeği|🍞", "Sandviç ekmeği|🥖", "Mısır tortillası|🫓"]
   },
   {
    "id": "carne",
@@ -958,19 +959,19 @@
    "id": "lacteos",
    "nombre": "Süt ürünleri ve kahvaltılık",
    "corto": "Kahvaltılık",
-   "items": ["Tam yağlı süt|🥛", "Yarım yağlı süt|🥛", "Laktozsuz süt|🥛", "Yoğurt|🥛", "Süzme yoğurt|🥛", "Ayran|🥛", "Kaymak|🥛", "Krema|🥛", "Tereyağı|🧈", "Kaşar peyniri|🧀", "Tulum peyniri|🧀", "Lor peyniri|🧀", "Krem peynir|🧀", "Labne|🧀", "Siyah zeytin|🫒", "Yeşil zeytin|🫒", "Bal|🍯", "Reçel|🍓", "Tahin|🌰", "Pekmez|🍯", "Fındık kreması|🍫", "Tahin helva|🍰", "Margarin|🧈"]
+   "items": ["Tam yağlı süt|🥛", "Yarım yağlı süt|🥛", "Laktozsuz süt|🥛", "Yoğurt|🥛", "Süzme yoğurt|🥛", "Ayran|🥛", "Kaymak|🥛", "Krema|🥛", "Tereyağı|🧈", "Kaşar peyniri|🧀", "Tulum peyniri|🧀", "Lor peyniri|🧀", "Krem peynir|🧀", "Labne|🧀", "Siyah zeytin|🫒", "Yeşil zeytin|🫒", "Bal|🍯", "Reçel|🍓", "Tahin|🌰", "Pekmez|🍯", "Fındık kreması|🍫", "Tahin helva|🍰", "Margarin|🧈", "Mozzarella|🧀", "Tofu|🧈"]
   },
   {
    "id": "despensa",
    "nombre": "Temel gıda",
    "corto": "Temel gıda",
-   "items": ["Baldo pirinç|🍚", "Osmancık pirinç|🍚", "Pilavlık bulgur|🌾", "Köftelik bulgur|🌾", "Kırmızı mercimek|🫘", "Yeşil mercimek|🫘", "Nohut|🫘", "Kuru fasulye|🫘", "Barbunya|🫘", "Şehriye|🍝", "Erişte|🍝", "Spagetti|🍝", "Kuskus|🍚", "Buğday|🌾", "Firik|🌾", "Arpa şehriye|🍝", "Çiğköftelik bulgur|🌾", "Kinoa|🍚", "Kuru patlıcan|🍆", "Köri|🧂", "Un|🌾", "İrmik|🌾", "Nişasta|🌾", "Mısır unu|🌽", "Tarhana|🌾", "Kabartma tozu|🧂", "Maya|🧂", "Vanilin|🧂", "Toz şeker|🍬", "Pudra şekeri|🍬", "Zeytinyağı|🫒", "Mısır yağı|🌽", "Tuz|🧂", "Karabiber|🧂", "Pul biber|🌶️", "Kırmızı toz biber|🌶️", "Kimyon|🧂", "Kekik|🌿", "Kuru nane|🌿", "Sumak|🧂", "Tarçın|🧂", "İsot|🌶️", "Yenibahar|🧂", "Defne yaprağı|🌿", "Et suyu tablet|🍲", "Tavuk suyu|🍲", "Ceviz|🥜", "Fındık|🥜", "Badem|🥜", "Antep fıstığı|🥜", "Çam fıstığı|🥜", "Kuru üzüm|🍇", "Kuru kayısı|🍑", "Ceviz içi|🥜"]
+   "items": ["Baldo pirinç|🍚", "Osmancık pirinç|🍚", "Pilavlık bulgur|🌾", "Köftelik bulgur|🌾", "Kırmızı mercimek|🫘", "Yeşil mercimek|🫘", "Nohut|🫘", "Kuru fasulye|🫘", "Barbunya|🫘", "Şehriye|🍝", "Erişte|🍝", "Spagetti|🍝", "Kuskus|🍚", "Buğday|🌾", "Firik|🌾", "Arpa şehriye|🍝", "Çiğköftelik bulgur|🌾", "Kinoa|🍚", "Kuru patlıcan|🍆", "Köri|🧂", "Un|🌾", "İrmik|🌾", "Nişasta|🌾", "Mısır unu|🌽", "Tarhana|🌾", "Kabartma tozu|🧂", "Maya|🧂", "Vanilin|🧂", "Toz şeker|🍬", "Pudra şekeri|🍬", "Zeytinyağı|🫒", "Mısır yağı|🌽", "Tuz|🧂", "Karabiber|🧂", "Pul biber|🌶️", "Kırmızı toz biber|🌶️", "Kimyon|🧂", "Kekik|🌿", "Kuru nane|🌿", "Sumak|🧂", "Tarçın|🧂", "İsot|🌶️", "Yenibahar|🧂", "Defne yaprağı|🌿", "Et suyu tablet|🍲", "Tavuk suyu|🍲", "Ceviz|🥜", "Fındık|🥜", "Badem|🥜", "Antep fıstığı|🥜", "Çam fıstığı|🥜", "Kuru üzüm|🍇", "Kuru kayısı|🍑", "Ceviz içi|🥜", "Zerdeçal|🧂", "Kişniş tohumu|🧂", "Garam masala|🧂", "Yıldız anason|⭐", "Lazanya yaprağı|🍝", "Pirinç eriştesi|🍜", "Pirinç kâğıdı|🍙", "Nori yaprağı|🍙", "Susam|🌾", "Hindistan cevizi rendesi|🥥"]
   },
   {
    "id": "conservas",
    "nombre": "Salça, konserve ve soslar",
    "corto": "Konserve",
-   "items": ["Domates salçası|🥫", "Biber salçası|🥫", "Domates püresi|🥫", "Konserve nohut|🥫", "Konserve fasulye|🥫", "Közlenmiş biber|🥫", "Turşu|🥫", "Ketçap|🥫", "Mayonez|🥫", "Hardal|🥫", "Nar ekşisi|🍶", "Sirke|🍶", "Elma sirkesi|🍶", "Sızma zeytinyağı|🫒", "Mısır konservesi|🥫", "Hazır çorba|🥫", "Soya sosu|🍶"]
+   "items": ["Domates salçası|🥫", "Biber salçası|🥫", "Domates püresi|🥫", "Konserve nohut|🥫", "Konserve fasulye|🥫", "Közlenmiş biber|🥫", "Turşu|🥫", "Ketçap|🥫", "Mayonez|🥫", "Hardal|🥫", "Nar ekşisi|🍶", "Sirke|🍶", "Elma sirkesi|🍶", "Sızma zeytinyağı|🫒", "Mısır konservesi|🥫", "Hazır çorba|🥫", "Soya sosu|🍶", "Hindistan cevizi sütü|🥥", "Fıstık ezmesi|🥜", "Susam yağı|🫒"]
   },
   {
    "id": "desayuno",
@@ -982,7 +983,7 @@
    "id": "aperitivos",
    "nombre": "Atıştırmalık",
    "corto": "Atıştırmalık",
-   "items": ["Leblebi|🥜", "Ay çekirdeği|🌻", "Kabak çekirdeği|🎃", "Cips|🍿", "Kraker|🍪", "Patlamış mısır|🍿", "Kuruyemiş karışık|🥜"]
+   "items": ["Leblebi|🥜", "Ay çekirdeği|🌻", "Kabak çekirdeği|🎃", "Cips|🍿", "Kraker|🍪", "Patlamış mısır|🍿", "Kuruyemiş karışık|🥜", "Yer fıstığı|🥜"]
   },
   {
    "id": "bebidas",
@@ -3472,6 +3473,908 @@
    "minutos": 30,
    "ingredientes": ["Baldo pirinç: ¼ su bardağı", "Domates salçası: 1 tatlı kaşığı", "Tereyağı: 1 yemek kaşığı", "Tavuk suyu: 4 su bardağı", "Limon: ½", "Maydanoz", "Tuz"],
    "pasos": "Salçayı tereyağında kavurun, tavuk suyunu ve pirinci ekleyip 20 dakika pişirin. Limon ve maydanozla servis edin."
+  }
+ ],
+ "recetas_internacionales": [
+  {
+   "id": "intl-es-ispanyol-omleti-tortilla",
+   "origen": "İspanya",
+   "nombre": "İspanyol omleti (tortilla)",
+   "tipo": "ambas",
+   "minutos": 40,
+   "ingredientes": ["Patates: 4", "Yumurta: 5", "Soğan: 1", "Zeytinyağı", "Tuz"],
+   "pasos": "Patates ve soğanı ince doğrayıp bol zeytinyağında yumuşayana kadar kısık ateşte pişirin. Süzüp çırpılmış yumurta ve tuzla karıştırın, tavada iki yüzünü pişirin."
+  },
+  {
+   "id": "intl-es-tavuklu-ve-sebzeli-paella",
+   "origen": "İspanya",
+   "nombre": "Tavuklu ve sebzeli paella",
+   "tipo": "ambas",
+   "minutos": 50,
+   "ingredientes": ["Baldo pirinç: 1 su bardağı", "Tavuk but: 400 g", "Taze fasulye: 100 g", "Kapya biber: 1", "Domates: 2", "Kırmızı toz biber", "Sarımsak: 2 diş", "Tavuk suyu: 3 su bardağı", "Zerdeçal", "Zeytinyağı", "Tuz"],
+   "pasos": "Tavuğu geniş tavada kızartın, sebze, sarımsak, rendelenmiş domates ve toz biberi ekleyin. Pirinç, sıcak tavuk suyu ve zerdeçalı ekleyip karıştırmadan 18 dakika pişirin. 5 dakika dinlendirin."
+  },
+  {
+   "id": "intl-es-endulus-usulu-gazpaco",
+   "origen": "İspanya",
+   "nombre": "Endülüs usulü gazpaço",
+   "tipo": "comida",
+   "minutos": 15,
+   "ingredientes": ["Domates: 6", "Sivri biber: 1", "Salatalık: 1", "Sarımsak: 1 diş", "Ekmek: 1 dilim", "Sirke: 2 yemek kaşığı", "Zeytinyağı: 4 yemek kaşığı", "Tuz"],
+   "pasos": "Hepsini biraz soğuk suyla pürüzsüz olana kadar blenderdan geçirin. İsterseniz süzün ve iyice soğutun."
+  },
+  {
+   "id": "intl-es-yumurtali-pisto-ispanyol-sebze-kavurmasi",
+   "origen": "İspanya",
+   "nombre": "Yumurtalı pisto (İspanyol sebze kavurması)",
+   "tipo": "ambas",
+   "minutos": 40,
+   "ingredientes": ["Kabak: 1", "Patlıcan: 1", "Kapya biber: 2", "Soğan: 1", "Domates: 4", "Yumurta: 2", "Zeytinyağı", "Tuz"],
+   "pasos": "Soğan ve biberleri soteleyin, küp patlıcan ve kabağı, ardından domatesi ekleyin. 25 dakika pişirip üzerine sahanda yumurtayla servis edin."
+  },
+  {
+   "id": "intl-es-ispanyol-usulu-soslu-kofte-albondigas",
+   "origen": "İspanya",
+   "nombre": "İspanyol usulü soslu köfte (albóndigas)",
+   "tipo": "cena",
+   "minutos": 50,
+   "ingredientes": ["Dana kıyma: 350 g", "Yumurta: 1", "Ekmek kırıntısı: 3 yemek kaşığı", "Sarımsak: 2 diş", "Maydanoz", "Soğan: 1", "Havuç: 1", "Domates: 2", "Un", "Et suyu tablet: 1", "Patates: 2", "Zeytinyağı", "Tuz"],
+   "pasos": "Kıymayı yumurta, kırıntı, sarımsak ve maydanozla yoğurup köfte yapın, una bulayıp kızartın. Soğan, havuç ve domatesle sos yapın, et suyuyla blenderdan geçirip köfteleri 20 dakika pişirin. Kızarmış patatesle servis edin."
+  },
+  {
+   "id": "intl-es-sarimsakli-tavuk-pollo-al-ajillo",
+   "origen": "İspanya",
+   "nombre": "Sarımsaklı tavuk (pollo al ajillo)",
+   "tipo": "cena",
+   "minutos": 35,
+   "ingredientes": ["Tavuk but: 600 g", "Sarımsak: 8 diş", "Defne yaprağı: 1", "Kekik", "Limon: 1", "Tavuk suyu: ⅔ su bardağı", "Maydanoz", "Zeytinyağı", "Tuz"],
+   "pasos": "Tuzlanmış tavuğu yağda kızartın. Bütün sarımsak, defne ve kekiği ekleyin, tavuk suyu ve limon suyunu dökün ve suyu çekene kadar 20 dakika pişirin. Maydanozla servis edin."
+  },
+  {
+   "id": "intl-es-sarimsakli-karides-gambas-al-ajillo",
+   "origen": "İspanya",
+   "nombre": "Sarımsaklı karides (gambas al ajillo)",
+   "tipo": "ambas",
+   "minutos": 15,
+   "ingredientes": ["Karides: 350 g", "Sarımsak: 5 diş", "Pul biber", "Maydanoz", "Ekmek", "Zeytinyağı", "Tuz"],
+   "pasos": "Bol zeytinyağını dilimlenmiş sarımsak ve pul biberle ısıtın. Ayıklanmış karidesi tuzla 2 dakika pişirin. Tavada maydanoz ve ekmekle servis edin."
+  },
+  {
+   "id": "intl-es-ispanyol-usulu-mercimek-yemegi",
+   "origen": "İspanya",
+   "nombre": "İspanyol usulü mercimek yemeği",
+   "tipo": "ambas",
+   "minutos": 50,
+   "ingredientes": ["Yeşil mercimek: 1 su bardağı", "Patates: 1", "Havuç: 2", "Soğan: 1", "Kapya biber: 1", "Sarımsak: 2 diş", "Defne yaprağı: 1", "Kırmızı toz biber", "Zeytinyağı", "Tuz"],
+   "pasos": "Soğan, biber ve sarımsağı soteleyin, toz biber, mercimek, doğranmış sebzeler, defne ve üzerini örtecek kadar su ekleyin. Kısık ateşte 40 dakika pişirin."
+  },
+  {
+   "id": "intl-mx-tavuklu-tinga-tostada",
+   "origen": "Meksika",
+   "nombre": "Tavuklu tinga tostada",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Tavuk göğsü: 350 g", "Domates: 3", "Soğan: 1", "Sarımsak: 2 diş", "İsot", "Mısır tortillası: 6", "Krema", "Marul", "Ayçiçek yağı", "Tuz"],
+   "pasos": "Tavuğu haşlayıp didikleyin. Domates, sarımsak ve isotu blenderdan geçirin. Dilimlenmiş soğanı kavurup sosu ve tavuğu ekleyin, 10 dakika pişirin. Çıtır tortilla üzerinde marul ve kremayla servis edin."
+  },
+  {
+   "id": "intl-mx-yesil-soslu-tavuklu-enchilada",
+   "origen": "Meksika",
+   "nombre": "Yeşil soslu tavuklu enchilada",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Tavuk göğsü: 250 g", "Mısır tortillası: 8", "Yeşil domates: 500 g", "Acı biber: 2", "Soğan: 1", "Sarımsak: 1 diş", "Kişniş", "Krema", "Beyaz peynir: 80 g", "Ayçiçek yağı", "Tuz"],
+   "pasos": "Yeşil domates ve biberleri haşlayıp soğan, sarımsak ve kişnişle blenderdan geçirin, sosu 10 dakika pişirin. Tortillaları sıcak yağda yumuşatıp tavukla doldurun, sarın ve sos, krema ve peynirle kaplayın."
+  },
+  {
+   "id": "intl-mx-peynir-dolgulu-biber-chiles-rellenos",
+   "origen": "Meksika",
+   "nombre": "Peynir dolgulu biber (chiles rellenos)",
+   "tipo": "cena",
+   "minutos": 50,
+   "ingredientes": ["Dolmalık biber: 4", "Kaşar peyniri: 150 g", "Yumurta: 3", "Un", "Domates: 3", "Soğan: ½", "Sarımsak: 1 diş", "Ayçiçek yağı", "Tuz"],
+   "pasos": "Biberleri közleyip kabuklarını soyun, yarıp peynirle doldurun. Una bulayıp köpürtülmüş yumurtaya batırın ve kızartın. Domates, soğan ve sarımsak sosunda servis edin."
+  },
+  {
+   "id": "intl-mx-tavuklu-pozole",
+   "origen": "Meksika",
+   "nombre": "Tavuklu pozole",
+   "tipo": "ambas",
+   "minutos": 45,
+   "ingredientes": ["Tavuk but: 450 g", "Mısır konservesi: 1", "İsot: 1 yemek kaşığı", "Sarımsak: 3 diş", "Soğan: 1", "Kekik", "Lahana: ¼", "Turp: 4", "Misket limonu: 1", "Tuz"],
+   "pasos": "Tavuğu soğan ve sarımsakla 30 dakika haşlayıp didikleyin. Isotu sarımsakla ezip suya ve mısıra ekleyin, 15 dakika pişirin. Lahana, turp, kekik ve limonla servis edin."
+  },
+  {
+   "id": "intl-mx-meksika-tortilla-corbasi",
+   "origen": "Meksika",
+   "nombre": "Meksika tortilla çorbası",
+   "tipo": "comida",
+   "minutos": 30,
+   "ingredientes": ["Mısır tortillası: 6", "Domates: 3", "Soğan: ½", "Sarımsak: 1 diş", "Tavuk suyu: 4 su bardağı", "Avokado: 1", "Beyaz peynir: 60 g", "Krema", "Ayçiçek yağı", "Tuz"],
+   "pasos": "Tortillaları şerit kesip kızartın. Domates, soğan ve sarımsağı blenderdan geçirip kavurun, tavuk suyunu ekleyip 10 dakika pişirin. Şeritler, avokado, peynir ve kremayla servis edin."
+  },
+  {
+   "id": "intl-mx-meksika-usulu-kirmizi-pilav",
+   "origen": "Meksika",
+   "nombre": "Meksika usulü kırmızı pilav",
+   "tipo": "ambas",
+   "minutos": 30,
+   "ingredientes": ["Baldo pirinç: 1 su bardağı", "Domates: 2", "Soğan: ½", "Sarımsak: 1 diş", "Havuç: 1", "Bezelye: ½ su bardağı", "Tavuk suyu: 2 su bardağı", "Ayçiçek yağı", "Tuz"],
+   "pasos": "Pirinci yağda pembeleşene kadar kavurun. Soğan ve sarımsakla blenderdan geçirilmiş domatesi, sebzeleri ve tavuk suyunu ekleyip kapağı kapalı 18 dakika pişirin."
+  },
+  {
+   "id": "intl-mx-kirmizi-soslu-chilaquiles",
+   "origen": "Meksika",
+   "nombre": "Kırmızı soslu chilaquiles",
+   "tipo": "comida",
+   "minutos": 25,
+   "ingredientes": ["Mısır tortillası: 8", "Domates: 3", "İsot: 1 yemek kaşığı", "Sarımsak: 1 diş", "Soğan: ½", "Yumurta: 2", "Krema", "Beyaz peynir: 50 g", "Ayçiçek yağı", "Tuz"],
+   "pasos": "Tortillaları üçgen kesip kızartın. Domates, isot, sarımsak ve soğanı blenderdan geçirip sosu 10 dakika pişirin. Servisten hemen önce cipsleri sosa bulayıp sahanda yumurta, krema ve peynirle sunun."
+  },
+  {
+   "id": "intl-mx-biftekli-tako",
+   "origen": "Meksika",
+   "nombre": "Biftekli tako",
+   "tipo": "cena",
+   "minutos": 30,
+   "ingredientes": ["Dana biftek: 350 g", "Mısır tortillası: 8", "Soğan: 1", "Kişniş", "Misket limonu: 1", "Acı biber: 1", "Domates: 2", "Ayçiçek yağı", "Tuz"],
+   "pasos": "Domates, soğan, acı biber, kişniş, tuz ve limonla salsa yapın. Eti doğrayıp yüksek ateşte mühürleyin. Sıcak tortillalarda soğan, kişniş ve salsayla servis edin."
+  },
+  {
+   "id": "intl-us-firinda-makarna-peynirli-mac-and-cheese",
+   "origen": "ABD",
+   "nombre": "Fırında makarna peynirli (mac and cheese)",
+   "tipo": "ambas",
+   "minutos": 25,
+   "ingredientes": ["Makarna: 200 g", "Kaşar peyniri: 150 g", "Süt: 2 su bardağı", "Tereyağı: 2 yemek kaşığı", "Un: 2 yemek kaşığı", "Hardal: 1 çay kaşığı", "Ekmek kırıntısı", "Tuz"],
+   "pasos": "Makarnayı haşlayın. Tereyağı, un ve sütle beşamel yapıp hardal ve rendelenmiş kaşarı eritin. Makarnayla karıştırıp kırıntı serpin ve 200 °C fırında 10 dakika kızartın."
+  },
+  {
+   "id": "intl-us-tavuklu-pot-pie-amerikan-tavuk-turtasi",
+   "origen": "ABD",
+   "nombre": "Tavuklu pot pie (Amerikan tavuk turtası)",
+   "tipo": "cena",
+   "minutos": 60,
+   "ingredientes": ["Tavuk göğsü: 350 g", "Dondurulmuş sebze: 2 su bardağı", "Soğan: 1", "Tereyağı: 3 yemek kaşığı", "Un: 3 yemek kaşığı", "Tavuk suyu: 1,5 su bardağı", "Süt: ½ su bardağı", "Yufka: 2", "Yumurta: 1", "Tuz"],
+   "pasos": "Soğanı tereyağında soteleyip unu ekleyin, tavuk suyu ve sütle koyu bir sos yapın. Küp tavuk ve sebzeleri katın. Kaba döküp üzerini katlanmış yufkayla örtün, yumurta sürüp 200 °C fırında 30 dakika pişirin."
+  },
+  {
+   "id": "intl-us-ev-yapimi-cheeseburger",
+   "origen": "ABD",
+   "nombre": "Ev yapımı cheeseburger",
+   "tipo": "ambas",
+   "minutos": 25,
+   "ingredientes": ["Dana kıyma: 400 g", "Hamburger ekmeği: 4", "Kaşar peyniri: 4 dilim", "Marul", "Domates: 1", "Kırmızı soğan: 1", "Turşu", "Ketçap", "Hardal", "Tuz"],
+   "pasos": "Kıymayı tuzlayıp dört köfte yapın ve tavada iki yüzünü pişirin, son dakikada peynir koyun. Kızarmış ekmekte marul, domates, soğan, turşu ve soslarla servis edin."
+  },
+  {
+   "id": "intl-us-firinda-barbeku-soslu-tavuk",
+   "origen": "ABD",
+   "nombre": "Fırında barbekü soslu tavuk",
+   "tipo": "cena",
+   "minutos": 50,
+   "ingredientes": ["Tavuk but: 600 g", "Ketçap: ½ su bardağı", "Elma sirkesi: 2 yemek kaşığı", "Bal: 2 yemek kaşığı", "Soya sosu: 1 yemek kaşığı", "Kırmızı toz biber", "Sarımsak: 1 diş", "Lahana: ¼", "Havuç: 1", "Mayonez", "Tuz"],
+   "pasos": "Ketçap, sirke, bal, soya sosu, toz biber ve sarımsakla barbekü sosu yapın. Tavuğu sosla kaplayıp 200 °C fırında 35 dakika pişirin. Rendelenmiş lahana ve havuçla mayonezli coleslaw yapıp yanında servis edin."
+  },
+  {
+   "id": "intl-us-amerikan-usulu-fasulyeli-chili",
+   "origen": "ABD",
+   "nombre": "Amerikan usulü fasulyeli chili",
+   "tipo": "ambas",
+   "minutos": 50,
+   "ingredientes": ["Dana kıyma: 350 g", "Konserve fasulye: 1", "Domates: 3", "Soğan: 1", "Kapya biber: 1", "Sarımsak: 2 diş", "Kimyon", "Kırmızı toz biber", "Pul biber", "Kaşar peyniri: 50 g", "Tuz"],
+   "pasos": "Kıymayı soğan, biber ve sarımsakla kavurun. Baharatları, domatesi ve fasulyeyi ekleyip kısık ateşte 30 dakika pişirin. Rendelenmiş kaşarla servis edin."
+  },
+  {
+   "id": "intl-us-midyeli-amerikan-corbasi-clam-chowder",
+   "origen": "ABD",
+   "nombre": "Midyeli Amerikan çorbası (clam chowder)",
+   "tipo": "comida",
+   "minutos": 35,
+   "ingredientes": ["Midye: 400 g", "Patates: 2", "Soğan: 1", "Kereviz: ½", "Tereyağı: 2 yemek kaşığı", "Un: 2 yemek kaşığı", "Süt: 2 su bardağı", "Krema: ½ su bardağı", "Kekik", "Tuz"],
+   "pasos": "Midyeleri az suda açılana kadar haşlayıp ayıklayın, suyunu saklayın. Soğan ve kerevizi tereyağında soteleyip unu ekleyin, süt ve midye suyunu dökün. Küp patatesleri 15 dakika pişirin, midye ve kremayı ekleyin."
+  },
+  {
+   "id": "intl-us-yaban-mersinli-pankek",
+   "origen": "ABD",
+   "nombre": "Yaban mersinli pankek",
+   "tipo": "comida",
+   "minutos": 25,
+   "ingredientes": ["Un: 1,5 su bardağı", "Kabartma tozu: 2 çay kaşığı", "Yumurta: 1", "Süt: 1 su bardağı", "Tereyağı: 2 yemek kaşığı", "Toz şeker: 1 yemek kaşığı", "Yaban mersini: 1 su bardağı", "Bal"],
+   "pasos": "Un, kabartma tozu ve şekeri karıştırın, yumurta, süt ve eritilmiş tereyağını ekleyin. Tavaya hamur döküp yaban mersini serpin, iki yüzünü pişirin. Bal ile servis edin."
+  },
+  {
+   "id": "intl-us-cobb-salatasi",
+   "origen": "ABD",
+   "nombre": "Cobb salatası",
+   "tipo": "comida",
+   "minutos": 20,
+   "ingredientes": ["Tavuk göğsü: 250 g", "Marul: 1", "Yumurta: 2", "Avokado: 1", "Domates: 2", "Hindi füme: 80 g", "Rokfor peyniri: 50 g", "Zeytinyağı", "Sirke", "Hardal", "Tuz"],
+   "pasos": "Tavuğu ızgarada pişirin, yumurtaları haşlayın. Marulun üzerine tavuk, yumurta, avokado, domates, füme hindi ve peyniri sıra sıra dizin. Zeytinyağı, sirke ve hardallı sosla servis edin."
+  },
+  {
+   "id": "intl-id-endonezya-usulu-kizarmis-pilav-nasi-goreng",
+   "origen": "Endonezya",
+   "nombre": "Endonezya usulü kızarmış pilav (nasi goreng)",
+   "tipo": "ambas",
+   "minutos": 25,
+   "ingredientes": ["Pirinç: 2 su bardağı", "Yumurta: 2", "Tavuk göğsü: 150 g", "Kırmızı soğan: 1", "Sarımsak: 2 diş", "Acı biber: 1", "Soya sosu: 2 yemek kaşığı", "Bal: 1 yemek kaşığı", "Salatalık: 1", "Ayçiçek yağı", "Tuz"],
+   "pasos": "Soğumuş pişmiş pilav kullanın. Soğan, sarımsak ve biberi kavurun, küp tavuğu, ardından pilavı, soya sosu ve balı yüksek ateşte ekleyin. Sahanda yumurta ve salatalıkla servis edin."
+  },
+  {
+   "id": "intl-id-fistik-soslu-tavuk-satay",
+   "origen": "Endonezya",
+   "nombre": "Fıstık soslu tavuk satay",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Tavuk göğsü: 400 g", "Soya sosu: 3 yemek kaşığı", "Bal: 1 yemek kaşığı", "Sarımsak: 2 diş", "Fıstık ezmesi: 4 yemek kaşığı", "Acı biber: 1", "Misket limonu: 1", "Baldo pirinç: 1 su bardağı", "Tuz"],
+   "pasos": "Küp tavuğu soya sosu, bal ve sarımsakla marine edip şişlere dizin. Fıstık ezmesi, biber, limon ve sıcak suyla sos yapın. Izgarada pişirip sos ve pilavla servis edin."
+  },
+  {
+   "id": "intl-id-etli-rendang",
+   "origen": "Endonezya",
+   "nombre": "Etli rendang",
+   "tipo": "cena",
+   "minutos": 180,
+   "ingredientes": ["Kuşbaşı et: 500 g", "Hindistan cevizi sütü: 800 ml", "Kırmızı soğan: 4", "Sarımsak: 4 diş", "Acı biber: 3", "Zencefil", "Zerdeçal", "Limon otu: 2", "Defne yaprağı: 2", "Hindistan cevizi rendesi: 3 yemek kaşığı", "Tuz"],
+   "pasos": "Soğan, sarımsak, biber, zencefil ve zerdeçalı ezin. Macunu hindistan cevizi sütü, limon otu ve defneyle pişirin, eti ekleyip karıştırarak çok kısık ateşte 2,5–3 saat, suyunu çekip koyulaşana kadar pişirin. Sonda kavrulmuş hindistan cevizini ekleyin."
+  },
+  {
+   "id": "intl-id-gado-gado-fistik-soslu-sebze-salatasi",
+   "origen": "Endonezya",
+   "nombre": "Gado-gado (fıstık soslu sebze salatası)",
+   "tipo": "comida",
+   "minutos": 30,
+   "ingredientes": ["Patates: 2", "Taze fasulye: 100 g", "Lahana: ¼", "Tofu: 200 g", "Yumurta: 2", "Salatalık: 1", "Fıstık ezmesi: 4 yemek kaşığı", "Soya sosu: 1 yemek kaşığı", "Misket limonu: 1", "Acı biber: 1", "Sarımsak: 1 diş"],
+   "pasos": "Sebzeleri ve yumurtaları haşlayın, tofuyu kızartın. Fıstık ezmesi, sarımsak, biber, limon, soya sosu ve sıcak suyla sos yapın. Hepsini dizip sosu dökün."
+  },
+  {
+   "id": "intl-id-soto-ayam-endonezya-tavuk-corbasi",
+   "origen": "Endonezya",
+   "nombre": "Soto ayam (Endonezya tavuk çorbası)",
+   "tipo": "comida",
+   "minutos": 50,
+   "ingredientes": ["Tavuk göğsü: 350 g", "Pirinç eriştesi: 80 g", "Lahana: ¼", "Yumurta: 2", "Kırmızı soğan: 1", "Sarımsak: 3 diş", "Zerdeçal", "Zencefil", "Limon otu: 1", "Misket limonu: 1", "Kereviz: ½", "Tuz"],
+   "pasos": "Tavuğu limon otuyla 1,5 litre suda haşlayıp didikleyin. Soğan, sarımsak, zencefil ve zerdeçalı ezip kavurun ve suya ekleyin. Erişte, lahana, tavuk, haşlanmış yumurta ve limonla servis edin."
+  },
+  {
+   "id": "intl-id-mie-goreng-endonezya-usulu-kizarmis-eriste",
+   "origen": "Endonezya",
+   "nombre": "Mie goreng (Endonezya usulü kızarmış erişte)",
+   "tipo": "ambas",
+   "minutos": 20,
+   "ingredientes": ["Erişte: 200 g", "Tavuk göğsü: 150 g", "Lahana: ¼", "Havuç: 1", "Yumurta: 1", "Sarımsak: 3 diş", "Kırmızı soğan: 1", "Soya sosu: 3 yemek kaşığı", "Bal: 1 yemek kaşığı", "Ayçiçek yağı"],
+   "pasos": "Erişteyi haşlayın. Sarımsak ve soğanı kavurun, tavuk ve yumurtayı, ardından sebzeleri ekleyin. Erişte, soya sosu ve balı ekleyip karıştırın."
+  },
+  {
+   "id": "intl-id-opor-ayam-hindistan-cevizi-soslu-tavuk",
+   "origen": "Endonezya",
+   "nombre": "Opor ayam (hindistan cevizi soslu tavuk)",
+   "tipo": "cena",
+   "minutos": 50,
+   "ingredientes": ["Tavuk but: 600 g", "Hindistan cevizi sütü: 400 ml", "Kırmızı soğan: 2", "Sarımsak: 3 diş", "Kişniş tohumu: 1 çay kaşığı", "Zencefil", "Limon otu: 1", "Defne yaprağı: 1", "Baldo pirinç: 1 su bardağı", "Tuz"],
+   "pasos": "Soğan, sarımsak, kişniş tohumu ve zencefili ezip limon otu ve defneyle kavurun. Tavuk, hindistan cevizi sütü ve biraz suyu ekleyip kısık ateşte 35 dakika pişirin. Pilavla servis edin."
+  },
+  {
+   "id": "intl-id-ayam-bakar-kecap-soya-soslu-izgara-tavuk",
+   "origen": "Endonezya",
+   "nombre": "Ayam bakar kecap (soya soslu ızgara tavuk)",
+   "tipo": "cena",
+   "minutos": 45,
+   "ingredientes": ["Tavuk but: 600 g", "Soya sosu: 4 yemek kaşığı", "Bal: 2 yemek kaşığı", "Sarımsak: 3 diş", "Kırmızı soğan: 1", "Zencefil", "Misket limonu: 1", "Tereyağı: 1 yemek kaşığı", "Baldo pirinç: 1 su bardağı", "Tuz"],
+   "pasos": "Tavuğu ezilmiş soğan, sarımsak, zencefil, soya sosu, bal ve bir su bardağı suyla suyunu çekene kadar pişirin. Tereyağı ve sos sürerek ızgarada kızartın. Pilav ve limonla servis edin."
+  },
+  {
+   "id": "intl-it-sarimsakli-ve-aci-biberli-spagetti-aglio-e-olio",
+   "origen": "İtalya",
+   "nombre": "Sarımsaklı ve acı biberli spagetti (aglio e olio)",
+   "tipo": "ambas",
+   "minutos": 15,
+   "ingredientes": ["Spagetti: 200 g", "Sarımsak: 4 diş", "Pul biber", "Maydanoz", "Zeytinyağı: 4 yemek kaşığı", "Kaşar peyniri: 40 g", "Tuz"],
+   "pasos": "Makarnayı haşlayın. Sarımsağı ve pul biberi zeytinyağında kısık ateşte çevirin. Makarna, biraz haşlama suyu ve maydanozla karıştırıp peynirle servis edin."
+  },
+  {
+   "id": "intl-it-penne-arrabbiata",
+   "origen": "İtalya",
+   "nombre": "Penne arrabbiata",
+   "tipo": "ambas",
+   "minutos": 25,
+   "ingredientes": ["Makarna: 200 g", "Domates: 4", "Sarımsak: 2 diş", "Pul biber", "Maydanoz", "Zeytinyağı", "Kaşar peyniri: 40 g", "Tuz"],
+   "pasos": "Sarımsak ve pul biberi zeytinyağında çevirin, rendelenmiş domatesi ekleyip 15 dakika pişirin. Haşlanmış makarnayla karıştırın."
+  },
+  {
+   "id": "intl-it-bolonez-soslu-lazanya",
+   "origen": "İtalya",
+   "nombre": "Bolonez soslu lazanya",
+   "tipo": "cena",
+   "minutos": 80,
+   "ingredientes": ["Lazanya yaprağı: 8", "Dana kıyma: 300 g", "Domates: 4", "Soğan: 1", "Havuç: 1", "Süt: 2 su bardağı", "Tereyağı: 2 yemek kaşığı", "Un: 2 yemek kaşığı", "Kaşar peyniri: 100 g", "Tuz"],
+   "pasos": "Kıymayı soğan, havuç ve domatesle 30 dakika pişirin. Tereyağı, un ve sütle beşamel yapın. Yaprak, kıyma, beşamel ve kaşarı kat kat dizip 190 °C fırında 30 dakika pişirin."
+  },
+  {
+   "id": "intl-it-mantarli-risotto",
+   "origen": "İtalya",
+   "nombre": "Mantarlı risotto",
+   "tipo": "cena",
+   "minutos": 35,
+   "ingredientes": ["Baldo pirinç: 1 su bardağı", "Mantar: 250 g", "Soğan: 1", "Tavuk suyu: 4 su bardağı", "Tereyağı: 2 yemek kaşığı", "Kaşar peyniri: 50 g", "Zeytinyağı", "Tuz"],
+   "pasos": "Soğan ve mantarı soteleyin. Pirinci çevirip sıcak suyu kepçe kepçe ekleyerek karıştırın, yaklaşık 18 dakika. Ocaktan alıp tereyağı ve peyniri ekleyin."
+  },
+  {
+   "id": "intl-it-ev-yapimi-margarita-pizza",
+   "origen": "İtalya",
+   "nombre": "Ev yapımı margarita pizza",
+   "tipo": "ambas",
+   "minutos": 40,
+   "ingredientes": ["Un: 2 su bardağı", "Maya: 1 tatlı kaşığı", "Domates: 2", "Mozzarella: 150 g", "Fesleğen", "Kekik", "Zeytinyağı", "Tuz"],
+   "pasos": "Un, maya, tuz ve ılık suyla hamur yoğurup 1 saat mayalandırın. İnce açıp rendelenmiş domates, kekik ve mozzarellayı koyun. 240 °C fırında 12–15 dakika pişirin, fesleğenle servis edin."
+  },
+  {
+   "id": "intl-it-italyan-usulu-avci-tavuk-cacciatore",
+   "origen": "İtalya",
+   "nombre": "İtalyan usulü avcı tavuk (cacciatore)",
+   "tipo": "cena",
+   "minutos": 50,
+   "ingredientes": ["Tavuk but: 600 g", "Domates: 4", "Soğan: 1", "Kapya biber: 1", "Mantar: 150 g", "Sarımsak: 2 diş", "Biberiye", "Zeytinyağı", "Tuz"],
+   "pasos": "Tavuğu kızartın. Soğan, biber, sarımsak ve mantarı soteleyin, domates ve biberiyeyi ekleyin. Tavuğu geri koyup kapağı kapalı 35 dakika pişirin."
+  },
+  {
+   "id": "intl-it-pesto-soslu-makarna",
+   "origen": "İtalya",
+   "nombre": "Pesto soslu makarna",
+   "tipo": "ambas",
+   "minutos": 20,
+   "ingredientes": ["Spagetti: 200 g", "Fesleğen: 2 demet", "Çam fıstığı: 2 yemek kaşığı", "Kaşar peyniri: 40 g", "Sarımsak: 1 diş", "Zeytinyağı: 6 yemek kaşığı", "Tuz"],
+   "pasos": "Fesleğen, fıstık, sarımsak, peynir ve zeytinyağını robottan geçirin. Sıcak makarna ve biraz haşlama suyuyla karıştırın."
+  },
+  {
+   "id": "intl-it-domates-soslu-patates-gnocchi",
+   "origen": "İtalya",
+   "nombre": "Domates soslu patates gnocchi",
+   "tipo": "ambas",
+   "minutos": 30,
+   "ingredientes": ["Patates: 3", "Un: 1 su bardağı", "Yumurta: 1", "Domates: 4", "Sarımsak: 2 diş", "Fesleğen", "Mozzarella: 100 g", "Zeytinyağı", "Tuz"],
+   "pasos": "Haşlanmış patatesi ezip un ve yumurtayla yoğurun, küçük parçalar kesip yüzene kadar haşlayın. Domates sosuyla karıştırıp mozzarella ile 5 dakika fırınlayın."
+  },
+  {
+   "id": "intl-it-fasulyeli-makarna-corbasi-pasta-e-fagioli",
+   "origen": "İtalya",
+   "nombre": "Fasulyeli makarna çorbası (pasta e fagioli)",
+   "tipo": "comida",
+   "minutos": 35,
+   "ingredientes": ["Makarna: 100 g", "Konserve fasulye: 1", "Domates: 2", "Soğan: 1", "Havuç: 1", "Kereviz: ½", "Tavuk suyu: 4 su bardağı", "Biberiye", "Zeytinyağı", "Tuz"],
+   "pasos": "Soğan, havuç ve kerevizi soteleyin, domates, su ve fasulyeyi ekleyip 10 dakika pişirin. Makarnayı ekleyip yumuşayana kadar pişirin. Koyu olmalı."
+  },
+  {
+   "id": "intl-fr-ratatouille",
+   "origen": "Fransa",
+   "nombre": "Ratatouille",
+   "tipo": "ambas",
+   "minutos": 60,
+   "ingredientes": ["Patlıcan: 1", "Kabak: 1", "Kapya biber: 1", "Soğan: 1", "Domates: 3", "Sarımsak: 2 diş", "Kekik", "Zeytinyağı", "Tuz"],
+   "pasos": "Sebzeleri küp doğrayın. Soğan ve biberi soteleyin, patlıcan ve kabağı, ardından domates, sarımsak ve kekiği ekleyin. Kısık ateşte 40 dakika pişirin."
+  },
+  {
+   "id": "intl-fr-ispanakli-kis",
+   "origen": "Fransa",
+   "nombre": "Ispanaklı kiş",
+   "tipo": "ambas",
+   "minutos": 60,
+   "ingredientes": ["Un: 1,5 su bardağı", "Tereyağı: 100 g", "Ispanak: 200 g", "Yumurta: 3", "Krema: 1 su bardağı", "Kaşar peyniri: 80 g", "Tuz"],
+   "pasos": "Un, tereyağı ve biraz suyla hamur yapıp kalıba yayın. Ispanağı soteleyip yerleştirin. Yumurta, krema, peynir ve tuzu çırpıp dökün. 180 °C fırında 35 dakika pişirin."
+  },
+  {
+   "id": "intl-fr-mantarli-kremali-tavuk-fricassee",
+   "origen": "Fransa",
+   "nombre": "Mantarlı kremalı tavuk (fricassée)",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Tavuk göğsü: 400 g", "Mantar: 250 g", "Soğan: 1", "Krema: 1 su bardağı", "Tereyağı: 1 yemek kaşığı", "Un: 1 yemek kaşığı", "Tavuk suyu: 1 su bardağı", "Baldo pirinç: 1 su bardağı", "Maydanoz", "Tuz"],
+   "pasos": "Tavuğu tereyağında kızartın. Soğan ve mantarı ekleyin, unu serpin, tavuk suyu ve kremayla 15 dakika pişirin. Pilav ve maydanozla servis edin."
+  },
+  {
+   "id": "intl-fr-fransiz-sogan-corbasi",
+   "origen": "Fransa",
+   "nombre": "Fransız soğan çorbası",
+   "tipo": "comida",
+   "minutos": 60,
+   "ingredientes": ["Soğan: 4", "Tereyağı: 2 yemek kaşığı", "Un: 1 yemek kaşığı", "Et suyu tablet: 1", "Ekmek: 4 dilim", "Kaşar peyniri: 80 g", "Kekik", "Tuz"],
+   "pasos": "Soğanları tereyağında kısık ateşte 30 dakika karamelize edin. Unu ve 4 su bardağı et suyunu ekleyip 15 dakika pişirin. Kaselere alıp kızarmış ekmek ve kaşarla fırında gratine edin."
+  },
+  {
+   "id": "intl-fr-firinda-kremali-patates-gratin-dauphinois",
+   "origen": "Fransa",
+   "nombre": "Fırında kremalı patates (gratin dauphinois)",
+   "tipo": "cena",
+   "minutos": 70,
+   "ingredientes": ["Patates: 4", "Krema: 1 su bardağı", "Süt: 1 su bardağı", "Sarımsak: 1 diş", "Tereyağı: 1 yemek kaşığı", "Tuz"],
+   "pasos": "Patatesleri ince dilimleyin. Kabı sarımsak ve tereyağıyla ovun, patatesleri dizin, tuzlu krema ve sütü dökün. 170 °C fırında 60 dakika pişirin."
+  },
+  {
+   "id": "intl-fr-nis-salatasi-nicoise",
+   "origen": "Fransa",
+   "nombre": "Nis salatası (niçoise)",
+   "tipo": "comida",
+   "minutos": 20,
+   "ingredientes": ["Ton balığı konservesi: 2", "Yumurta: 2", "Patates: 2", "Taze fasulye: 150 g", "Domates: 2", "Siyah zeytin", "Marul", "Sirke", "Zeytinyağı", "Tuz"],
+   "pasos": "Yumurta, patates ve fasulyeyi haşlayın. Marulun üzerine doğranmış malzemeleri, ton balığını ve zeytinleri dizip zeytinyağı ve sirkeyle tatlandırın."
+  },
+  {
+   "id": "intl-gr-cacikli-tavuk-souvlaki",
+   "origen": "Yunanistan",
+   "nombre": "Cacıklı tavuk souvlaki",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Tavuk göğsü: 400 g", "Süzme yoğurt: 1 su bardağı", "Salatalık: 1", "Sarımsak: 2 diş", "Limon: 1", "Kekik", "Lavaş: 2", "Domates: 1", "Kırmızı soğan: 1", "Zeytinyağı", "Tuz"],
+   "pasos": "Tavuğu zeytinyağı, limon, sarımsak ve kekikle marine edip şişte pişirin. Yoğurdu rendelenmiş salatalık ve sarımsakla karıştırın. Lavaşta domates ve soğanla servis edin."
+  },
+  {
+   "id": "intl-gr-yunan-koy-salatasi-horiatiki",
+   "origen": "Yunanistan",
+   "nombre": "Yunan köy salatası (horiatiki)",
+   "tipo": "comida",
+   "minutos": 15,
+   "ingredientes": ["Domates: 3", "Salatalık: 1", "Sivri biber: 1", "Kırmızı soğan: 1", "Beyaz peynir: 150 g", "Siyah zeytin", "Kekik", "Zeytinyağı", "Tuz"],
+   "pasos": "Sebzeleri iri doğrayın, üzerine bütün beyaz peyniri ve zeytinleri koyun. Zeytinyağı, kekik ve tuzla servis edin."
+  },
+  {
+   "id": "intl-gr-spanakopita-yunan-ispanakli-boregi",
+   "origen": "Yunanistan",
+   "nombre": "Spanakopita (Yunan ıspanaklı böreği)",
+   "tipo": "ambas",
+   "minutos": 60,
+   "ingredientes": ["Yufka: 3", "Ispanak: 400 g", "Beyaz peynir: 200 g", "Yumurta: 2", "Taze soğan: 2", "Dereotu", "Zeytinyağı"],
+   "pasos": "Ispanağı taze soğanla soteleyip peynir, yumurta ve dereotuyla karıştırın. Zeytinyağı sürülmüş yufkaları kat kat dizip harcı yayın, üzerini kapatın. 180 °C fırında 40 dakika pişirin."
+  },
+  {
+   "id": "intl-gr-firinda-yunan-usulu-fasulye-gigantes",
+   "origen": "Yunanistan",
+   "nombre": "Fırında Yunan usulü fasulye (gigantes)",
+   "tipo": "ambas",
+   "minutos": 60,
+   "ingredientes": ["Konserve fasulye: 2", "Domates: 4", "Soğan: 1", "Havuç: 1", "Sarımsak: 2 diş", "Dereotu", "Beyaz peynir: 80 g", "Zeytinyağı", "Tuz"],
+   "pasos": "Soğan, havuç ve sarımsağı soteleyin, domates ve fasulyeyi ekleyin. Fırın kabında 180 °C'de 40 dakika pişirin. Peynir ve dereotuyla servis edin."
+  },
+  {
+   "id": "intl-gr-yunan-usulu-musakka",
+   "origen": "Yunanistan",
+   "nombre": "Yunan usulü musakka",
+   "tipo": "cena",
+   "minutos": 90,
+   "ingredientes": ["Patlıcan: 2", "Patates: 2", "Dana kıyma: 300 g", "Domates: 3", "Soğan: 1", "Tarçın", "Süt: 2 su bardağı", "Tereyağı: 2 yemek kaşığı", "Un: 2 yemek kaşığı", "Kaşar peyniri: 60 g", "Zeytinyağı", "Tuz"],
+   "pasos": "Patlıcan ve patatesleri dilimleyip fırında pişirin. Kıymayı soğan, domates ve tarçınla pişirin. Kat kat dizip beşamel ve kaşarla 180 °C fırında 40 dakika pişirin."
+  },
+  {
+   "id": "intl-ma-limonlu-zeytinli-tavuk-tajin",
+   "origen": "Fas",
+   "nombre": "Limonlu zeytinli tavuk tajin",
+   "tipo": "cena",
+   "minutos": 60,
+   "ingredientes": ["Tavuk but: 600 g", "Soğan: 2", "Limon: 1", "Yeşil zeytin: 80 g", "Sarımsak: 2 diş", "Zencefil", "Zerdeçal", "Kimyon", "Maydanoz", "Zeytinyağı", "Tuz"],
+   "pasos": "Tavuğu kızartın. Soğan, sarımsak ve baharatları, bir su bardağı suyu ekleyip kapağı kapalı 40 dakika pişirin. Limon dilimleri ve zeytinleri ekleyip 10 dakika daha pişirin."
+  },
+  {
+   "id": "intl-ma-fas-usulu-harira-corbasi",
+   "origen": "Fas",
+   "nombre": "Fas usulü harira çorbası",
+   "tipo": "comida",
+   "minutos": 50,
+   "ingredientes": ["Kırmızı mercimek: ½ su bardağı", "Nohut: ½ su bardağı", "Domates: 3", "Soğan: 1", "Kereviz: ½", "Maydanoz", "Zencefil", "Zerdeçal", "Tarçın", "Un: 1 yemek kaşığı", "Limon: 1", "Zeytinyağı", "Tuz"],
+   "pasos": "Soğan ve kerevizi baharatlarla soteleyin, domates, mercimek ve 6 su bardağı suyu ekleyip 25 dakika pişirin. Haşlanmış nohudu ekleyip suyla açılmış unla koyulaştırın. Limonla servis edin."
+  },
+  {
+   "id": "intl-ma-sebzeli-fas-kuskusu",
+   "origen": "Fas",
+   "nombre": "Sebzeli Fas kuskusu",
+   "tipo": "ambas",
+   "minutos": 40,
+   "ingredientes": ["Kuskus: 1 su bardağı", "Kabak: 1", "Havuç: 2", "Nohut: ½ su bardağı", "Soğan: 1", "Bal kabağı: 200 g", "Kimyon", "Zerdeçal", "Tavuk suyu: 3 su bardağı", "Kuru üzüm", "Zeytinyağı", "Tuz"],
+   "pasos": "Sebzeleri baharatlı suda 20 dakika pişirip haşlanmış nohudu ekleyin. Kuskusu sıcak suyun bir kısmıyla demlendirin. Sebze, su ve kuru üzümle servis edin."
+  },
+  {
+   "id": "intl-ma-yumurtali-kefta-tajin",
+   "origen": "Fas",
+   "nombre": "Yumurtalı kefta tajin",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Dana kıyma: 400 g", "Domates: 4", "Soğan: 1", "Yumurta: 3", "Kimyon", "Kırmızı toz biber", "Maydanoz", "Zeytinyağı", "Tuz"],
+   "pasos": "Kıymayı rendelenmiş soğan, kimyon ve maydanozla küçük köfteler yapın. Baharatlı domates sosunda 20 dakika pişirin. Yumurtaları üzerine kırıp kapağı kapatın."
+  },
+  {
+   "id": "intl-ma-zaalouk-fas-usulu-patlican-salatasi",
+   "origen": "Fas",
+   "nombre": "Zaalouk (Fas usulü patlıcan salatası)",
+   "tipo": "comida",
+   "minutos": 40,
+   "ingredientes": ["Patlıcan: 2", "Domates: 3", "Sarımsak: 3 diş", "Kimyon", "Kırmızı toz biber", "Maydanoz", "Limon: ½", "Zeytinyağı", "Ekmek", "Tuz"],
+   "pasos": "Patlıcanları közleyip doğrayın. Domatesi sarımsak ve baharatlarla pişirin, patlıcanı ekleyip ezerek 15 dakika pişirin. Limon ve maydanozla ekmekle servis edin."
+  },
+  {
+   "id": "intl-tn-saksuka-tunus-usulu-yumurta",
+   "origen": "Tunus",
+   "nombre": "Şakşuka (Tunus usulü yumurta)",
+   "tipo": "ambas",
+   "minutos": 30,
+   "ingredientes": ["Yumurta: 4", "Domates: 4", "Kapya biber: 1", "Soğan: 1", "Sarımsak: 2 diş", "Kimyon", "Kırmızı toz biber", "Maydanoz", "Ekmek", "Zeytinyağı", "Tuz"],
+   "pasos": "Soğan ve biberi sarımsak ve baharatlarla soteleyin, domatesi ekleyip 10 dakika pişirin. Çukurlar açıp yumurtaları kırın, kapağı kapatın. Ekmekle servis edin."
+  },
+  {
+   "id": "intl-lb-yogurt-soslu-falafel",
+   "origen": "Lübnan",
+   "nombre": "Yoğurt soslu falafel",
+   "tipo": "ambas",
+   "minutos": 40,
+   "ingredientes": ["Nohut: 1 su bardağı", "Soğan: 1", "Sarımsak: 2 diş", "Maydanoz", "Kimyon", "Un: 2 yemek kaşığı", "Yoğurt: 1 su bardağı", "Lavaş: 2", "Ayçiçek yağı", "Tuz"],
+   "pasos": "Nohudu bir gece ıslatın. Çiğ olarak soğan, sarımsak, maydanoz ve kimyonla robottan geçirin, unu ekleyip toplar yapın ve kızartın. Lavaşta yoğurt sosuyla servis edin."
+  },
+  {
+   "id": "intl-lb-tabule",
+   "origen": "Lübnan",
+   "nombre": "Tabule",
+   "tipo": "comida",
+   "minutos": 25,
+   "ingredientes": ["Köftelik bulgur: ½ su bardağı", "Maydanoz: 2 demet", "Nane", "Domates: 2", "Taze soğan: 2", "Limon: 2", "Zeytinyağı", "Tuz"],
+   "pasos": "Bulguru ıslatın. Maydanoz, nane, domates ve soğanı çok ince kıyın. Bol limon, zeytinyağı ve tuzla karıştırın."
+  },
+  {
+   "id": "intl-lb-ev-usulu-tavuk-savarma",
+   "origen": "Lübnan",
+   "nombre": "Ev usulü tavuk şavarma",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Tavuk but: 500 g", "Yoğurt: ½ su bardağı", "Sarımsak: 3 diş", "Limon: 1", "Kimyon", "Kırmızı toz biber", "Zerdeçal", "Lavaş: 2", "Marul", "Domates: 1", "Tuz"],
+   "pasos": "Tavuğu yoğurt, sarımsak, limon ve baharatlarla marine edin. 230 °C fırında 25 dakika pişirip şerit doğrayın. Lavaşta marul, domates ve yoğurt sosuyla servis edin."
+  },
+  {
+   "id": "intl-lb-mucedere-mercimekli-pirinc",
+   "origen": "Lübnan",
+   "nombre": "Mücedere (mercimekli pirinç)",
+   "tipo": "ambas",
+   "minutos": 50,
+   "ingredientes": ["Yeşil mercimek: ¾ su bardağı", "Baldo pirinç: ½ su bardağı", "Soğan: 3", "Kimyon", "Yoğurt", "Zeytinyağı", "Tuz"],
+   "pasos": "Mercimeği 15 dakika haşlayın, pirinç, kimyon ve suyu ekleyip pirinç pişene kadar pişirin. Bol çıtır kızarmış soğanla, yoğurtla servis edin."
+  },
+  {
+   "id": "intl-in-hint-usulu-tavuk-kori",
+   "origen": "Hindistan",
+   "nombre": "Hint usulü tavuk köri",
+   "tipo": "cena",
+   "minutos": 45,
+   "ingredientes": ["Tavuk but: 500 g", "Soğan: 2", "Domates: 2", "Sarımsak: 3 diş", "Zencefil", "Köri: 2 yemek kaşığı", "Yoğurt: ½ su bardağı", "Baldo pirinç: 1 su bardağı", "Maydanoz", "Ayçiçek yağı", "Tuz"],
+   "pasos": "Soğanı sarımsak ve zencefille kavurun, köri, tavuk ve domatesi ekleyin. 25 dakika pişirip yoğurdu ekleyin. Pirinç pilavıyla servis edin."
+  },
+  {
+   "id": "intl-in-chana-masala-hint-usulu-nohut",
+   "origen": "Hindistan",
+   "nombre": "Chana masala (Hint usulü nohut)",
+   "tipo": "ambas",
+   "minutos": 35,
+   "ingredientes": ["Nohut: 1 su bardağı", "Soğan: 1", "Domates: 3", "Sarımsak: 2 diş", "Zencefil", "Garam masala: 1 yemek kaşığı", "Kimyon", "Zerdeçal", "Maydanoz", "Baldo pirinç: 1 su bardağı", "Ayçiçek yağı", "Tuz"],
+   "pasos": "Soğan, sarımsak ve zencefili baharatlarla kavurun, domates ve haşlanmış nohudu ekleyip 20 dakika pişirin. Pilavla servis edin."
+  },
+  {
+   "id": "intl-in-dal-tadka-hint-usulu-mercimek",
+   "origen": "Hindistan",
+   "nombre": "Dal tadka (Hint usulü mercimek)",
+   "tipo": "ambas",
+   "minutos": 40,
+   "ingredientes": ["Kırmızı mercimek: 1 su bardağı", "Soğan: 1", "Domates: 2", "Sarımsak: 3 diş", "Zencefil", "Zerdeçal", "Kimyon", "Pul biber", "Tereyağı: 1 yemek kaşığı", "Baldo pirinç: 1 su bardağı", "Tuz"],
+   "pasos": "Mercimeği zerdeçalla dağılana kadar pişirin. Tereyağında kimyon, sarımsak, pul biber, soğan ve domatesi kavurup üzerine dökün. Pilavla servis edin."
+  },
+  {
+   "id": "intl-in-tereyagli-tavuk-butter-chicken",
+   "origen": "Hindistan",
+   "nombre": "Tereyağlı tavuk (butter chicken)",
+   "tipo": "cena",
+   "minutos": 50,
+   "ingredientes": ["Tavuk göğsü: 500 g", "Yoğurt: ½ su bardağı", "Domates: 3", "Krema: ½ su bardağı", "Tereyağı: 2 yemek kaşığı", "Sarımsak: 3 diş", "Zencefil", "Garam masala: 1 yemek kaşığı", "Kırmızı toz biber", "Baldo pirinç: 1 su bardağı", "Tuz"],
+   "pasos": "Tavuğu yoğurt ve baharatlarla marine edip kızartın. Tereyağı, sarımsak, zencefil ve domatesle sos yapın, krema ve tavuğu ekleyip 15 dakika pişirin. Pilavla servis edin."
+  },
+  {
+   "id": "intl-in-sebzeli-biryani",
+   "origen": "Hindistan",
+   "nombre": "Sebzeli biryani",
+   "tipo": "ambas",
+   "minutos": 50,
+   "ingredientes": ["Baldo pirinç: 1 su bardağı", "Havuç: 1", "Bezelye: ½ su bardağı", "Karnabahar: ¼", "Soğan: 2", "Yoğurt: ½ su bardağı", "Garam masala: 1 yemek kaşığı", "Zerdeçal", "Zencefil", "Sarımsak: 2 diş", "Maydanoz", "Ayçiçek yağı", "Tuz"],
+   "pasos": "Soğanları kızartın. Sebzeleri sarımsak, zencefil ve baharatlarla soteleyip yoğurdu ekleyin. Yarı haşlanmış pirinç ve soğanla kapatıp çok kısık ateşte 20 dakika pişirin."
+  },
+  {
+   "id": "intl-in-aloo-gobi-patatesli-karnabahar",
+   "origen": "Hindistan",
+   "nombre": "Aloo gobi (patatesli karnabahar)",
+   "tipo": "ambas",
+   "minutos": 35,
+   "ingredientes": ["Patates: 3", "Karnabahar: 1", "Soğan: 1", "Domates: 2", "Zencefil", "Zerdeçal", "Kimyon", "Garam masala", "Maydanoz", "Ayçiçek yağı", "Tuz"],
+   "pasos": "Soğanı kimyon ve zencefille kavurun, baharatları ve domatesi, ardından patates ve karnabaharı az suyla ekleyin. Kapağı kapalı 20 dakika pişirin."
+  },
+  {
+   "id": "intl-in-ispanakli-patates-korisi-palak-aloo",
+   "origen": "Hindistan",
+   "nombre": "Ispanaklı patates körisi (palak aloo)",
+   "tipo": "ambas",
+   "minutos": 35,
+   "ingredientes": ["Ispanak: 400 g", "Patates: 3", "Soğan: 1", "Sarımsak: 2 diş", "Zencefil", "Kimyon", "Garam masala", "Domates: 1", "Ayçiçek yağı", "Tuz"],
+   "pasos": "Küp patatesleri haşlayın. Soğan, sarımsak, zencefil ve baharatları kavurun, domates ve ıspanağı ekleyip kısmen blenderdan geçirin. Patatesleri ekleyip 5 dakika pişirin."
+  },
+  {
+   "id": "intl-in-firinda-tavuk-tikka",
+   "origen": "Hindistan",
+   "nombre": "Fırında tavuk tikka",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Tavuk göğsü: 500 g", "Yoğurt: ¾ su bardağı", "Limon: 1", "Sarımsak: 2 diş", "Zencefil", "Garam masala: 1 yemek kaşığı", "Kırmızı toz biber", "Kırmızı soğan: 1", "Sivri biber: 2", "Tuz"],
+   "pasos": "Küp tavuğu yoğurt, limon ve baharatlarla en az 30 dakika marine edin. Soğan ve biberle şişlere dizip 230 °C fırında 20 dakika pişirin."
+  },
+  {
+   "id": "intl-cn-kung-pao-tavuk",
+   "origen": "Çin",
+   "nombre": "Kung pao tavuk",
+   "tipo": "cena",
+   "minutos": 25,
+   "ingredientes": ["Tavuk göğsü: 400 g", "Yer fıstığı: 50 g", "Pul biber", "Sarımsak: 2 diş", "Zencefil", "Taze soğan: 2", "Soya sosu: 3 yemek kaşığı", "Elma sirkesi: 1 yemek kaşığı", "Toz şeker: 1 yemek kaşığı", "Nişasta: 1 yemek kaşığı", "Baldo pirinç: 1 su bardağı", "Ayçiçek yağı"],
+   "pasos": "Küp tavuğu yüksek ateşte soteleyin. Sarımsak, zencefil, pul biber ve taze soğanı, ardından soya sosu, sirke, şeker ve suyla açılmış nişastayı ekleyin. Fıstıkla bitirip pilavla servis edin."
+  },
+  {
+   "id": "intl-cn-mapo-tofu",
+   "origen": "Çin",
+   "nombre": "Mapo tofu",
+   "tipo": "cena",
+   "minutos": 25,
+   "ingredientes": ["Tofu: 400 g", "Dana kıyma: 150 g", "Sarımsak: 2 diş", "Zencefil", "Taze soğan: 2", "Soya sosu: 2 yemek kaşığı", "Pul biber", "Nişasta: 1 yemek kaşığı", "Baldo pirinç: 1 su bardağı", "Ayçiçek yağı"],
+   "pasos": "Kıymayı sarımsak, zencefil ve pul biberle kavurun. Soya sosu, bir su bardağı su ve küp tofuyu ekleyip 5 dakika pişirin. Nişastayla koyulaştırıp taze soğan ve pilavla servis edin."
+  },
+  {
+   "id": "intl-cn-karidesli-cin-pilavi-yangzhou",
+   "origen": "Çin",
+   "nombre": "Karidesli Çin pilavı (Yangzhou)",
+   "tipo": "ambas",
+   "minutos": 20,
+   "ingredientes": ["Pirinç: 2 su bardağı", "Yumurta: 2", "Karides: 150 g", "Bezelye: ½ su bardağı", "Havuç: 1", "Taze soğan: 2", "Soya sosu: 2 yemek kaşığı", "Ayçiçek yağı"],
+   "pasos": "Soğumuş pişmiş pilav kullanın. Yumurtayı pişirip ayırın. Karides ve sebzeleri soteleyin, pilav ve soya sosunu yüksek ateşte ekleyin, yumurta ve taze soğanla karıştırın."
+  },
+  {
+   "id": "intl-cn-eksi-aci-cin-corbasi",
+   "origen": "Çin",
+   "nombre": "Ekşi acı Çin çorbası",
+   "tipo": "comida",
+   "minutos": 25,
+   "ingredientes": ["Tofu: 150 g", "Mantar: 100 g", "Yumurta: 1", "Tavuk suyu: 4 su bardağı", "Soya sosu: 2 yemek kaşığı", "Elma sirkesi: 2 yemek kaşığı", "Karabiber", "Nişasta: 2 yemek kaşığı", "Taze soğan: 1"],
+   "pasos": "Tavuk suyunu mantar ve tofu şeritleriyle ısıtın. Soya sosu, sirke ve karabiberi ekleyin, nişastayla koyulaştırıp çırpılmış yumurtayı karıştırarak ince ince dökün. Taze soğanla servis edin."
+  },
+  {
+   "id": "intl-cn-zencefilli-buharda-balik",
+   "origen": "Çin",
+   "nombre": "Zencefilli buharda balık",
+   "tipo": "cena",
+   "minutos": 25,
+   "ingredientes": ["Levrek: 2", "Zencefil", "Taze soğan: 3", "Soya sosu: 3 yemek kaşığı", "Ayçiçek yağı: 2 yemek kaşığı", "Baldo pirinç: 1 su bardağı"],
+   "pasos": "Balığı zencefil şeritleriyle 10 dakika buharda pişirin. Üzerine taze soğan koyup soya sosu gezdirin ve çok kızgın yağ dökün. Pilavla servis edin."
+  },
+  {
+   "id": "intl-cn-tavuklu-chow-mein",
+   "origen": "Çin",
+   "nombre": "Tavuklu chow mein",
+   "tipo": "ambas",
+   "minutos": 25,
+   "ingredientes": ["Erişte: 200 g", "Tavuk göğsü: 250 g", "Lahana: 200 g", "Havuç: 1", "Sarımsak: 2 diş", "Soya sosu: 3 yemek kaşığı", "Ayçiçek yağı"],
+   "pasos": "Erişteyi haşlayın. Tavuğu, ardından sebzeleri sarımsakla soteleyin. Erişte ve soya sosunu ekleyip yüksek ateşte karıştırın."
+  },
+  {
+   "id": "intl-cn-cin-usulu-domatesli-yumurta",
+   "origen": "Çin",
+   "nombre": "Çin usulü domatesli yumurta",
+   "tipo": "ambas",
+   "minutos": 15,
+   "ingredientes": ["Yumurta: 4", "Domates: 3", "Taze soğan: 1", "Toz şeker: 1 çay kaşığı", "Baldo pirinç: 1 su bardağı", "Ayçiçek yağı", "Tuz"],
+   "pasos": "Yumurtaları kurutmadan pişirip ayırın. Domatesi şeker ve tuzla suyunu salana kadar soteleyin, yumurta ve taze soğanı ekleyin. Pilavla servis edin."
+  },
+  {
+   "id": "intl-jp-oyakodon-japon-tavuklu-yumurtali-pilav",
+   "origen": "Japonya",
+   "nombre": "Oyakodon (Japon tavuklu yumurtalı pilav)",
+   "tipo": "cena",
+   "minutos": 25,
+   "ingredientes": ["Tavuk but: 300 g", "Soğan: 1", "Yumurta: 3", "Soya sosu: 3 yemek kaşığı", "Toz şeker: 1 yemek kaşığı", "Tavuk suyu: ½ su bardağı", "Baldo pirinç: 1 su bardağı", "Taze soğan: 1"],
+   "pasos": "Soğan ve tavuğu tavuk suyu, soya sosu ve şekerle 8 dakika pişirin. Çırpılmış yumurtayı dökün, 1 dakika kapağı kapatın ve pilavın üzerinde servis edin."
+  },
+  {
+   "id": "intl-jp-gyudon-japon-etli-pilav",
+   "origen": "Japonya",
+   "nombre": "Gyudon (Japon etli pilav)",
+   "tipo": "cena",
+   "minutos": 25,
+   "ingredientes": ["Dana biftek: 300 g", "Soğan: 1", "Soya sosu: 3 yemek kaşığı", "Toz şeker: 1 yemek kaşığı", "Zencefil", "Et suyu tablet: 1", "Baldo pirinç: 1 su bardağı", "Yumurta: 2"],
+   "pasos": "Soğanı yarım su bardağı et suyu, soya sosu, şeker ve zencefille pişirin, ince doğranmış eti 2 dakika ekleyin. Pilavın üzerinde, istersen poşe yumurtayla servis edin."
+  },
+  {
+   "id": "intl-jp-yakisoba-japon-usulu-sebzeli-eriste",
+   "origen": "Japonya",
+   "nombre": "Yakisoba (Japon usulü sebzeli erişte)",
+   "tipo": "ambas",
+   "minutos": 25,
+   "ingredientes": ["Erişte: 200 g", "Tavuk göğsü: 200 g", "Lahana: 200 g", "Havuç: 1", "Soğan: 1", "Soya sosu: 2 yemek kaşığı", "Ketçap: 1 yemek kaşığı", "Ayçiçek yağı"],
+   "pasos": "Erişteyi haşlayın. Tavuk ve sebzeleri soteleyin, erişteyi ve soya sosuyla ketçaptan yapılan sosu ekleyin."
+  },
+  {
+   "id": "intl-jp-japon-usulu-tavuk-kori",
+   "origen": "Japonya",
+   "nombre": "Japon usulü tavuk köri",
+   "tipo": "cena",
+   "minutos": 45,
+   "ingredientes": ["Tavuk but: 400 g", "Patates: 2", "Havuç: 1", "Soğan: 1", "Köri: 2 yemek kaşığı", "Un: 2 yemek kaşığı", "Tereyağı: 2 yemek kaşığı", "Soya sosu: 1 yemek kaşığı", "Bal: 1 yemek kaşığı", "Baldo pirinç: 1 su bardağı", "Tuz"],
+   "pasos": "Tavuk ve sebzeleri kavurup suyla 20 dakika pişirin. Tereyağı, un ve köriyle meyane yapıp soya sosu ve balla birlikte yemeğe karıştırarak koyulaştırın. Pilavla servis edin."
+  },
+  {
+   "id": "intl-jp-okonomiyaki-japon-lahanali-krep",
+   "origen": "Japonya",
+   "nombre": "Okonomiyaki (Japon lahanalı krep)",
+   "tipo": "comida",
+   "minutos": 30,
+   "ingredientes": ["Lahana: 300 g", "Un: 1 su bardağı", "Yumurta: 2", "Karides: 100 g", "Taze soğan: 2", "Mayonez", "Ketçap", "Soya sosu", "Ayçiçek yağı", "Tuz"],
+   "pasos": "Unu ⅔ su bardağı su ve yumurtayla karıştırıp ince kıyılmış lahana, karides ve taze soğanı ekleyin. Tavada iki kalın krep pişirin. Ketçap-soya sosu ve mayonezle servis edin."
+  },
+  {
+   "id": "intl-jp-ton-balikli-onigiri",
+   "origen": "Japonya",
+   "nombre": "Ton balıklı onigiri",
+   "tipo": "comida",
+   "minutos": 25,
+   "ingredientes": ["Baldo pirinç: 1 su bardağı", "Ton balığı konservesi: 1", "Mayonez: 2 yemek kaşığı", "Nori yaprağı: 2", "Salatalık: 1", "Tuz"],
+   "pasos": "Pirinci haşlayıp ılıtın. Ton balığını mayonezle karıştırın. Ortasına harç koyarak üçgen pilav topları yapın, nori ile sarıp salatalıkla servis edin."
+  },
+  {
+   "id": "intl-kr-bibimbap-kore-usulu-karisik-pilav",
+   "origen": "Kore",
+   "nombre": "Bibimbap (Kore usulü karışık pilav)",
+   "tipo": "cena",
+   "minutos": 35,
+   "ingredientes": ["Baldo pirinç: 1 su bardağı", "Dana biftek: 200 g", "Ispanak: 150 g", "Havuç: 1", "Kabak: 1", "Yumurta: 2", "Soya sosu: 2 yemek kaşığı", "Susam yağı: 1 yemek kaşığı", "Biber salçası: 1 yemek kaşığı", "Susam"],
+   "pasos": "Eti soya sosuyla, her sebzeyi ayrı soteleyin. Sıcak pilavın üzerine sahanda yumurta, susam ve biber salçasıyla dizin. Yerken karıştırın."
+  },
+  {
+   "id": "intl-kr-kore-usulu-bulgogi",
+   "origen": "Kore",
+   "nombre": "Kore usulü bulgogi",
+   "tipo": "cena",
+   "minutos": 30,
+   "ingredientes": ["Dana biftek: 400 g", "Soğan: 1", "Sarımsak: 3 diş", "Soya sosu: 4 yemek kaşığı", "Toz şeker: 1 yemek kaşığı", "Susam yağı: 1 yemek kaşığı", "Armut: ½", "Taze soğan: 2", "Baldo pirinç: 1 su bardağı", "Susam"],
+   "pasos": "İnce eti soya sosu, şeker, sarımsak, rendelenmiş armut ve susam yağıyla 30 dakika marine edin. Soğanla yüksek ateşte pişirin. Pilav, taze soğan ve susamla servis edin."
+  },
+  {
+   "id": "intl-kr-japchae-kore-usulu-cam-eriste",
+   "origen": "Kore",
+   "nombre": "Japchae (Kore usulü cam erişte)",
+   "tipo": "ambas",
+   "minutos": 30,
+   "ingredientes": ["Pirinç eriştesi: 150 g", "Dana biftek: 150 g", "Ispanak: 100 g", "Havuç: 1", "Kapya biber: 1", "Soğan: 1", "Soya sosu: 3 yemek kaşığı", "Toz şeker: 1 yemek kaşığı", "Susam yağı: 1 yemek kaşığı", "Susam"],
+   "pasos": "Erişteyi haşlayın. Et ve sebzeleri ayrı ayrı soteleyin. Hepsini soya sosu, şeker ve susam yağıyla karıştırıp susam serpin."
+  },
+  {
+   "id": "intl-th-karidesli-pad-thai",
+   "origen": "Tayland",
+   "nombre": "Karidesli pad thai",
+   "tipo": "cena",
+   "minutos": 25,
+   "ingredientes": ["Pirinç eriştesi: 200 g", "Karides: 200 g", "Yumurta: 2", "Taze soğan: 2", "Yer fıstığı: 40 g", "Soya sosu: 2 yemek kaşığı", "Toz şeker: 1 yemek kaşığı", "Misket limonu: 1", "Sarımsak: 2 diş", "Ayçiçek yağı"],
+   "pasos": "Erişteyi ıslatın. Sarımsak ve karidesi soteleyin, kenara alıp yumurtayı pişirin. Erişteyi soya sosu, şeker ve limonla ekleyin, ardından taze soğanı. Fıstıkla servis edin."
+  },
+  {
+   "id": "intl-th-tay-usulu-hindistan-cevizli-tavuk-korisi",
+   "origen": "Tayland",
+   "nombre": "Tay usulü hindistan cevizli tavuk körisi",
+   "tipo": "cena",
+   "minutos": 30,
+   "ingredientes": ["Tavuk göğsü: 400 g", "Hindistan cevizi sütü: 400 ml", "Köri: 1 yemek kaşığı", "Zencefil", "Kabak: 1", "Taze fasulye: 100 g", "Fesleğen", "Soya sosu: 1 yemek kaşığı", "Baldo pirinç: 1 su bardağı"],
+   "pasos": "Köri ve zencefili biraz hindistan cevizi sütüyle kavurun, tavuk, kalan süt ve sebzeleri ekleyin. 12 dakika pişirip soya sosu ve fesleğenle bitirin. Pilavla servis edin."
+  },
+  {
+   "id": "intl-th-feslegenli-tay-tavugu-pad-kra-pao",
+   "origen": "Tayland",
+   "nombre": "Fesleğenli Tay tavuğu (pad kra pao)",
+   "tipo": "ambas",
+   "minutos": 20,
+   "ingredientes": ["Tavuk kıyma: 300 g", "Sarımsak: 4 diş", "Acı biber: 2", "Fesleğen", "Soya sosu: 2 yemek kaşığı", "Toz şeker: 1 çay kaşığı", "Yumurta: 2", "Baldo pirinç: 1 su bardağı", "Ayçiçek yağı"],
+   "pasos": "Sarımsak ve acı biberi soteleyin, tavuk kıyma ve soslarla 5 dakika pişirin. Bol fesleğenle bitirin. Pilav ve sahanda yumurtayla servis edin."
+  },
+  {
+   "id": "intl-th-tom-yum-tay-usulu-eksi-karides-corbasi",
+   "origen": "Tayland",
+   "nombre": "Tom yum (Tay usulü ekşi karides çorbası)",
+   "tipo": "comida",
+   "minutos": 25,
+   "ingredientes": ["Karides: 250 g", "Mantar: 150 g", "Domates: 1", "Limon otu: 2", "Zencefil", "Misket limonu: 2", "Acı biber: 1", "Soya sosu: 2 yemek kaşığı", "Maydanoz"],
+   "pasos": "1 litre suyu limon otu, zencefil ve acı biberle 10 dakika kaynatın. Mantar, domates ve karidesi 3 dakika ekleyin. Soya sosu ve limonla tatlandırıp servis edin."
+  },
+  {
+   "id": "intl-th-larb-tay-usulu-tavuk-salatasi",
+   "origen": "Tayland",
+   "nombre": "Larb (Tay usulü tavuk salatası)",
+   "tipo": "comida",
+   "minutos": 20,
+   "ingredientes": ["Tavuk kıyma: 300 g", "Kırmızı soğan: 1", "Nane", "Maydanoz", "Misket limonu: 2", "Soya sosu: 2 yemek kaşığı", "Pul biber", "Marul", "Baldo pirinç: 1 su bardağı"],
+   "pasos": "Kıymayı biraz suyla pişirin. Soğan, yeşillik, limon, soya sosu ve pul biberle karıştırın. Marul yapraklarında pilavla servis edin."
+  },
+  {
+   "id": "intl-vn-pho-vietnam-usulu-etli-eriste-corbasi",
+   "origen": "Vietnam",
+   "nombre": "Pho (Vietnam usulü etli erişte çorbası)",
+   "tipo": "comida",
+   "minutos": 45,
+   "ingredientes": ["Pirinç eriştesi: 200 g", "Dana biftek: 200 g", "Et suyu tablet: 1", "Soğan: 1", "Zencefil", "Yıldız anason: 2", "Tarçın", "Soya sosu: 2 yemek kaşığı", "Fesleğen", "Misket limonu: 1"],
+   "pasos": "1,5 litre suyu kızartılmış soğan ve zencefil, et suyu, anason ve tarçınla 30 dakika kaynatıp soya sosuyla tatlandırın. Kaselere haşlanmış erişte ve çiğ ince eti koyup kaynar suyu dökün. Fesleğen ve limonla servis edin."
+  },
+  {
+   "id": "intl-vn-karidesli-pirinc-kagidi-sarmasi",
+   "origen": "Vietnam",
+   "nombre": "Karidesli pirinç kâğıdı sarması",
+   "tipo": "comida",
+   "minutos": 30,
+   "ingredientes": ["Pirinç kâğıdı: 8", "Karides: 200 g", "Pirinç eriştesi: 80 g", "Marul", "Havuç: 1", "Salatalık: 1", "Nane", "Soya sosu", "Fıstık ezmesi: 2 yemek kaşığı", "Misket limonu: 1"],
+   "pasos": "Haşlanmış karidesi hazırlayın. Pirinç kâğıdını ıslatıp erişte, sebze, nane ve karidesle doldurun ve sarın. Fıstık ezmesini soya sosu, limon ve suyla sos yapın."
+  },
+  {
+   "id": "intl-vn-bun-ga-vietnam-usulu-tavuklu-eriste-salatasi",
+   "origen": "Vietnam",
+   "nombre": "Bún gà (Vietnam usulü tavuklu erişte salatası)",
+   "tipo": "comida",
+   "minutos": 25,
+   "ingredientes": ["Pirinç eriştesi: 200 g", "Tavuk göğsü: 300 g", "Marul", "Salatalık: 1", "Havuç: 1", "Nane", "Yer fıstığı: 30 g", "Soya sosu: 2 yemek kaşığı", "Misket limonu: 1", "Toz şeker: 1 yemek kaşığı", "Sarımsak: 1 diş"],
+   "pasos": "Tavuğu ızgarada pişirip dilimleyin. Kaselere erişte, sebze ve naneyi koyun. Soya sosu, limon, şeker, sarımsak ve suyla sos yapıp fıstıkla servis edin."
+  },
+  {
+   "id": "intl-pe-lomo-saltado-peru-usulu-etli-patates",
+   "origen": "Peru",
+   "nombre": "Lomo saltado (Peru usulü etli patates)",
+   "tipo": "cena",
+   "minutos": 30,
+   "ingredientes": ["Dana biftek: 300 g", "Kırmızı soğan: 1", "Domates: 2", "Sivri biber: 1", "Soya sosu: 2 yemek kaşığı", "Sirke: 1 yemek kaşığı", "Patates: 3", "Baldo pirinç: 1 su bardağı", "Maydanoz", "Ayçiçek yağı", "Tuz"],
+   "pasos": "Patatesleri parmak doğrayıp kızartın. Şerit eti çok yüksek ateşte soteleyin, soğan, domates ve biberi, ardından soya sosu ve sirkeyi ekleyin. Patateslerle karıştırıp pilavla servis edin."
+  },
+  {
+   "id": "intl-pe-aji-de-gallina-peru-usulu-kremali-tavuk",
+   "origen": "Peru",
+   "nombre": "Ají de gallina (Peru usulü kremalı tavuk)",
+   "tipo": "cena",
+   "minutos": 45,
+   "ingredientes": ["Tavuk göğsü: 400 g", "Ekmek: 3 dilim", "Süt: 1 su bardağı", "Soğan: 1", "Sarımsak: 2 diş", "Biber salçası: 1 yemek kaşığı", "Kaşar peyniri: 40 g", "Ceviz içi: 3 yemek kaşığı", "Patates: 2", "Yumurta: 2", "Baldo pirinç: 1 su bardağı", "Tuz"],
+   "pasos": "Tavuğu haşlayıp didikleyin. Soğan, sarımsak ve salçayı kavurun, sütte ıslatılmış ekmek, ceviz ve peyniri robottan geçirip ekleyin, tavuğu katın. Patates, haşlanmış yumurta ve pilavla servis edin."
+  },
+  {
+   "id": "intl-ar-arjantin-usulu-etli-empanada",
+   "origen": "Arjantin",
+   "nombre": "Arjantin usulü etli empanada",
+   "tipo": "ambas",
+   "minutos": 60,
+   "ingredientes": ["Un: 2 su bardağı", "Tereyağı: 80 g", "Dana kıyma: 300 g", "Soğan: 2", "Yumurta: 2", "Yeşil zeytin", "Kimyon", "Kırmızı toz biber", "Zeytinyağı", "Tuz"],
+   "pasos": "Un, tereyağı ve suyla hamur yapın. Soğanı kavurup kıyma ve baharatları ekleyin, haşlanmış yumurta ve zeytinle soğutun. Hamuru daireler halinde açıp doldurun, kenarlarını kıvırın ve 200 °C fırında 20 dakika pişirin."
+  },
+  {
+   "id": "intl-br-moqueca-brezilya-usulu-balik-guveci",
+   "origen": "Brezilya",
+   "nombre": "Moqueca (Brezilya usulü balık güveci)",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Levrek: 2", "Hindistan cevizi sütü: 400 ml", "Domates: 2", "Kapya biber: 1", "Soğan: 1", "Sarımsak: 2 diş", "Misket limonu: 1", "Maydanoz", "Kırmızı toz biber", "Baldo pirinç: 1 su bardağı", "Zeytinyağı", "Tuz"],
+   "pasos": "Fileto balığı limon ve sarımsakla marine edin. Tencereye soğan, biber, domates ve balığı kat kat dizin, hindistan cevizi sütü ve biberle karıştırmadan 20 dakika pişirin. Pilavla servis edin."
+  },
+  {
+   "id": "intl-br-galinhada-brezilya-usulu-tavuklu-pilav",
+   "origen": "Brezilya",
+   "nombre": "Galinhada (Brezilya usulü tavuklu pilav)",
+   "tipo": "ambas",
+   "minutos": 45,
+   "ingredientes": ["Tavuk but: 500 g", "Baldo pirinç: 1 su bardağı", "Soğan: 1", "Domates: 1", "Sivri biber: 1", "Sarımsak: 2 diş", "Zerdeçal", "Maydanoz", "Tavuk suyu: 2 su bardağı", "Zeytinyağı", "Tuz"],
+   "pasos": "Tavuğu kızartın, soğan, biber, domates, sarımsak ve zerdeçalı ekleyin. Pirinç ve tavuk suyuyla 18 dakika pişirin. Maydanozla servis edin."
+  },
+  {
+   "id": "intl-gb-firinda-balik-ve-patates-fish-and-chips",
+   "origen": "Birleşik Krallık",
+   "nombre": "Fırında balık ve patates (fish and chips)",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Mezgit: 400 g", "Patates: 3", "Un: ½ su bardağı", "Yumurta: 1", "Ekmek kırıntısı: 1 su bardağı", "Bezelye: 1 su bardağı", "Limon: 1", "Zeytinyağı", "Tuz"],
+   "pasos": "Patatesleri parmak doğrayıp zeytinyağıyla 220 °C fırında 30 dakika pişirin. Balığı una, yumurtaya ve kırıntıya bulayıp 15 dakika fırınlayın. Ezilmiş bezelye ve limonla servis edin."
   }
  ]
 }

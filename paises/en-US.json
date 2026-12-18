@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "version": 1,
+ "version": 2,
  "id": "en-US",
  "pais": "US",
  "idioma": "en-US",
@@ -234,7 +234,8 @@
   "aqui": "Already here",
   "anadida_menu": "Added to the menu: {d} · {m}",
   "act_lista": "A new version of Cook has been downloaded.",
-  "act_reiniciar": "Restart"
+  "act_reiniciar": "Restart",
+  "f_internacional": "🌍 International"
  },
  "unidades": {
   "por_defecto": "ea",
@@ -416,8 +417,8 @@
   },
   "gluten": {
    "nombre": "Wheat",
-   "incluye": ["flour", "bread", "bun", "roll", "bagel", "english muffin", "croissant", "pita", "naan", "tortilla", "pasta", "spaghetti", "penne", "macaroni", "rotini", "fettuccine", "linguine", "lasagna", "noodle", "ramen", "couscous", "barley", "cracker", "pretzel", "panko", "crouton", "pie crust", "pizza dough", "biscuit", "pancake", "waffle", "cake mix", "brownie mix", "cookie", "graham", "cereal", "granola", "soy sauce", "teriyaki", "hoisin", "beer", "pierogi", "donut", "muffin", "pop-tart", "taco shells", "cornbread mix", "oatmeal", "oats"],
-   "excluye": ["corn tortilla", "tortilla chips", "rice noodles", "almond flour", "rice flour", "gluten-free", "cauliflower"]
+   "incluye": ["flour", "bread", "bun", "roll", "bagel", "english muffin", "croissant", "pita", "naan", "tortilla", "pasta", "spaghetti", "penne", "macaroni", "rotini", "fettuccine", "linguine", "lasagna", "noodle", "ramen", "couscous", "barley", "cracker", "pretzel", "panko", "crouton", "pie crust", "pizza dough", "biscuit", "pancake", "waffle", "cake mix", "brownie mix", "cookie", "graham", "cereal", "granola", "soy sauce", "teriyaki", "hoisin", "beer", "pierogi", "donut", "muffin", "pop-tart", "taco shells", "cornbread mix", "oatmeal", "oats", "bulgur", "phyllo", "gnocchi", "empanada"],
+   "excluye": ["corn tortilla", "tortilla chips", "rice noodles", "almond flour", "rice flour", "gluten-free", "cauliflower", "glass noodles"]
   },
   "soja": {
    "nombre": "Soy",
@@ -1122,7 +1123,7 @@
   {
    "id": "fruta",
    "nombre": "Produce",
-   "items": ["Arugula|🥬", "Thyme|🌿", "Guacamole|🥑", "Tomatoes|🍅", "Roma tomatoes|🍅", "Cherry tomatoes|🍅", "Red onion|🧅", "Green onions|🧅", "Shallots|🧅", "Russet potatoes|🥔", "Red potatoes|🥔", "Yukon Gold potatoes|🥔", "Sweet potatoes|🍠", "Carrots|🥕", "Baby carrots|🥕", "Celery|🥬", "Bell pepper|🫑", "Jalapeño|🌶️", "Cucumber|🥒", "Zucchini|🥒", "Yellow squash|🥒", "Butternut squash|🎃", "Eggplant|🍆", "Broccoli|🥦", "Cauliflower|🥦", "Green beans|🌱", "Asparagus|🌱", "Brussels sprouts|🥬", "Corn on the cob|🌽", "Romaine lettuce|🥬", "Iceberg lettuce|🥬", "Spring mix|🥬", "Baby spinach|🥬", "Kale|🥬", "Cabbage|🥬", "Coleslaw mix|🥬", "Mushrooms|🍄", "Avocados|🥑", "Lemons|🍋", "Limes|🍋", "Fresh ginger|🌿", "Cilantro|🌿", "Parsley|🌿", "Basil|🌿", "Rosemary|🌿", "Apples|🍎", "Pears|🍐", "Oranges|🍊", "Clementines|🍊", "Grapes|🍇", "Strawberries|🍓", "Blueberries|🫐", "Raspberries|🍓", "Peaches|🍑", "Pineapple|🍍", "Mango|🥭", "Watermelon|🍉", "Cantaloupe|🍈", "Kiwi|🥝"]
+   "items": ["Arugula|🥬", "Thyme|🌿", "Guacamole|🥑", "Tomatoes|🍅", "Roma tomatoes|🍅", "Cherry tomatoes|🍅", "Red onion|🧅", "Green onions|🧅", "Shallots|🧅", "Russet potatoes|🥔", "Red potatoes|🥔", "Yukon Gold potatoes|🥔", "Sweet potatoes|🍠", "Carrots|🥕", "Baby carrots|🥕", "Celery|🥬", "Bell pepper|🫑", "Jalapeño|🌶️", "Cucumber|🥒", "Zucchini|🥒", "Yellow squash|🥒", "Butternut squash|🎃", "Eggplant|🍆", "Broccoli|🥦", "Cauliflower|🥦", "Green beans|🌱", "Asparagus|🌱", "Brussels sprouts|🥬", "Corn on the cob|🌽", "Romaine lettuce|🥬", "Iceberg lettuce|🥬", "Spring mix|🥬", "Baby spinach|🥬", "Kale|🥬", "Cabbage|🥬", "Coleslaw mix|🥬", "Mushrooms|🍄", "Avocados|🥑", "Lemons|🍋", "Limes|🍋", "Fresh ginger|🌿", "Cilantro|🌿", "Parsley|🌿", "Basil|🌿", "Rosemary|🌿", "Apples|🍎", "Pears|🍐", "Oranges|🍊", "Clementines|🍊", "Grapes|🍇", "Strawberries|🍓", "Blueberries|🫐", "Raspberries|🍓", "Peaches|🍑", "Pineapple|🍍", "Mango|🥭", "Watermelon|🍉", "Cantaloupe|🍈", "Kiwi|🥝", "Tomatillos|🍅", "Poblano peppers|🫑", "Radishes|🥕", "Pomegranate|🍎", "Bean sprouts|🌱"]
   },
   {
    "id": "pan",
@@ -1142,17 +1143,17 @@
   {
    "id": "lacteos",
    "nombre": "Dairy & eggs",
-   "items": ["Pepper jack cheese|🧀", "Blue cheese|🧀", "Whole milk|🥛", "2% milk|🥛", "Skim milk|🥛", "Lactose-free milk|🥛", "Almond milk|🥛", "Oat milk|🥛", "Half-and-half|🥛", "Heavy cream|🥛", "Buttermilk|🥛", "Sour cream|🥛", "Greek yogurt|🥛", "Yogurt|🥛", "Unsalted butter|🧈", "Cream cheese|🧀", "Shredded cheddar|🧀", "Monterey Jack|🧀", "Mozzarella|🧀", "Parmesan|🧀", "American cheese|🧀", "Swiss cheese|🧀", "Provolone|🧀", "Feta|🧀", "Ricotta|🧀", "Cottage cheese|🧀", "Large eggs|🥚", "Egg whites|🥚", "Orange juice|🧃", "Tofu|🫘"]
+   "items": ["Pepper jack cheese|🧀", "Blue cheese|🧀", "Whole milk|🥛", "2% milk|🥛", "Skim milk|🥛", "Lactose-free milk|🥛", "Almond milk|🥛", "Oat milk|🥛", "Half-and-half|🥛", "Heavy cream|🥛", "Buttermilk|🥛", "Sour cream|🥛", "Greek yogurt|🥛", "Yogurt|🥛", "Unsalted butter|🧈", "Cream cheese|🧀", "Shredded cheddar|🧀", "Monterey Jack|🧀", "Mozzarella|🧀", "Parmesan|🧀", "American cheese|🧀", "Swiss cheese|🧀", "Provolone|🧀", "Feta|🧀", "Ricotta|🧀", "Cottage cheese|🧀", "Large eggs|🥚", "Egg whites|🥚", "Orange juice|🧃", "Tofu|🫘", "Queso fresco|🧀"]
   },
   {
    "id": "despensa",
    "nombre": "Pantry",
-   "items": ["Fettuccine|🍝", "Linguine|🍝", "Rotini|🍝", "Couscous|🍚", "Wild rice blend|🍚", "Pearl barley|🌾", "Lentils|🫘", "Split peas|🫘", "Grits|🍚", "Biscuit mix|🌾", "Cornbread mix|🌽", "Smoked paprika|🧂", "Cajun seasoning|🧂", "Fajita seasoning|🧂", "Old Bay seasoning|🧂", "Bay leaves|🌿", "Sesame seeds|🌰", "Poppy seeds|🌰", "Sesame oil|🫒", "Long-grain white rice|🍚", "Brown rice|🍚", "Spaghetti|🍝", "Penne|🍝", "Elbow macaroni|🍝", "Egg noodles|🍝", "Lasagna noodles|🍝", "Ramen noodles|🍜", "Quinoa|🍚", "All-purpose flour|🌾", "Sugar|🍬", "Brown sugar|🍬", "Powdered sugar|🍬", "Baking soda|🧂", "Baking powder|🧂", "Vanilla extract|🍶", "Chocolate chips|🍫", "Cornstarch|🌽", "Breadcrumbs|🍞", "Panko|🍞", "Olive oil|🫒", "Vegetable oil|🫒", "Cooking spray|🫒", "Salt|🧂", "Black pepper|🧂", "Garlic powder|🧂", "Onion powder|🧂", "Paprika|🧂", "Chili powder|🧂", "Ground cumin|🧂", "Italian seasoning|🌿", "Dried oregano|🌿", "Cinnamon|🧂", "Taco seasoning|🧂", "Red pepper flakes|🌶️", "Chicken broth|🍲", "Beef broth|🍲", "Vegetable broth|🍲", "Honey|🍯", "Maple syrup|🍯", "Peanut butter|🥜", "Jelly|🍓", "Almonds|🥜", "Walnuts|🥜", "Pecans|🥜"]
+   "items": ["Fettuccine|🍝", "Linguine|🍝", "Rotini|🍝", "Couscous|🍚", "Wild rice blend|🍚", "Pearl barley|🌾", "Lentils|🫘", "Split peas|🫘", "Grits|🍚", "Biscuit mix|🌾", "Cornbread mix|🌽", "Smoked paprika|🧂", "Cajun seasoning|🧂", "Fajita seasoning|🧂", "Old Bay seasoning|🧂", "Bay leaves|🌿", "Sesame seeds|🌰", "Poppy seeds|🌰", "Sesame oil|🫒", "Long-grain white rice|🍚", "Brown rice|🍚", "Spaghetti|🍝", "Penne|🍝", "Elbow macaroni|🍝", "Egg noodles|🍝", "Lasagna noodles|🍝", "Ramen noodles|🍜", "Quinoa|🍚", "All-purpose flour|🌾", "Sugar|🍬", "Brown sugar|🍬", "Powdered sugar|🍬", "Baking soda|🧂", "Baking powder|🧂", "Vanilla extract|🍶", "Chocolate chips|🍫", "Cornstarch|🌽", "Breadcrumbs|🍞", "Panko|🍞", "Olive oil|🫒", "Vegetable oil|🫒", "Cooking spray|🫒", "Salt|🧂", "Black pepper|🧂", "Garlic powder|🧂", "Onion powder|🧂", "Paprika|🧂", "Chili powder|🧂", "Ground cumin|🧂", "Italian seasoning|🌿", "Dried oregano|🌿", "Cinnamon|🧂", "Taco seasoning|🧂", "Red pepper flakes|🌶️", "Chicken broth|🍲", "Beef broth|🍲", "Vegetable broth|🍲", "Honey|🍯", "Maple syrup|🍯", "Peanut butter|🥜", "Jelly|🍓", "Almonds|🥜", "Walnuts|🥜", "Pecans|🥜", "Saffron|🧂", "Dried guajillo chiles|🌶️", "Bulgur|🌾", "Turmeric|🧂", "Ground coriander|🧂", "Garam masala|🧂", "Star anise|⭐", "Shredded coconut|🥥", "Raisins|🍇", "Nori|🍙", "Potato gnocchi|🥔"]
   },
   {
    "id": "conservas",
    "nombre": "Canned goods & sauces",
-   "items": ["Canned chili|🥫", "Enchilada sauce|🥫", "Pesto|🥫", "Caesar dressing|🥫", "Thousand Island dressing|🥫", "Honey mustard|🥫", "Horseradish sauce|🥫", "Hoisin sauce|🍶", "Rice vinegar|🍶", "Red wine vinegar|🍶", "Sauerkraut|🥫", "Marsala wine|🍷", "Canned black beans|🥫", "Canned pinto beans|🥫", "Canned kidney beans|🥫", "Canned chickpeas|🥫", "Refried beans|🥫", "Canned diced tomatoes|🥫", "Canned crushed tomatoes|🥫", "Tomato paste|🥫", "Tomato sauce|🥫", "Marinara sauce|🥫", "Canned corn|🥫", "Canned tuna|🥫", "Cream of mushroom soup|🥫", "Cream of chicken soup|🥫", "Chicken noodle soup|🥫", "Green chiles|🥫", "Salsa|🥫", "Ketchup|🥫", "Yellow mustard|🥫", "Dijon mustard|🥫", "Mayonnaise|🥫", "Ranch dressing|🥫", "Italian dressing|🥫", "BBQ sauce|🥫", "Hot sauce|🥫", "Soy sauce|🍶", "Teriyaki sauce|🍶", "Worcestershire sauce|🍶", "Apple cider vinegar|🍶", "White vinegar|🍶", "Balsamic vinegar|🍶", "Pickles|🥫", "Olives|🫒"]
+   "items": ["Canned chili|🥫", "Enchilada sauce|🥫", "Pesto|🥫", "Caesar dressing|🥫", "Thousand Island dressing|🥫", "Honey mustard|🥫", "Horseradish sauce|🥫", "Hoisin sauce|🍶", "Rice vinegar|🍶", "Red wine vinegar|🍶", "Sauerkraut|🥫", "Marsala wine|🍷", "Canned black beans|🥫", "Canned pinto beans|🥫", "Canned kidney beans|🥫", "Canned chickpeas|🥫", "Refried beans|🥫", "Canned diced tomatoes|🥫", "Canned crushed tomatoes|🥫", "Tomato paste|🥫", "Tomato sauce|🥫", "Marinara sauce|🥫", "Canned corn|🥫", "Canned tuna|🥫", "Cream of mushroom soup|🥫", "Cream of chicken soup|🥫", "Chicken noodle soup|🥫", "Green chiles|🥫", "Salsa|🥫", "Ketchup|🥫", "Yellow mustard|🥫", "Dijon mustard|🥫", "Mayonnaise|🥫", "Ranch dressing|🥫", "Italian dressing|🥫", "BBQ sauce|🥫", "Hot sauce|🥫", "Soy sauce|🍶", "Teriyaki sauce|🍶", "Worcestershire sauce|🍶", "Apple cider vinegar|🍶", "White vinegar|🍶", "Balsamic vinegar|🍶", "Pickles|🥫", "Olives|🫒", "Chipotle peppers in adobo|🌶️", "Hominy|🌽", "Gochujang|🌶️", "Green curry paste|🥫", "Ají amarillo paste|🌶️", "Fish sauce|🥫", "Oyster sauce|🥫", "Coconut milk|🥥"]
   },
   {
    "id": "desayuno",
@@ -1172,7 +1173,7 @@
   {
    "id": "congelados",
    "nombre": "Frozen",
-   "items": ["Edamame|🌱", "Frozen pierogi|🥟", "Frozen pizza|🍕", "Frozen vegetables|🥦", "Frozen peas|🌱", "Frozen corn|🌽", "Frozen broccoli|🥦", "Frozen mixed berries|🫐", "Frozen french fries|🍟", "Tater tots|🍟", "Frozen chicken nuggets|🍗", "Frozen fish sticks|🐟", "Frozen burritos|🌯", "Frozen meals|🍲", "Ice cream|🍦", "Frozen waffles|🧇", "Frozen shrimp|🦐"]
+   "items": ["Edamame|🌱", "Frozen pierogi|🥟", "Frozen pizza|🍕", "Frozen vegetables|🥦", "Frozen peas|🌱", "Frozen corn|🌽", "Frozen broccoli|🥦", "Frozen mixed berries|🫐", "Frozen french fries|🍟", "Tater tots|🍟", "Frozen chicken nuggets|🍗", "Frozen fish sticks|🐟", "Frozen burritos|🌯", "Frozen meals|🍲", "Ice cream|🍦", "Frozen waffles|🧇", "Frozen shrimp|🦐", "Phyllo dough|🥧", "Empanada discs|🥟"]
   },
   {
    "id": "limpieza",
@@ -2365,6 +2366,908 @@
    "minutos": 30,
    "ingredientes": ["Ground beef: ¾ lb", "Yellow onion: 1", "Beef broth: 1 cup", "Cornstarch: 1 tsp", "Worcestershire sauce: 1 tsp", "Long-grain white rice: ¾ cup", "Green beans: ½ lb", "Butter", "Salt", "Black pepper"],
    "pasos": "Cook the rice. Shape 2 thick patties, season and brown them. Cook the sliced onions in butter until golden, add broth, Worcestershire and cornstarch, return the patties and simmer 8 min. Serve with rice and green beans."
+  }
+ ],
+ "recetas_internacionales": [
+  {
+   "id": "intl-es-spanish-potato-omelet-tortilla-espanola",
+   "origen": "Spain",
+   "nombre": "Spanish potato omelet (tortilla española)",
+   "tipo": "ambas",
+   "minutos": 40,
+   "ingredientes": ["Russet potatoes: 1 lb", "Eggs: 5", "Yellow onion: 1", "Olive oil", "Salt"],
+   "pasos": "Gently fry thin-sliced potatoes and onion in plenty of olive oil until tender. Drain, mix with beaten eggs and salt, and cook the omelet on both sides in a skillet."
+  },
+  {
+   "id": "intl-es-chicken-and-vegetable-paella",
+   "origen": "Spain",
+   "nombre": "Chicken and vegetable paella",
+   "tipo": "ambas",
+   "minutos": 50,
+   "ingredientes": ["Long-grain white rice: 1 cup", "Chicken thighs: ¾ lb", "Green beans: ¼ lb", "Bell pepper: 1", "Canned crushed tomatoes: ½ cup", "Paprika", "Saffron", "Chicken broth: 3 cup", "Garlic: 2 cloves", "Olive oil", "Salt"],
+   "pasos": "Brown the chicken in a wide pan, add vegetables, garlic, tomato and paprika. Stir in rice, hot broth and saffron and cook 18 min without stirring. Rest 5 min."
+  },
+  {
+   "id": "intl-es-andalusian-gazpacho",
+   "origen": "Spain",
+   "nombre": "Andalusian gazpacho",
+   "tipo": "comida",
+   "minutos": 15,
+   "ingredientes": ["Tomatoes: 6", "Bell pepper: 1", "Cucumber: 1", "Garlic: 1 clove", "French bread: 1", "Red wine vinegar: 2 tbsp", "Olive oil: 4 tbsp", "Salt"],
+   "pasos": "Blend everything with a little cold water until smooth. Strain if you like and chill well."
+  },
+  {
+   "id": "intl-es-pisto-spanish-ratatouille-with-egg",
+   "origen": "Spain",
+   "nombre": "Pisto (Spanish ratatouille) with egg",
+   "tipo": "ambas",
+   "minutos": 40,
+   "ingredientes": ["Zucchini: 1", "Eggplant: 1", "Bell pepper: 2", "Yellow onion: 1", "Canned crushed tomatoes: 1 can", "Eggs: 2", "Olive oil", "Salt"],
+   "pasos": "Soften onion and peppers, add diced eggplant and zucchini, then tomatoes. Simmer 25 min and serve with a fried egg on top."
+  },
+  {
+   "id": "intl-es-spanish-meatballs-in-sauce-albondigas",
+   "origen": "Spain",
+   "nombre": "Spanish meatballs in sauce (albóndigas)",
+   "tipo": "cena",
+   "minutos": 50,
+   "ingredientes": ["Ground beef: ¾ lb", "Eggs: 1", "Breadcrumbs: 3 tbsp", "Garlic: 2 cloves", "Parsley", "Yellow onion: 1", "Carrots: 1", "Canned crushed tomatoes: ½ can", "All-purpose flour", "Beef broth: 1 ¼ cup", "Russet potatoes: 2", "Olive oil", "Salt"],
+   "pasos": "Mix beef with egg, breadcrumbs, garlic and parsley, roll into balls, dust with flour and brown. Make a sauce of onion, carrot and tomato, blend with broth and simmer the meatballs in it 20 min. Serve with fries."
+  },
+  {
+   "id": "intl-es-garlic-chicken-pollo-al-ajillo",
+   "origen": "Spain",
+   "nombre": "Garlic chicken (pollo al ajillo)",
+   "tipo": "cena",
+   "minutos": 35,
+   "ingredientes": ["Chicken thighs: 1 ¼ lb", "Garlic: 8 cloves", "Bay leaves: 1", "Thyme", "Lemons: 1", "Chicken broth: ⅔ cup", "Parsley", "Olive oil", "Salt"],
+   "pasos": "Brown the salted chicken pieces in oil. Add whole garlic cloves, bay leaf and thyme, pour in broth and lemon juice and simmer 20 min until reduced. Serve with parsley."
+  },
+  {
+   "id": "intl-es-garlic-shrimp-gambas-al-ajillo",
+   "origen": "Spain",
+   "nombre": "Garlic shrimp (gambas al ajillo)",
+   "tipo": "ambas",
+   "minutos": 15,
+   "ingredientes": ["Shrimp: ¾ lb", "Garlic: 5 cloves", "Red pepper flakes: ½ tsp", "Parsley", "French bread: 1", "Olive oil", "Salt"],
+   "pasos": "Heat plenty of olive oil with sliced garlic and pepper flakes. Add the peeled shrimp with salt for 2 min. Serve in the pan with parsley and bread."
+  },
+  {
+   "id": "intl-es-spanish-lentil-stew",
+   "origen": "Spain",
+   "nombre": "Spanish lentil stew",
+   "tipo": "ambas",
+   "minutos": 50,
+   "ingredientes": ["Lentils: 1 cup", "Russet potatoes: 1", "Carrots: 2", "Yellow onion: 1", "Bell pepper: 1", "Garlic: 2 cloves", "Bay leaves: 1", "Paprika", "Olive oil", "Salt"],
+   "pasos": "Sauté onion, pepper and garlic, add paprika, lentils, chopped vegetables, bay leaf and water to cover. Simmer gently 40 min."
+  },
+  {
+   "id": "intl-mx-chicken-tinga-tostadas",
+   "origen": "Mexico",
+   "nombre": "Chicken tinga tostadas",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Chicken breasts: ¾ lb", "Tomatoes: 3", "Yellow onion: 1", "Garlic: 2 cloves", "Chipotle peppers in adobo: 2", "Corn tortillas: 6", "Sour cream", "Romaine lettuce: ½", "Vegetable oil", "Salt"],
+   "pasos": "Poach and shred the chicken. Blend tomatoes, garlic and chipotle. Cook sliced onion, add the sauce and chicken and simmer 10 min. Serve on crisp tortillas with lettuce and sour cream."
+  },
+  {
+   "id": "intl-mx-green-chicken-enchiladas",
+   "origen": "Mexico",
+   "nombre": "Green chicken enchiladas",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Chicken breasts: ½ lb", "Corn tortillas: 8", "Tomatillos: 1 lb", "Jalapeño: 2", "Yellow onion: 1", "Garlic: 1 clove", "Cilantro", "Sour cream", "Queso fresco: ½ cup", "Vegetable oil", "Salt"],
+   "pasos": "Boil tomatillos and jalapeños and blend with onion, garlic and cilantro. Simmer the sauce 10 min. Soften tortillas in hot oil, fill with chicken, roll and cover with sauce, cream and cheese."
+  },
+  {
+   "id": "intl-mx-cheese-stuffed-poblano-peppers-chiles-rellenos",
+   "origen": "Mexico",
+   "nombre": "Cheese-stuffed poblano peppers (chiles rellenos)",
+   "tipo": "cena",
+   "minutos": 50,
+   "ingredientes": ["Poblano peppers: 4", "Monterey Jack: 1 ½ cup", "Eggs: 3", "All-purpose flour", "Tomatoes: 3", "Yellow onion: ½", "Garlic: 1 clove", "Vegetable oil", "Salt"],
+   "pasos": "Char and peel the peppers, slit and stuff with cheese. Dust with flour, dip in whipped egg batter and fry. Serve in a tomato, onion and garlic sauce."
+  },
+  {
+   "id": "intl-mx-chicken-pozole",
+   "origen": "Mexico",
+   "nombre": "Chicken pozole",
+   "tipo": "ambas",
+   "minutos": 45,
+   "ingredientes": ["Chicken thighs: 1 lb", "Hominy: 1 can", "Dried guajillo chiles: 3", "Garlic: 3 cloves", "Yellow onion: 1", "Dried oregano", "Cabbage: ¼", "Radishes: 4", "Limes: 1", "Salt"],
+   "pasos": "Simmer the chicken with onion and garlic 30 min and shred. Blend soaked chiles with garlic and add to the broth with hominy for 15 min. Serve with cabbage, radish, oregano and lime."
+  },
+  {
+   "id": "intl-mx-mexican-tortilla-soup",
+   "origen": "Mexico",
+   "nombre": "Mexican tortilla soup",
+   "tipo": "comida",
+   "minutos": 30,
+   "ingredientes": ["Corn tortillas: 6", "Tomatoes: 3", "Yellow onion: ½", "Garlic: 1 clove", "Chicken broth: 4 cup", "Avocados: 1", "Queso fresco: ½ cup", "Sour cream", "Vegetable oil", "Salt"],
+   "pasos": "Cut tortillas into strips and fry. Blend tomato, onion and garlic, fry the sauce and add broth, 10 min. Serve with the strips, avocado, cheese and cream."
+  },
+  {
+   "id": "intl-mx-mexican-red-rice",
+   "origen": "Mexico",
+   "nombre": "Mexican red rice",
+   "tipo": "ambas",
+   "minutos": 30,
+   "ingredientes": ["Long-grain white rice: 1 cup", "Tomatoes: 2", "Yellow onion: ½", "Garlic: 1 clove", "Carrots: 1", "Frozen peas: ½ cup", "Chicken broth: 2 cup", "Vegetable oil", "Salt"],
+   "pasos": "Toast the rice in oil until golden. Add tomato blended with onion and garlic, the vegetables and broth, cover and cook 18 min."
+  },
+  {
+   "id": "intl-mx-red-chilaquiles",
+   "origen": "Mexico",
+   "nombre": "Red chilaquiles",
+   "tipo": "comida",
+   "minutos": 25,
+   "ingredientes": ["Tortilla chips: ½ lb", "Tomatoes: 3", "Dried guajillo chiles: 2", "Garlic: 1 clove", "Yellow onion: ½", "Eggs: 2", "Sour cream", "Queso fresco: ⅓ cup", "Vegetable oil", "Salt"],
+   "pasos": "Blend tomatoes, soaked chiles, garlic and onion and simmer the sauce 10 min. Toss the chips in the sauce just before serving and top with fried eggs, cream and cheese."
+  },
+  {
+   "id": "intl-mx-steak-tacos",
+   "origen": "Mexico",
+   "nombre": "Steak tacos",
+   "tipo": "cena",
+   "minutos": 30,
+   "ingredientes": ["Flank steak: ¾ lb", "Corn tortillas: 8", "Yellow onion: 1", "Cilantro", "Limes: 1", "Jalapeño: 1", "Tomatoes: 2", "Vegetable oil", "Salt"],
+   "pasos": "Make a salsa of chopped tomato, onion, jalapeño, cilantro, salt and lime. Chop the steak and sear it over high heat. Serve in warm tortillas with onion, cilantro and salsa."
+  },
+  {
+   "id": "intl-tr-turkish-red-lentil-soup-mercimek-corbasi",
+   "origen": "Turkey",
+   "nombre": "Turkish red lentil soup (mercimek çorbası)",
+   "tipo": "ambas",
+   "minutos": 40,
+   "ingredientes": ["Red lentils: 1 cup", "Yellow onion: 1", "Carrots: 1", "Russet potatoes: 1", "Butter: 2 tbsp", "Tomato paste: 1 tbsp", "Ground cumin", "Paprika", "Lemons: 1", "Salt"],
+   "pasos": "Soften the onion in butter with tomato paste, add lentils, carrot, potato and 5 cups water and simmer 30 min. Blend and serve with paprika butter and lemon."
+  },
+  {
+   "id": "intl-tr-turkish-stuffed-eggplant-karniyarik",
+   "origen": "Turkey",
+   "nombre": "Turkish stuffed eggplant (karnıyarık)",
+   "tipo": "cena",
+   "minutos": 60,
+   "ingredientes": ["Eggplant: 3", "Ground beef: ½ lb", "Yellow onion: 1", "Tomatoes: 2", "Bell pepper: 2", "Garlic: 2 cloves", "Tomato paste: 1 tbsp", "Parsley", "Olive oil", "Salt"],
+   "pasos": "Peel the eggplants in stripes and fry. Cook the beef with onion, pepper, garlic and tomato. Slit the eggplants, stuff, top with tomato and pepper, add water with tomato paste and bake 25 min at 350°F."
+  },
+  {
+   "id": "intl-tr-imam-bayildi-eggplant-with-onions-and-tomato",
+   "origen": "Turkey",
+   "nombre": "İmam bayıldı (eggplant with onions and tomato)",
+   "tipo": "ambas",
+   "minutos": 50,
+   "ingredientes": ["Eggplant: 3", "Yellow onion: 2", "Tomatoes: 2", "Garlic: 4 cloves", "Bell pepper: 2", "Parsley", "Sugar: 1 tsp", "Olive oil: ½ cup", "Salt"],
+   "pasos": "Lightly fry the striped eggplants. Cook onion, garlic, pepper and tomato in oil with sugar and parsley. Fill the split eggplants and simmer covered with a little water 30 min. Serve cold."
+  },
+  {
+   "id": "intl-tr-izmir-kofte-meatballs-with-potatoes",
+   "origen": "Turkey",
+   "nombre": "İzmir köfte (meatballs with potatoes)",
+   "tipo": "cena",
+   "minutos": 50,
+   "ingredientes": ["Ground beef: ¾ lb", "Russet potatoes: 3", "Bell pepper: 3", "Tomatoes: 2", "Yellow onion: 1", "Breadcrumbs: 3 tbsp", "Ground cumin", "Tomato paste: 1 tbsp", "Olive oil", "Salt"],
+   "pasos": "Shape long meatballs with beef, onion, breadcrumbs and cumin and brown them. Lightly fry potato wedges. Arrange in a dish with peppers and tomatoes, add water with tomato paste and bake 25 min."
+  },
+  {
+   "id": "intl-tr-menemen-turkish-scrambled-eggs",
+   "origen": "Turkey",
+   "nombre": "Menemen (Turkish scrambled eggs)",
+   "tipo": "ambas",
+   "minutos": 20,
+   "ingredientes": ["Eggs: 4", "Tomatoes: 3", "Bell pepper: 2", "Yellow onion: 1", "Butter: 1 tbsp", "Red pepper flakes", "French bread: 1", "Salt"],
+   "pasos": "Soften pepper and onion in butter, add grated tomato and cook until thick. Add the eggs and stir gently, keeping them soft. Serve with bread."
+  },
+  {
+   "id": "intl-tr-kisir-turkish-bulgur-salad",
+   "origen": "Turkey",
+   "nombre": "Kısır (Turkish bulgur salad)",
+   "tipo": "comida",
+   "minutos": 25,
+   "ingredientes": ["Bulgur: ¾ cup", "Tomato paste: 2 tbsp", "Green onions: 3", "Parsley", "Mint", "Lemons: 1", "Pomegranate: ½", "Olive oil: 4 tbsp", "Ground cumin", "Romaine lettuce: ½", "Salt"],
+   "pasos": "Soak fine bulgur in boiling water 15 min and knead with tomato paste. Add chopped herbs, green onion, lemon, oil, cumin and pomegranate. Serve in lettuce leaves."
+  },
+  {
+   "id": "intl-tr-turkish-chicken-kebabs-tavuk-sis",
+   "origen": "Turkey",
+   "nombre": "Turkish chicken kebabs (tavuk şiş)",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Chicken breasts: ¾ lb", "Yogurt: ½ cup", "Tomato paste: 1 tbsp", "Garlic: 2 cloves", "Paprika", "Dried oregano", "Bell pepper: 2", "Tomatoes: 2", "Pita bread: 2", "Olive oil", "Salt"],
+   "pasos": "Marinate cubed chicken with yogurt, tomato paste, garlic, oil and spices 30 min. Skewer and grill with peppers and tomatoes. Serve with pita."
+  },
+  {
+   "id": "intl-tr-turkish-chickpeas-with-beef-etli-nohut",
+   "origen": "Turkey",
+   "nombre": "Turkish chickpeas with beef (etli nohut)",
+   "tipo": "cena",
+   "minutos": 60,
+   "ingredientes": ["Canned chickpeas: 2 can", "Beef stew meat: ½ lb", "Yellow onion: 1", "Tomato paste: 1 tbsp", "Butter: 1 tbsp", "Paprika", "Long-grain white rice: ¾ cup", "Salt"],
+   "pasos": "Brown the beef in butter, add onion and tomato paste and cover with water. Simmer 40 min, add chickpeas and cook 15 min more. Serve with rice."
+  },
+  {
+   "id": "intl-id-indonesian-fried-rice-nasi-goreng",
+   "origen": "Indonesia",
+   "nombre": "Indonesian fried rice (nasi goreng)",
+   "tipo": "ambas",
+   "minutos": 25,
+   "ingredientes": ["Rice: 2 cup", "Eggs: 2", "Chicken breasts: ¼ lb", "Shallots: 2", "Garlic: 2 cloves", "Jalapeño: 1", "Kecap manis (sweet soy sauce): 3 tbsp", "Cucumber: 1", "Vegetable oil", "Salt"],
+   "pasos": "Use cold cooked rice. Stir-fry chopped shallot, garlic and chili, add diced chicken, then rice and sweet soy sauce over high heat. Serve with a fried egg and cucumber."
+  },
+  {
+   "id": "intl-id-chicken-satay-with-peanut-sauce-sate-ayam",
+   "origen": "Indonesia",
+   "nombre": "Chicken satay with peanut sauce (sate ayam)",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Chicken breasts: ¾ lb", "Kecap manis (sweet soy sauce): 4 tbsp", "Garlic: 2 cloves", "Peanut butter: 4 tbsp", "Jalapeño: 1", "Limes: 1", "Brown sugar: 1 tbsp", "Long-grain white rice: ¾ cup", "Salt"],
+   "pasos": "Marinate cubed chicken with sweet soy and garlic and skewer. Make a sauce of peanut butter, chili, sugar, lime and hot water. Grill and serve with the sauce and rice."
+  },
+  {
+   "id": "intl-id-beef-rendang",
+   "origen": "Indonesia",
+   "nombre": "Beef rendang",
+   "tipo": "cena",
+   "minutos": 180,
+   "ingredientes": ["Beef stew meat: 1 lb", "Coconut milk: 2 can", "Shallots: 4", "Garlic: 4 cloves", "Jalapeño: 3", "Fresh ginger", "Turmeric", "Lemongrass: 2", "Lime leaves: 4", "Shredded coconut: ¼ cup", "Salt"],
+   "pasos": "Blend shallots, garlic, chilies, ginger and turmeric. Cook the paste with coconut milk, lemongrass and lime leaves, add the beef and simmer on very low heat 2½–3 hours, stirring, until dry and dark. Add toasted coconut at the end."
+  },
+  {
+   "id": "intl-id-gado-gado-salad-with-peanut-sauce",
+   "origen": "Indonesia",
+   "nombre": "Gado-gado (salad with peanut sauce)",
+   "tipo": "comida",
+   "minutos": 30,
+   "ingredientes": ["Red potatoes: ½ lb", "Green beans: ¼ lb", "Cabbage: ¼", "Bean sprouts: 1 cup", "Tofu: 7 oz", "Eggs: 2", "Cucumber: 1", "Peanut butter: 4 tbsp", "Kecap manis (sweet soy sauce): 1 tbsp", "Limes: 1", "Jalapeño: 1", "Garlic: 1 clove"],
+   "pasos": "Boil the vegetables and eggs and brown the tofu. Make a sauce of peanut butter, garlic, chili, lime, sweet soy and hot water. Arrange everything and pour the sauce over."
+  },
+  {
+   "id": "intl-id-soto-ayam-indonesian-chicken-soup",
+   "origen": "Indonesia",
+   "nombre": "Soto ayam (Indonesian chicken soup)",
+   "tipo": "comida",
+   "minutos": 50,
+   "ingredientes": ["Chicken breasts: ¾ lb", "Rice noodles: 3 oz", "Bean sprouts: 1 cup", "Eggs: 2", "Shallots: 2", "Garlic: 3 cloves", "Turmeric", "Fresh ginger", "Lemongrass: 1", "Limes: 1", "Celery: 1", "Salt"],
+   "pasos": "Simmer the chicken in 6 cups water with lemongrass and shred it. Fry blended shallot, garlic, ginger and turmeric and add to the broth. Serve with noodles, sprouts, chicken, boiled egg and lime."
+  },
+  {
+   "id": "intl-id-mie-goreng-indonesian-fried-noodles",
+   "origen": "Indonesia",
+   "nombre": "Mie goreng (Indonesian fried noodles)",
+   "tipo": "ambas",
+   "minutos": 20,
+   "ingredientes": ["Egg noodles: 2 cup", "Chicken breasts: ¼ lb", "Cabbage: ¼", "Carrots: 1", "Eggs: 1", "Garlic: 3 cloves", "Shallots: 2", "Kecap manis (sweet soy sauce): 3 tbsp", "Soy sauce: 1 tbsp", "Vegetable oil"],
+   "pasos": "Cook the noodles. Stir-fry garlic and shallot, add chicken and egg, then vegetables. Add noodles and sauces and toss."
+  },
+  {
+   "id": "intl-id-opor-ayam-chicken-in-coconut-sauce",
+   "origen": "Indonesia",
+   "nombre": "Opor ayam (chicken in coconut sauce)",
+   "tipo": "cena",
+   "minutos": 50,
+   "ingredientes": ["Chicken thighs: 1 ¼ lb", "Coconut milk: 1 can", "Shallots: 3", "Garlic: 3 cloves", "Ground coriander: 1 tsp", "Fresh ginger", "Lemongrass: 1", "Bay leaves: 1", "Jasmine rice: ¾ cup", "Salt"],
+   "pasos": "Blend shallots, garlic, coriander and ginger and fry with lemongrass and bay leaf. Add chicken, coconut milk and a little water and simmer gently 35 min. Serve with rice."
+  },
+  {
+   "id": "intl-id-ayam-bakar-kecap-sweet-soy-grilled-chicken",
+   "origen": "Indonesia",
+   "nombre": "Ayam bakar kecap (sweet soy grilled chicken)",
+   "tipo": "cena",
+   "minutos": 45,
+   "ingredientes": ["Chicken thighs: 1 ¼ lb", "Kecap manis (sweet soy sauce): 5 tbsp", "Garlic: 3 cloves", "Shallots: 2", "Fresh ginger", "Limes: 1", "Butter: 1 tbsp", "Jasmine rice: ¾ cup", "Salt"],
+   "pasos": "Simmer the chicken with blended shallot, garlic and ginger, sweet soy and a cup of water until reduced. Grill or broil, brushing with butter and sauce. Serve with rice and lime."
+  },
+  {
+   "id": "intl-it-spaghetti-aglio-olio-e-peperoncino",
+   "origen": "Italy",
+   "nombre": "Spaghetti aglio, olio e peperoncino",
+   "tipo": "ambas",
+   "minutos": 15,
+   "ingredientes": ["Spaghetti: ½ lb", "Garlic: 4 cloves", "Red pepper flakes: ½ tsp", "Parsley", "Olive oil: 4 tbsp", "Parmesan", "Salt"],
+   "pasos": "Cook the pasta. Gently sizzle the sliced garlic and pepper flakes in the oil. Toss with the pasta, a splash of pasta water and parsley. Serve with Parmesan."
+  },
+  {
+   "id": "intl-it-penne-all-arrabbiata",
+   "origen": "Italy",
+   "nombre": "Penne all'arrabbiata",
+   "tipo": "ambas",
+   "minutos": 25,
+   "ingredientes": ["Penne: ½ lb", "Canned crushed tomatoes: 1 can", "Garlic: 2 cloves", "Red pepper flakes: ½ tsp", "Parsley", "Olive oil", "Parmesan", "Salt"],
+   "pasos": "Sauté the garlic and pepper flakes in oil, add the tomatoes and simmer 15 min. Toss with the cooked penne and serve with parsley and Parmesan."
+  },
+  {
+   "id": "intl-it-lasagna-bolognese",
+   "origen": "Italy",
+   "nombre": "Lasagna bolognese",
+   "tipo": "cena",
+   "minutos": 80,
+   "ingredientes": ["Lasagna noodles: 8", "Ground beef: ¾ lb", "Canned crushed tomatoes: 1 can", "Yellow onion: 1", "Carrots: 1", "Milk: 2 cup", "Butter: 3 tbsp", "All-purpose flour: 3 tbsp", "Mozzarella: 1 cup", "Parmesan: ½ cup", "Salt"],
+   "pasos": "Make a meat sauce with onion, carrot, beef and tomatoes (30 min). Make a white sauce with butter, flour and milk. Layer noodles, meat sauce, white sauce and cheese and bake 30 min at 375°F."
+  },
+  {
+   "id": "intl-it-mushroom-risotto",
+   "origen": "Italy",
+   "nombre": "Mushroom risotto",
+   "tipo": "cena",
+   "minutos": 35,
+   "ingredientes": ["Arborio rice: ¾ cup", "Mushrooms: ½ lb", "Yellow onion: 1", "Vegetable broth: 4 cup", "Butter: 2 tbsp", "Parmesan: ½ cup", "Olive oil", "Salt"],
+   "pasos": "Sauté the onion and mushrooms. Toast the rice, then add hot broth a ladle at a time, stirring, about 18 min. Off the heat, stir in butter and Parmesan."
+  },
+  {
+   "id": "intl-it-homemade-pizza-margherita",
+   "origen": "Italy",
+   "nombre": "Homemade pizza margherita",
+   "tipo": "ambas",
+   "minutos": 40,
+   "ingredientes": ["Pizza dough: 1 lb", "Canned crushed tomatoes: ½ can", "Mozzarella: 1 ½ cup", "Basil", "Dried oregano", "Olive oil", "Salt"],
+   "pasos": "Stretch the dough, spread the tomatoes seasoned with salt and oregano and add the mozzarella. Bake 12–15 min at 475°F. Finish with basil and olive oil."
+  },
+  {
+   "id": "intl-it-chicken-cacciatore",
+   "origen": "Italy",
+   "nombre": "Chicken cacciatore",
+   "tipo": "cena",
+   "minutos": 50,
+   "ingredientes": ["Chicken thighs: 1 ¼ lb", "Canned crushed tomatoes: 1 can", "Yellow onion: 1", "Bell pepper: 1", "Mushrooms: ¼ lb", "Garlic: 2 cloves", "Rosemary", "Olive oil", "Salt"],
+   "pasos": "Brown the chicken. Sauté onion, pepper, garlic and mushrooms, add the tomatoes and rosemary, return the chicken and simmer covered 35 min."
+  },
+  {
+   "id": "intl-it-pasta-with-basil-pesto",
+   "origen": "Italy",
+   "nombre": "Pasta with basil pesto",
+   "tipo": "ambas",
+   "minutos": 20,
+   "ingredientes": ["Spaghetti: ½ lb", "Basil: 2 cup", "Pine nuts: ¼ cup", "Parmesan: ⅓ cup", "Garlic: 1 clove", "Olive oil: 6 tbsp", "Salt"],
+   "pasos": "Blend the basil, pine nuts, garlic, Parmesan and oil. Toss with hot pasta and a little pasta water."
+  },
+  {
+   "id": "intl-it-gnocchi-with-tomato-and-basil",
+   "origen": "Italy",
+   "nombre": "Gnocchi with tomato and basil",
+   "tipo": "ambas",
+   "minutos": 30,
+   "ingredientes": ["Potato gnocchi: 1 lb", "Canned crushed tomatoes: 1 can", "Garlic: 2 cloves", "Basil", "Mozzarella: 1 cup", "Olive oil", "Salt"],
+   "pasos": "Simmer a sauce of garlic, oil and tomatoes for 15 min. Boil the gnocchi until they float, toss with the sauce and mozzarella and broil 5 min."
+  },
+  {
+   "id": "intl-it-pasta-e-fagioli",
+   "origen": "Italy",
+   "nombre": "Pasta e fagioli",
+   "tipo": "comida",
+   "minutos": 35,
+   "ingredientes": ["Elbow macaroni: ½ cup", "Canned kidney beans: 1 can", "Canned diced tomatoes: 1 can", "Yellow onion: 1", "Carrots: 1", "Celery: 1", "Vegetable broth: 4 cup", "Rosemary", "Olive oil", "Salt"],
+   "pasos": "Sauté onion, carrot and celery, add tomatoes, broth and beans and simmer 10 min. Add the pasta and cook until tender. It should be thick."
+  },
+  {
+   "id": "intl-fr-ratatouille",
+   "origen": "France",
+   "nombre": "Ratatouille",
+   "tipo": "ambas",
+   "minutos": 60,
+   "ingredientes": ["Eggplant: 1", "Zucchini: 1", "Bell pepper: 1", "Yellow onion: 1", "Tomatoes: 3", "Garlic: 2 cloves", "Thyme", "Olive oil", "Salt"],
+   "pasos": "Dice the vegetables. Soften onion and pepper, add eggplant and zucchini, then tomatoes, garlic and thyme. Simmer gently 40 min."
+  },
+  {
+   "id": "intl-fr-spinach-and-cheese-quiche",
+   "origen": "France",
+   "nombre": "Spinach and cheese quiche",
+   "tipo": "ambas",
+   "minutos": 60,
+   "ingredientes": ["Pie crust: 1", "Baby spinach: 4 cup", "Eggs: 3", "Heavy cream: 1 cup", "Swiss cheese: 1 cup", "Salt"],
+   "pasos": "Line a pie dish with the crust. Wilt the spinach and spread it in. Whisk eggs, cream, cheese and salt, pour over and bake 35 min at 350°F."
+  },
+  {
+   "id": "intl-fr-chicken-fricassee-with-mushrooms",
+   "origen": "France",
+   "nombre": "Chicken fricassée with mushrooms",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Chicken breasts: ¾ lb", "Mushrooms: ½ lb", "Yellow onion: 1", "Heavy cream: ¾ cup", "Butter: 1 tbsp", "All-purpose flour: 1 tbsp", "Chicken broth: 1 cup", "Long-grain white rice: ¾ cup", "Parsley", "Salt"],
+   "pasos": "Brown diced chicken in butter. Add onion and mushrooms, sprinkle in flour, add broth and cream and simmer 15 min. Serve over rice with parsley."
+  },
+  {
+   "id": "intl-fr-french-onion-soup",
+   "origen": "France",
+   "nombre": "French onion soup",
+   "tipo": "comida",
+   "minutos": 60,
+   "ingredientes": ["Yellow onion: 4", "Butter: 3 tbsp", "All-purpose flour: 1 tbsp", "Beef broth: 4 cup", "French bread: 1", "Swiss cheese: 1 cup", "Thyme", "Salt"],
+   "pasos": "Cook the onions slowly in butter 30 min until golden. Stir in flour, add broth and simmer 15 min. Ladle into bowls, top with toasted bread and cheese and broil."
+  },
+  {
+   "id": "intl-fr-potato-gratin-dauphinois",
+   "origen": "France",
+   "nombre": "Potato gratin dauphinois",
+   "tipo": "cena",
+   "minutos": 70,
+   "ingredientes": ["Yukon Gold potatoes: 1 ¾ lb", "Heavy cream: 1 ¼ cup", "Milk: ¾ cup", "Garlic: 1 clove", "Butter: 1 tbsp", "Salt"],
+   "pasos": "Slice the potatoes thin. Rub a dish with garlic and butter, layer the potatoes, pour over seasoned cream and milk and bake 60 min at 325°F."
+  },
+  {
+   "id": "intl-fr-nicoise-salad",
+   "origen": "France",
+   "nombre": "Niçoise salad",
+   "tipo": "comida",
+   "minutos": 20,
+   "ingredientes": ["Canned tuna: 2 can", "Eggs: 2", "Red potatoes: ½ lb", "Green beans: ¼ lb", "Tomatoes: 2", "Olives", "Romaine lettuce: 1", "Red wine vinegar: 1 tbsp", "Olive oil", "Salt"],
+   "pasos": "Boil eggs, potatoes and green beans. Arrange on lettuce with tomatoes, tuna and olives and dress with oil and vinegar."
+  },
+  {
+   "id": "intl-gr-chicken-souvlaki-with-tzatziki",
+   "origen": "Greece",
+   "nombre": "Chicken souvlaki with tzatziki",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Chicken breasts: ¾ lb", "Greek yogurt: 1 cup", "Cucumber: 1", "Garlic: 2 cloves", "Lemons: 1", "Dried oregano", "Pita bread: 2", "Tomatoes: 1", "Red onion: 1", "Olive oil", "Salt"],
+   "pasos": "Marinate cubed chicken in oil, lemon, garlic and oregano. Skewer and grill. Mix yogurt with grated cucumber and garlic. Serve in pita with tomato and onion."
+  },
+  {
+   "id": "intl-gr-greek-village-salad-horiatiki",
+   "origen": "Greece",
+   "nombre": "Greek village salad (horiatiki)",
+   "tipo": "comida",
+   "minutos": 15,
+   "ingredientes": ["Tomatoes: 3", "Cucumber: 1", "Bell pepper: 1", "Red onion: 1", "Feta: 1 cup", "Olives", "Dried oregano", "Olive oil", "Salt"],
+   "pasos": "Cut the vegetables, top with a slab of feta and olives, and dress with oil, oregano and salt."
+  },
+  {
+   "id": "intl-gr-spanakopita",
+   "origen": "Greece",
+   "nombre": "Spanakopita",
+   "tipo": "ambas",
+   "minutos": 60,
+   "ingredientes": ["Phyllo dough: 8", "Baby spinach: 6 cup", "Feta: 1 ½ cup", "Eggs: 2", "Green onions: 2", "Dill", "Olive oil"],
+   "pasos": "Wilt the spinach with green onion and mix with feta, eggs and dill. Layer phyllo brushed with oil, fill, cover with more phyllo and bake 40 min at 350°F."
+  },
+  {
+   "id": "intl-gr-greek-baked-beans-gigantes",
+   "origen": "Greece",
+   "nombre": "Greek baked beans (gigantes)",
+   "tipo": "ambas",
+   "minutos": 60,
+   "ingredientes": ["Canned kidney beans: 2 can", "Canned crushed tomatoes: 1 can", "Yellow onion: 1", "Carrots: 1", "Garlic: 2 cloves", "Dill", "Feta: ½ cup", "Olive oil", "Salt"],
+   "pasos": "Sauté onion, carrot and garlic, add tomatoes and beans. Bake in a dish 40 min at 350°F. Serve with feta and dill."
+  },
+  {
+   "id": "intl-gr-greek-moussaka",
+   "origen": "Greece",
+   "nombre": "Greek moussaka",
+   "tipo": "cena",
+   "minutos": 90,
+   "ingredientes": ["Eggplant: 2", "Russet potatoes: 2", "Ground beef: ¾ lb", "Canned crushed tomatoes: ½ can", "Yellow onion: 1", "Cinnamon", "Milk: 1 ½ cup", "Butter: 2 tbsp", "All-purpose flour: 2 tbsp", "Parmesan: ½ cup", "Olive oil", "Salt"],
+   "pasos": "Roast sliced eggplant and potatoes. Cook the beef with onion, tomatoes and cinnamon. Layer, top with white sauce and cheese and bake 40 min at 350°F."
+  },
+  {
+   "id": "intl-ma-chicken-tagine-with-lemon-and-olives",
+   "origen": "Morocco",
+   "nombre": "Chicken tagine with lemon and olives",
+   "tipo": "cena",
+   "minutos": 60,
+   "ingredientes": ["Chicken thighs: 1 ¼ lb", "Yellow onion: 2", "Lemons: 1", "Olives: ½ cup", "Garlic: 2 cloves", "Fresh ginger", "Turmeric", "Ground cumin", "Cilantro", "Olive oil", "Salt"],
+   "pasos": "Brown the chicken. Add onion, garlic and spices, a cup of water and simmer covered 40 min. Add lemon slices and olives and cook 10 min more."
+  },
+  {
+   "id": "intl-ma-harira-soup",
+   "origen": "Morocco",
+   "nombre": "Harira soup",
+   "tipo": "comida",
+   "minutos": 50,
+   "ingredientes": ["Lentils: ½ cup", "Canned chickpeas: 1 can", "Canned crushed tomatoes: 1 can", "Yellow onion: 1", "Celery: 1", "Cilantro", "Parsley", "Fresh ginger", "Turmeric", "Cinnamon", "All-purpose flour: 1 tbsp", "Lemons: 1", "Olive oil", "Salt"],
+   "pasos": "Sauté onion and celery with spices, add tomatoes, lentils and 5 cups water and simmer 25 min. Add chickpeas and thicken with flour mixed in water. Serve with herbs and lemon."
+  },
+  {
+   "id": "intl-ma-vegetable-couscous",
+   "origen": "Morocco",
+   "nombre": "Vegetable couscous",
+   "tipo": "ambas",
+   "minutos": 40,
+   "ingredientes": ["Couscous: 1 cup", "Zucchini: 1", "Carrots: 2", "Canned chickpeas: 1 can", "Yellow onion: 1", "Butternut squash: ½ lb", "Ground cumin", "Turmeric", "Vegetable broth: 3 cup", "Raisins", "Olive oil", "Salt"],
+   "pasos": "Simmer the vegetables in the broth with spices 20 min and add chickpeas. Soak the couscous in some hot broth. Serve couscous with the vegetables, broth and raisins."
+  },
+  {
+   "id": "intl-ma-kefta-tagine-with-eggs",
+   "origen": "Morocco",
+   "nombre": "Kefta tagine with eggs",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Ground beef: ¾ lb", "Canned crushed tomatoes: 1 can", "Yellow onion: 1", "Eggs: 3", "Ground cumin", "Paprika", "Parsley", "Cilantro", "Olive oil", "Salt"],
+   "pasos": "Shape small meatballs with beef, grated onion, cumin and parsley. Simmer them in spiced tomato sauce 20 min. Crack the eggs on top and cover until set."
+  },
+  {
+   "id": "intl-ma-zaalouk-eggplant-salad",
+   "origen": "Morocco",
+   "nombre": "Zaalouk eggplant salad",
+   "tipo": "comida",
+   "minutos": 40,
+   "ingredientes": ["Eggplant: 2", "Tomatoes: 3", "Garlic: 3 cloves", "Ground cumin", "Paprika", "Cilantro", "Lemons: 1", "Olive oil", "Pita bread: 2", "Salt"],
+   "pasos": "Roast and chop the eggplant. Cook tomatoes with garlic and spices, add eggplant and simmer 15 min, mashing. Finish with lemon and cilantro and serve with bread."
+  },
+  {
+   "id": "intl-tn-shakshuka",
+   "origen": "Tunisia",
+   "nombre": "Shakshuka",
+   "tipo": "ambas",
+   "minutos": 30,
+   "ingredientes": ["Eggs: 4", "Canned crushed tomatoes: 1 can", "Bell pepper: 1", "Yellow onion: 1", "Garlic: 2 cloves", "Ground cumin", "Paprika", "Parsley", "French bread: 1", "Olive oil", "Salt"],
+   "pasos": "Soften onion and pepper with garlic and spices, add tomatoes and simmer 10 min. Make wells, crack in the eggs and cover until set. Serve with bread."
+  },
+  {
+   "id": "intl-lb-falafel-with-yogurt-sauce",
+   "origen": "Lebanon",
+   "nombre": "Falafel with yogurt sauce",
+   "tipo": "ambas",
+   "minutos": 40,
+   "ingredientes": ["Canned chickpeas: 2 can", "Yellow onion: 1", "Garlic: 2 cloves", "Parsley", "Cilantro", "Ground cumin", "All-purpose flour: 3 tbsp", "Greek yogurt: 1 cup", "Pita bread: 2", "Vegetable oil", "Salt"],
+   "pasos": "Pulse well-drained chickpeas with onion, garlic, herbs and cumin, add flour and shape small patties. Pan-fry until crisp. Serve in pita with yogurt sauce."
+  },
+  {
+   "id": "intl-lb-tabbouleh",
+   "origen": "Lebanon",
+   "nombre": "Tabbouleh",
+   "tipo": "comida",
+   "minutos": 25,
+   "ingredientes": ["Bulgur: ½ cup", "Parsley: 2 bunch", "Mint", "Tomatoes: 2", "Green onions: 2", "Lemons: 2", "Olive oil", "Salt"],
+   "pasos": "Soak the bulgur. Chop parsley, mint, tomato and green onion very fine. Mix with plenty of lemon, oil and salt."
+  },
+  {
+   "id": "intl-lb-homemade-chicken-shawarma",
+   "origen": "Lebanon",
+   "nombre": "Homemade chicken shawarma",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Chicken thighs: 1 lb", "Greek yogurt: ½ cup", "Garlic: 3 cloves", "Lemons: 1", "Ground cumin", "Paprika", "Turmeric", "Pita bread: 2", "Romaine lettuce: ½", "Tomatoes: 1", "Salt"],
+   "pasos": "Marinate the chicken with yogurt, garlic, lemon and spices. Roast at 450°F for 25 min and slice. Serve in pita with lettuce, tomato and yogurt sauce."
+  },
+  {
+   "id": "intl-lb-mujadara-lentils-and-rice",
+   "origen": "Lebanon",
+   "nombre": "Mujadara (lentils and rice)",
+   "tipo": "ambas",
+   "minutos": 50,
+   "ingredientes": ["Lentils: ¾ cup", "Long-grain white rice: ½ cup", "Yellow onion: 3", "Ground cumin", "Greek yogurt", "Olive oil", "Salt"],
+   "pasos": "Cook the lentils 15 min, add rice, cumin and water and cook until the rice is done. Top with lots of crispy fried onions and serve with yogurt."
+  },
+  {
+   "id": "intl-in-chicken-curry",
+   "origen": "India",
+   "nombre": "Chicken curry",
+   "tipo": "cena",
+   "minutos": 45,
+   "ingredientes": ["Chicken thighs: 1 lb", "Yellow onion: 2", "Canned crushed tomatoes: ½ can", "Garlic: 3 cloves", "Fresh ginger", "Curry powder: 2 tbsp", "Yogurt: ½ cup", "Basmati rice: ¾ cup", "Cilantro", "Vegetable oil", "Salt"],
+   "pasos": "Soften onion with garlic and ginger, add curry powder, chicken and tomatoes. Simmer 25 min and stir in yogurt. Serve with basmati rice and cilantro."
+  },
+  {
+   "id": "intl-in-chana-masala",
+   "origen": "India",
+   "nombre": "Chana masala",
+   "tipo": "ambas",
+   "minutos": 35,
+   "ingredientes": ["Canned chickpeas: 2 can", "Yellow onion: 1", "Canned crushed tomatoes: 1 can", "Garlic: 2 cloves", "Fresh ginger", "Garam masala: 1 tbsp", "Ground cumin", "Turmeric", "Cilantro", "Basmati rice: ¾ cup", "Vegetable oil", "Salt"],
+   "pasos": "Sauté onion, garlic and ginger with spices, add tomatoes and chickpeas and simmer 20 min. Serve with rice and cilantro."
+  },
+  {
+   "id": "intl-in-dal-tadka",
+   "origen": "India",
+   "nombre": "Dal tadka",
+   "tipo": "ambas",
+   "minutos": 40,
+   "ingredientes": ["Red lentils: 1 cup", "Yellow onion: 1", "Tomatoes: 2", "Garlic: 3 cloves", "Fresh ginger", "Turmeric", "Ground cumin", "Jalapeño: 1", "Butter: 2 tbsp", "Basmati rice: ¾ cup", "Salt"],
+   "pasos": "Simmer the lentils with turmeric until soft. Fry cumin, garlic, jalapeño, onion and tomato in butter and pour over the dal. Serve with rice."
+  },
+  {
+   "id": "intl-in-butter-chicken",
+   "origen": "India",
+   "nombre": "Butter chicken",
+   "tipo": "cena",
+   "minutos": 50,
+   "ingredientes": ["Chicken breasts: 1 lb", "Yogurt: ½ cup", "Canned crushed tomatoes: 1 can", "Heavy cream: ⅔ cup", "Butter: 3 tbsp", "Garlic: 3 cloves", "Fresh ginger", "Garam masala: 1 tbsp", "Paprika", "Basmati rice: ¾ cup", "Salt"],
+   "pasos": "Marinate the chicken in yogurt and spices and brown it. Make the sauce with butter, garlic, ginger and tomatoes, add cream and chicken and simmer 15 min. Serve with rice."
+  },
+  {
+   "id": "intl-in-vegetable-biryani",
+   "origen": "India",
+   "nombre": "Vegetable biryani",
+   "tipo": "ambas",
+   "minutos": 50,
+   "ingredientes": ["Basmati rice: 1 cup", "Carrots: 1", "Frozen peas: ½ cup", "Cauliflower: ½", "Yellow onion: 2", "Yogurt: ½ cup", "Garam masala: 1 tbsp", "Turmeric", "Fresh ginger", "Garlic: 2 cloves", "Cilantro", "Vegetable oil", "Salt"],
+   "pasos": "Fry the onions until golden. Sauté the vegetables with garlic, ginger and spices and add yogurt. Top with half-cooked rice and onions, cover and cook on very low heat 20 min."
+  },
+  {
+   "id": "intl-in-aloo-gobi",
+   "origen": "India",
+   "nombre": "Aloo gobi",
+   "tipo": "ambas",
+   "minutos": 35,
+   "ingredientes": ["Russet potatoes: 1 lb", "Cauliflower: 1", "Yellow onion: 1", "Tomatoes: 2", "Fresh ginger", "Turmeric", "Ground cumin", "Garam masala", "Cilantro", "Vegetable oil", "Salt"],
+   "pasos": "Sauté onion with cumin and ginger, add spices and tomatoes, then potatoes and cauliflower with a little water. Cover and cook 20 min."
+  },
+  {
+   "id": "intl-in-spinach-and-potato-curry-palak-aloo",
+   "origen": "India",
+   "nombre": "Spinach and potato curry (palak aloo)",
+   "tipo": "ambas",
+   "minutos": 35,
+   "ingredientes": ["Baby spinach: 6 cup", "Russet potatoes: 1 lb", "Yellow onion: 1", "Garlic: 2 cloves", "Fresh ginger", "Ground cumin", "Garam masala", "Tomatoes: 1", "Vegetable oil", "Salt"],
+   "pasos": "Boil the diced potatoes. Sauté onion, garlic, ginger and spices, add tomato and spinach and partly blend. Add the potatoes and cook 5 min."
+  },
+  {
+   "id": "intl-in-oven-chicken-tikka",
+   "origen": "India",
+   "nombre": "Oven chicken tikka",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Chicken breasts: 1 lb", "Yogurt: ⅔ cup", "Lemons: 1", "Garlic: 2 cloves", "Fresh ginger", "Garam masala: 1 tbsp", "Paprika", "Red onion: 1", "Bell pepper: 1", "Salt"],
+   "pasos": "Marinate cubed chicken in yogurt, lemon and spices at least 30 min. Skewer with onion and pepper and bake at 450°F about 20 min."
+  },
+  {
+   "id": "intl-cn-kung-pao-chicken",
+   "origen": "China",
+   "nombre": "Kung pao chicken",
+   "tipo": "cena",
+   "minutos": 25,
+   "ingredientes": ["Chicken breasts: ¾ lb", "Peanuts: ⅓ cup", "Red pepper flakes: 1 tsp", "Garlic: 2 cloves", "Fresh ginger", "Green onions: 2", "Soy sauce: 3 tbsp", "Rice vinegar: 1 tbsp", "Sugar: 1 tbsp", "Cornstarch: 1 tbsp", "Long-grain white rice: ¾ cup", "Vegetable oil"],
+   "pasos": "Stir-fry diced chicken over high heat. Add garlic, ginger, pepper flakes and green onion, then soy sauce, vinegar, sugar and cornstarch slurry. Finish with peanuts and serve over rice."
+  },
+  {
+   "id": "intl-cn-mapo-tofu",
+   "origen": "China",
+   "nombre": "Mapo tofu",
+   "tipo": "cena",
+   "minutos": 25,
+   "ingredientes": ["Tofu: 14 oz", "Ground beef: ¼ lb", "Garlic: 2 cloves", "Fresh ginger", "Green onions: 2", "Soy sauce: 2 tbsp", "Chili powder: 1 tsp", "Cornstarch: 1 tbsp", "Long-grain white rice: ¾ cup", "Vegetable oil"],
+   "pasos": "Brown the beef with garlic, ginger and chili. Add soy sauce, a cup of water and cubed tofu and simmer 5 min. Thicken with cornstarch and serve with green onions and rice."
+  },
+  {
+   "id": "intl-cn-yangzhou-fried-rice",
+   "origen": "China",
+   "nombre": "Yangzhou fried rice",
+   "tipo": "ambas",
+   "minutos": 20,
+   "ingredientes": ["Rice: 2 cup", "Eggs: 2", "Shrimp: ¼ lb", "Frozen peas: ½ cup", "Carrots: 1", "Green onions: 2", "Soy sauce: 2 tbsp", "Vegetable oil"],
+   "pasos": "Use cold cooked rice. Scramble the eggs and set aside. Stir-fry shrimp and vegetables, add rice and soy sauce over high heat and fold in egg and green onion."
+  },
+  {
+   "id": "intl-cn-hot-and-sour-soup",
+   "origen": "China",
+   "nombre": "Hot and sour soup",
+   "tipo": "comida",
+   "minutos": 25,
+   "ingredientes": ["Tofu: 7 oz", "Mushrooms: ¼ lb", "Eggs: 1", "Chicken broth: 4 cup", "Soy sauce: 2 tbsp", "Rice vinegar: 2 tbsp", "Black pepper", "Cornstarch: 2 tbsp", "Green onions: 1"],
+   "pasos": "Heat the broth with mushrooms and tofu strips. Add soy sauce, vinegar and pepper, thicken with cornstarch and drizzle in beaten egg while stirring. Serve with green onion."
+  },
+  {
+   "id": "intl-cn-steamed-fish-with-ginger-and-scallions",
+   "origen": "China",
+   "nombre": "Steamed fish with ginger and scallions",
+   "tipo": "cena",
+   "minutos": 25,
+   "ingredientes": ["Cod fillets: ¾ lb", "Fresh ginger", "Green onions: 3", "Soy sauce: 3 tbsp", "Vegetable oil: 2 tbsp", "Long-grain white rice: ¾ cup"],
+   "pasos": "Steam the fish 10 min with ginger strips. Top with green onions, drizzle soy sauce and pour sizzling oil over. Serve with rice."
+  },
+  {
+   "id": "intl-cn-chicken-chow-mein",
+   "origen": "China",
+   "nombre": "Chicken chow mein",
+   "tipo": "ambas",
+   "minutos": 25,
+   "ingredientes": ["Egg noodles: 2 cup", "Chicken breasts: ½ lb", "Cabbage: ¼", "Carrots: 1", "Bean sprouts: 1 cup", "Garlic: 2 cloves", "Soy sauce: 3 tbsp", "Oyster sauce: 1 tbsp", "Vegetable oil"],
+   "pasos": "Cook the noodles. Stir-fry the chicken, then the vegetables with garlic. Add noodles and sauces and toss over high heat."
+  },
+  {
+   "id": "intl-cn-tomato-and-egg-stir-fry",
+   "origen": "China",
+   "nombre": "Tomato and egg stir-fry",
+   "tipo": "ambas",
+   "minutos": 15,
+   "ingredientes": ["Eggs: 4", "Tomatoes: 3", "Green onions: 1", "Sugar: 1 tsp", "Long-grain white rice: ¾ cup", "Vegetable oil", "Salt"],
+   "pasos": "Softly scramble the eggs and set aside. Stir-fry tomatoes with sugar and salt until juicy, return the egg and add green onion. Serve with rice."
+  },
+  {
+   "id": "intl-jp-oyakodon",
+   "origen": "Japan",
+   "nombre": "Oyakodon",
+   "tipo": "cena",
+   "minutos": 25,
+   "ingredientes": ["Chicken thighs: ¾ lb", "Yellow onion: 1", "Eggs: 3", "Soy sauce: 3 tbsp", "Sugar: 1 tbsp", "Chicken broth: ⅔ cup", "Long-grain white rice: ¾ cup", "Green onions: 1"],
+   "pasos": "Simmer onion and chicken in broth with soy sauce and sugar 8 min. Pour in beaten eggs, cover 1 min and serve over rice with green onion."
+  },
+  {
+   "id": "intl-jp-gyudon-beef-rice-bowl",
+   "origen": "Japan",
+   "nombre": "Gyudon (beef rice bowl)",
+   "tipo": "cena",
+   "minutos": 25,
+   "ingredientes": ["Sirloin steak: ¾ lb", "Yellow onion: 1", "Soy sauce: 3 tbsp", "Sugar: 1 tbsp", "Fresh ginger", "Beef broth: ⅔ cup", "Long-grain white rice: ¾ cup", "Eggs: 2"],
+   "pasos": "Simmer the onion in broth with soy sauce, sugar and ginger, add the thinly sliced beef for 2 min. Serve over rice, with a soft egg if you like."
+  },
+  {
+   "id": "intl-jp-yakisoba",
+   "origen": "Japan",
+   "nombre": "Yakisoba",
+   "tipo": "ambas",
+   "minutos": 25,
+   "ingredientes": ["Ramen noodles: 2", "Chicken breasts: ½ lb", "Cabbage: ¼", "Carrots: 1", "Yellow onion: 1", "Worcestershire sauce: 2 tbsp", "Soy sauce: 1 tbsp", "Ketchup: 1 tbsp", "Vegetable oil"],
+   "pasos": "Cook the noodles without the packet. Stir-fry chicken and vegetables, add noodles and a sauce of Worcestershire, soy sauce and ketchup."
+  },
+  {
+   "id": "intl-jp-japanese-chicken-curry",
+   "origen": "Japan",
+   "nombre": "Japanese chicken curry",
+   "tipo": "cena",
+   "minutos": 45,
+   "ingredientes": ["Chicken thighs: ¾ lb", "Russet potatoes: 2", "Carrots: 1", "Yellow onion: 1", "Curry powder: 2 tbsp", "All-purpose flour: 2 tbsp", "Butter: 2 tbsp", "Soy sauce: 1 tbsp", "Honey: 1 tbsp", "Long-grain white rice: ¾ cup", "Salt"],
+   "pasos": "Brown chicken and vegetables, cover with water and simmer 20 min. Make a roux of butter, flour and curry powder and stir it in with soy sauce and honey until thick. Serve with rice."
+  },
+  {
+   "id": "intl-jp-okonomiyaki-savory-cabbage-pancake",
+   "origen": "Japan",
+   "nombre": "Okonomiyaki (savory cabbage pancake)",
+   "tipo": "comida",
+   "minutos": 30,
+   "ingredientes": ["Cabbage: ½", "All-purpose flour: 1 cup", "Eggs: 2", "Shrimp: ¼ lb", "Green onions: 2", "Mayonnaise", "Worcestershire sauce", "Ketchup", "Vegetable oil", "Salt"],
+   "pasos": "Mix flour with ⅔ cup water and eggs, fold in shredded cabbage, shrimp and green onion. Cook two thick pancakes in a skillet. Top with Worcestershire-ketchup sauce and mayo."
+  },
+  {
+   "id": "intl-jp-tuna-onigiri",
+   "origen": "Japan",
+   "nombre": "Tuna onigiri",
+   "tipo": "comida",
+   "minutos": 25,
+   "ingredientes": ["Long-grain white rice: 1 cup", "Canned tuna: 1 can", "Mayonnaise: 2 tbsp", "Nori: 2", "Cucumber: 1", "Salt"],
+   "pasos": "Cook the rice and let it cool slightly. Mix tuna with mayo. Shape rice triangles with filling in the center, wrap with nori and serve with cucumber."
+  },
+  {
+   "id": "intl-kr-bibimbap",
+   "origen": "Korea",
+   "nombre": "Bibimbap",
+   "tipo": "cena",
+   "minutos": 35,
+   "ingredientes": ["Long-grain white rice: ¾ cup", "Sirloin steak: ½ lb", "Baby spinach: 3 cup", "Carrots: 1", "Zucchini: 1", "Bean sprouts: 1 cup", "Eggs: 2", "Soy sauce: 2 tbsp", "Sesame oil: 1 tbsp", "Gochujang: 2 tbsp", "Sesame seeds"],
+   "pasos": "Cook the beef with soy sauce and sauté each vegetable separately. Arrange over hot rice with a fried egg, sesame and gochujang. Mix as you eat."
+  },
+  {
+   "id": "intl-kr-beef-bulgogi",
+   "origen": "Korea",
+   "nombre": "Beef bulgogi",
+   "tipo": "cena",
+   "minutos": 30,
+   "ingredientes": ["Sirloin steak: ¾ lb", "Yellow onion: 1", "Garlic: 3 cloves", "Soy sauce: 4 tbsp", "Sugar: 1 tbsp", "Sesame oil: 1 tbsp", "Pears: 1", "Green onions: 2", "Long-grain white rice: ¾ cup", "Sesame seeds"],
+   "pasos": "Marinate thin-sliced beef in soy sauce, sugar, garlic, grated pear and sesame oil 30 min. Sear over high heat with onion. Serve with rice, green onions and sesame."
+  },
+  {
+   "id": "intl-kr-japchae-glass-noodles",
+   "origen": "Korea",
+   "nombre": "Japchae (glass noodles)",
+   "tipo": "ambas",
+   "minutos": 30,
+   "ingredientes": ["Glass noodles: 5 oz", "Sirloin steak: ¼ lb", "Baby spinach: 2 cup", "Carrots: 1", "Bell pepper: 1", "Yellow onion: 1", "Soy sauce: 3 tbsp", "Sugar: 1 tbsp", "Sesame oil: 1 tbsp", "Sesame seeds"],
+   "pasos": "Cook the noodles. Sauté beef and vegetables separately. Toss everything with soy sauce, sugar and sesame oil and sprinkle with sesame."
+  },
+  {
+   "id": "intl-th-shrimp-pad-thai",
+   "origen": "Thailand",
+   "nombre": "Shrimp pad thai",
+   "tipo": "cena",
+   "minutos": 25,
+   "ingredientes": ["Rice noodles: ½ lb", "Shrimp: ½ lb", "Eggs: 2", "Bean sprouts: 1 cup", "Green onions: 2", "Peanuts: ¼ cup", "Fish sauce: 2 tbsp", "Brown sugar: 1 tbsp", "Limes: 1", "Garlic: 2 cloves", "Vegetable oil"],
+   "pasos": "Soak the noodles. Stir-fry garlic and shrimp, push aside and scramble the egg. Add noodles with fish sauce, sugar and lime, then bean sprouts and green onions. Top with peanuts."
+  },
+  {
+   "id": "intl-th-thai-green-chicken-curry",
+   "origen": "Thailand",
+   "nombre": "Thai green chicken curry",
+   "tipo": "cena",
+   "minutos": 30,
+   "ingredientes": ["Chicken breasts: ¾ lb", "Coconut milk: 1 can", "Green curry paste: 2 tbsp", "Zucchini: 1", "Green beans: ¼ lb", "Basil", "Fish sauce: 1 tbsp", "Jasmine rice: ¾ cup"],
+   "pasos": "Fry the curry paste in a little coconut milk, add chicken, the rest of the coconut milk and vegetables. Simmer 12 min, season with fish sauce and finish with basil. Serve with rice."
+  },
+  {
+   "id": "intl-th-thai-basil-chicken-pad-kra-pao",
+   "origen": "Thailand",
+   "nombre": "Thai basil chicken (pad kra pao)",
+   "tipo": "ambas",
+   "minutos": 20,
+   "ingredientes": ["Ground chicken: ¾ lb", "Garlic: 4 cloves", "Jalapeño: 2", "Basil", "Soy sauce: 1 tbsp", "Oyster sauce: 1 tbsp", "Sugar: 1 tsp", "Eggs: 2", "Jasmine rice: ¾ cup", "Vegetable oil"],
+   "pasos": "Stir-fry garlic and chilies, add the chicken and sauces and cook 5 min. Finish with lots of basil. Serve with rice and a fried egg."
+  },
+  {
+   "id": "intl-th-tom-yum-shrimp-soup",
+   "origen": "Thailand",
+   "nombre": "Tom yum shrimp soup",
+   "tipo": "comida",
+   "minutos": 25,
+   "ingredientes": ["Shrimp: ½ lb", "Mushrooms: ¼ lb", "Tomatoes: 1", "Lemongrass: 2", "Fresh ginger", "Limes: 2", "Jalapeño: 1", "Fish sauce: 2 tbsp", "Cilantro"],
+   "pasos": "Boil 4 cups water with lemongrass, ginger and chili 10 min. Add mushrooms, tomato and shrimp for 3 min. Season with fish sauce and lime and serve with cilantro."
+  },
+  {
+   "id": "intl-th-chicken-larb",
+   "origen": "Thailand",
+   "nombre": "Chicken larb",
+   "tipo": "comida",
+   "minutos": 20,
+   "ingredientes": ["Ground chicken: ¾ lb", "Red onion: 1", "Mint", "Cilantro", "Limes: 2", "Fish sauce: 2 tbsp", "Red pepper flakes", "Romaine lettuce: 1", "Jasmine rice: ¾ cup"],
+   "pasos": "Cook the chicken with a splash of water. Toss with onion, herbs, lime, fish sauce and pepper flakes. Serve in lettuce cups with rice."
+  },
+  {
+   "id": "intl-vn-beef-pho",
+   "origen": "Vietnam",
+   "nombre": "Beef pho",
+   "tipo": "comida",
+   "minutos": 45,
+   "ingredientes": ["Rice noodles: ½ lb", "Sirloin steak: ½ lb", "Beef broth: 5 cup", "Yellow onion: 1", "Fresh ginger", "Star anise: 2", "Cinnamon", "Fish sauce: 2 tbsp", "Bean sprouts: 1 cup", "Basil", "Limes: 1"],
+   "pasos": "Simmer the broth with charred onion and ginger, star anise and cinnamon 30 min and season with fish sauce. Put cooked noodles and paper-thin raw beef in bowls and pour boiling broth over. Serve with sprouts, basil and lime."
+  },
+  {
+   "id": "intl-vn-shrimp-summer-rolls",
+   "origen": "Vietnam",
+   "nombre": "Shrimp summer rolls",
+   "tipo": "comida",
+   "minutos": 30,
+   "ingredientes": ["Rice paper: 8", "Cooked shrimp: ½ lb", "Rice noodles: 3 oz", "Romaine lettuce: ½", "Carrots: 1", "Cucumber: 1", "Mint", "Soy sauce", "Peanut butter: 2 tbsp", "Limes: 1"],
+   "pasos": "Dip the rice paper in water and fill with noodles, vegetables, herbs and shrimp. Roll up. Mix peanut butter with soy sauce, lime and water for dipping."
+  },
+  {
+   "id": "intl-vn-bun-ga-chicken-rice-noodle-bowl",
+   "origen": "Vietnam",
+   "nombre": "Bún gà (chicken rice noodle bowl)",
+   "tipo": "comida",
+   "minutos": 25,
+   "ingredientes": ["Rice noodles: ½ lb", "Chicken breasts: ¾ lb", "Romaine lettuce: ½", "Cucumber: 1", "Carrots: 1", "Mint", "Peanuts: ¼ cup", "Fish sauce: 2 tbsp", "Limes: 1", "Sugar: 1 tbsp", "Garlic: 1 clove"],
+   "pasos": "Grill and slice the chicken. Build bowls with noodles, vegetables and herbs. Dress with fish sauce, lime, sugar, garlic and water, and top with peanuts."
+  },
+  {
+   "id": "intl-pe-lomo-saltado",
+   "origen": "Peru",
+   "nombre": "Lomo saltado",
+   "tipo": "cena",
+   "minutos": 30,
+   "ingredientes": ["Sirloin steak: ¾ lb", "Red onion: 1", "Tomatoes: 2", "Jalapeño: 1", "Soy sauce: 2 tbsp", "Red wine vinegar: 1 tbsp", "Frozen french fries: ½ lb", "Long-grain white rice: ¾ cup", "Cilantro", "Vegetable oil", "Salt"],
+   "pasos": "Bake the fries. Sear the beef strips over very high heat, add onion, tomato and chili, then soy sauce and vinegar. Toss with the fries and serve with rice."
+  },
+  {
+   "id": "intl-pe-aji-de-gallina-creamy-chicken",
+   "origen": "Peru",
+   "nombre": "Ají de gallina (creamy chicken)",
+   "tipo": "cena",
+   "minutos": 45,
+   "ingredientes": ["Chicken breasts: ¾ lb", "Sandwich bread: 3", "Milk: 1 cup", "Yellow onion: 1", "Garlic: 2 cloves", "Ají amarillo paste: 2 tbsp", "Parmesan: ⅓ cup", "Walnuts: ¼ cup", "Russet potatoes: 2", "Eggs: 2", "Long-grain white rice: ¾ cup", "Salt"],
+   "pasos": "Poach and shred the chicken. Sauté onion, garlic and ají, add bread soaked in milk, blended walnuts and cheese, and the chicken. Serve with potato, boiled egg and rice."
+  },
+  {
+   "id": "intl-ar-argentine-beef-empanadas",
+   "origen": "Argentina",
+   "nombre": "Argentine beef empanadas",
+   "tipo": "ambas",
+   "minutos": 60,
+   "ingredientes": ["Empanada discs: 12", "Ground beef: ¾ lb", "Yellow onion: 2", "Eggs: 2", "Olives", "Ground cumin", "Paprika", "Olive oil", "Salt"],
+   "pasos": "Cook the onion, add the beef and spices and cool with chopped hard-boiled egg and olives. Fill the discs, crimp and bake 20 min at 400°F."
+  },
+  {
+   "id": "intl-br-brazilian-fish-moqueca",
+   "origen": "Brazil",
+   "nombre": "Brazilian fish moqueca",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Cod fillets: ¾ lb", "Coconut milk: 1 can", "Tomatoes: 2", "Bell pepper: 1", "Yellow onion: 1", "Garlic: 2 cloves", "Limes: 1", "Cilantro", "Paprika", "Long-grain white rice: ¾ cup", "Olive oil", "Salt"],
+   "pasos": "Marinate the fish with lime and garlic. Layer onion, pepper, tomato and fish in a pot, cover with coconut milk and paprika and simmer 20 min without stirring. Serve with rice and cilantro."
+  },
+  {
+   "id": "intl-br-galinhada-brazilian-chicken-and-rice",
+   "origen": "Brazil",
+   "nombre": "Galinhada (Brazilian chicken and rice)",
+   "tipo": "ambas",
+   "minutos": 45,
+   "ingredientes": ["Chicken thighs: 1 lb", "Long-grain white rice: 1 cup", "Yellow onion: 1", "Tomatoes: 1", "Bell pepper: 1", "Garlic: 2 cloves", "Turmeric", "Parsley", "Chicken broth: 2 cup", "Olive oil", "Salt"],
+   "pasos": "Brown the chicken, add onion, pepper, tomato, garlic and turmeric. Stir in the rice and broth and cook 18 min. Serve with parsley."
+  },
+  {
+   "id": "intl-gb-oven-fish-and-chips",
+   "origen": "United Kingdom",
+   "nombre": "Oven fish and chips",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Cod fillets: ¾ lb", "Russet potatoes: 1 lb", "All-purpose flour: ½ cup", "Eggs: 1", "Panko: 1 cup", "Frozen peas: 1 cup", "Lemons: 1", "Olive oil", "Salt"],
+   "pasos": "Bake potato wedges with oil 30 min at 425°F. Coat the fish in flour, egg and panko and bake 15 min. Serve with mashed peas and lemon."
   }
  ]
 }

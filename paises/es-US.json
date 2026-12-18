@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "version": 1,
+ "version": 2,
  "id": "es-US",
  "pais": "MX",
  "idioma": "es-MX",
@@ -234,7 +234,8 @@
   "aqui": "Ya está aquí",
   "anadida_menu": "Añadida al menú: {d} · {m}",
   "act_lista": "Se ha descargado una versión nueva de Cook.",
-  "act_reiniciar": "Reiniciar"
+  "act_reiniciar": "Reiniciar",
+  "f_internacional": "🌍 Internacional"
  },
  "unidades": {
   "por_defecto": "pza",
@@ -362,8 +363,8 @@
  "alergenos": {
   "gluten": {
    "nombre": "Gluten",
-   "incluye": ["harina", "pan", "pasta", "espagueti", "macarr", "tallarin", "fideo", "lasaña", "canelon", "placas", "ñoqui", "tortellini", "cuscús", "bulgur", "masa", "oblea", "tortillas de trigo", "galleta", "cerveza", "salsa de soja", "avena", "picos", "colines", "biscote", "bolillo", "telera", "pan dulce", "concha", "hot cakes", "salsa de soya", "salsa maggi", "salsa inglesa", "mole", "pambazo", "galletas"],
-   "excluye": ["harina de garbanzo", "harina de maíz", "fideos de arroz", "tortillas de maíz", "panceta", "patatas paja", "sin gluten", "masa de maíz", "tortillas de maíz", "tostadas", "totopos", "pasta de achiote", "pasta de dientes", "crema de cacahuate"]
+   "incluye": ["harina", "pan", "pasta", "espagueti", "macarr", "tallarin", "fideo", "lasaña", "canelon", "placas", "ñoqui", "tortellini", "cuscús", "bulgur", "masa", "oblea", "tortillas de trigo", "galleta", "cerveza", "salsa de soja", "avena", "picos", "colines", "biscote", "bolillo", "telera", "pan dulce", "concha", "hot cakes", "salsa de soya", "salsa maggi", "salsa inglesa", "mole", "pambazo", "galletas", "codito", "pasta filo", "masa filo", "discos para empanadas"],
+   "excluye": ["harina de garbanzo", "harina de maíz", "fideos de arroz", "tortillas de maíz", "panceta", "patatas paja", "sin gluten", "masa de maíz", "tortillas de maíz", "tostadas", "totopos", "pasta de achiote", "pasta de dientes", "crema de cacahuate", "pasta de curry", "pasta de ají", "pasta de guindilla", "pasta de chile", "pasta de tomate", "fideos de boniato", "fideos de camote", "papel de arroz"]
   },
   "crustaceos": {
    "nombre": "Crustáceos",
@@ -390,7 +391,7 @@
   "lacteos": {
    "nombre": "Lácteos",
    "incluye": ["leche", "queso", "yogur", "nata", "mantequilla", "requesón", "mozzarella", "feta", "parmesano", "kéfir", "tortellini", "masa quebrada", "salsa césar", "crema", "queso", "cajeta", "helado", "leche condensada", "leche evaporada", "mantequilla", "requesón"],
-   "excluye": ["leche de coco", "sin lactosa", "crema de cacahuate", "crema para", "crema corporal", "bloqueador", "leche de coco", "bebida de almendra", "bebida de soya", "bebida de avena", "helado de agua"]
+   "excluye": ["leche de coco", "sin lactosa", "crema de cacahuate", "crema para", "crema corporal", "bloqueador", "leche de coco", "bebida de almendra", "bebida de soya", "bebida de avena", "helado de agua", "mantequilla de cacahuete"]
   },
   "frutos_cascara": {
    "nombre": "Frutos de cáscara",
@@ -1319,7 +1320,7 @@
   {
    "id": "fruta",
    "nombre": "Frutas y verduras",
-   "items": ["Jitomate saladet|🍅", "Jitomate bola|🍅", "Jitomate cherry|🍅", "Tomate verde|🍅", "Cebolla morada|🧅", "Ajo|🧄", "Chile serrano|🌶️", "Chile jalapeño|🌶️", "Chile poblano|🫑", "Chile habanero|🌶️", "Pimiento morrón|🫑", "Cilantro|🌿", "Perejil|🌿", "Epazote|🌿", "Hierbabuena|🌿", "Nopales|🌵", "Elote|🌽", "Calabacita|🥒", "Chayote|🍐", "Ejotes|🥬", "Zanahoria|🥕", "Papa|🥔", "Camote|🍠", "Jícama|🥔", "Pepino|🥒", "Lechuga|🥬", "Espinaca|🥬", "Acelga|🥬", "Col|🥬", "Coliflor|🥦", "Brócoli|🥦", "Betabel|🍠", "Rábanos|🌱", "Champiñones|🍄", "Flor de calabaza|🌼", "Verdolagas|🌿", "Apio|🌿", "Plátano|🍌", "Plátano macho|🍌", "Manzana|🍎", "Naranja|🍊", "Mandarina|🍊", "Mango|🥭", "Papaya|🍈", "Piña|🍍", "Sandía|🍉", "Melón|🍈", "Guayaba|🍐", "Fresas|🍓", "Uvas|🍇", "Pera|🍐", "Durazno|🍑", "Toronja|🍊", "Tuna|🌵", "Mamey|🥭", "Lima|🍋", "Coco|🥥", "Kiwi|🥝", "Jengibre|🌱", "Xoconostle|🌵"]
+   "items": ["Jitomate saladet|🍅", "Jitomate bola|🍅", "Jitomate cherry|🍅", "Tomate verde|🍅", "Cebolla morada|🧅", "Ajo|🧄", "Chile serrano|🌶️", "Chile jalapeño|🌶️", "Chile poblano|🫑", "Chile habanero|🌶️", "Pimiento morrón|🫑", "Cilantro|🌿", "Perejil|🌿", "Epazote|🌿", "Hierbabuena|🌿", "Nopales|🌵", "Elote|🌽", "Calabacita|🥒", "Chayote|🍐", "Ejotes|🥬", "Zanahoria|🥕", "Papa|🥔", "Camote|🍠", "Jícama|🥔", "Pepino|🥒", "Lechuga|🥬", "Espinaca|🥬", "Acelga|🥬", "Col|🥬", "Coliflor|🥦", "Brócoli|🥦", "Betabel|🍠", "Rábanos|🌱", "Champiñones|🍄", "Flor de calabaza|🌼", "Verdolagas|🌿", "Apio|🌿", "Plátano|🍌", "Plátano macho|🍌", "Manzana|🍎", "Naranja|🍊", "Mandarina|🍊", "Mango|🥭", "Papaya|🍈", "Piña|🍍", "Sandía|🍉", "Melón|🍈", "Guayaba|🍐", "Fresas|🍓", "Uvas|🍇", "Pera|🍐", "Durazno|🍑", "Toronja|🍊", "Tuna|🌵", "Mamey|🥭", "Lima|🍋", "Coco|🥥", "Kiwi|🥝", "Jengibre|🌱", "Xoconostle|🌵", "Moras azules|🫐", "Germen de soya|🌱", "Cebollín|🧅", "Té limón|🌿"]
   },
   {
    "id": "carne",
@@ -1334,7 +1335,7 @@
   {
    "id": "lacteos",
    "nombre": "Lácteos y huevo",
-   "items": ["Leche entera|🥛", "Leche deslactosada|🥛", "Leche descremada|🥛", "Leche semidescremada|🥛", "Leche evaporada|🥫", "Leche condensada|🥫", "Crema|🥛", "Crema ácida|🥛", "Queso Oaxaca|🧀", "Queso panela|🧀", "Queso fresco|🧀", "Queso cotija|🧀", "Queso Chihuahua|🧀", "Queso manchego|🧀", "Queso amarillo|🧀", "Queso crema|🧀", "Requesón|🧀", "Yogur natural|🥛", "Yogur bebible|🥛", "Mantequilla|🧈", "Margarina|🧈", "Huevo blanco|🥚", "Huevo rojo|🥚", "Bebida de almendra|🥛", "Bebida de soya|🥛", "Bebida de avena|🥛"]
+   "items": ["Leche entera|🥛", "Leche deslactosada|🥛", "Leche descremada|🥛", "Leche semidescremada|🥛", "Leche evaporada|🥫", "Leche condensada|🥫", "Crema|🥛", "Crema ácida|🥛", "Queso Oaxaca|🧀", "Queso panela|🧀", "Queso fresco|🧀", "Queso cotija|🧀", "Queso Chihuahua|🧀", "Queso manchego|🧀", "Queso amarillo|🧀", "Queso crema|🧀", "Requesón|🧀", "Yogur natural|🥛", "Yogur bebible|🥛", "Mantequilla|🧈", "Margarina|🧈", "Huevo blanco|🥚", "Huevo rojo|🥚", "Bebida de almendra|🥛", "Bebida de soya|🥛", "Bebida de avena|🥛", "Tofu|🧈"]
   },
   {
    "id": "pan",
@@ -1344,12 +1345,12 @@
   {
    "id": "despensa",
    "nombre": "Abarrotes",
-   "items": ["Arroz|🍚", "Arroz blanco|🍚", "Frijol negro|🫘", "Frijol pinto|🫘", "Frijol bayo|🫘", "Lentejas|🫘", "Garbanzos|🫘", "Habas secas|🫘", "Sopa de fideo|🍝", "Sopa de letras|🍝", "Espagueti|🍝", "Codito|🍝", "Harina de trigo|🌾", "Avena|🌾", "Aceite vegetal|🫒", "Aceite de oliva|🫒", "Manteca de cerdo|🧈", "Sal|🧂", "Pimienta|🧂", "Comino|🧂", "Orégano|🌿", "Laurel|🌿", "Tomillo|🌿", "Canela|🧂", "Clavo|🧂", "Chile guajillo|🌶️", "Chile ancho|🌶️", "Chile pasilla|🌶️", "Chile de árbol|🌶️", "Chile chipotle seco|🌶️", "Chile en polvo|🌶️", "Alcaparras|🫒", "Ajonjolí|🌱", "Pepitas de calabaza|🌱", "Cacahuates|🥜", "Nueces|🌰", "Almendras|🌰", "Pasas|🍇", "Consomé de pollo en polvo|🍲", "Achiote|🧂", "Mole en pasta|🍲", "Vinagre blanco|🍶", "Vinagre de manzana|🍶", "Salsa inglesa|🍶", "Salsa de soya|🍶", "Salsa Maggi|🍶", "Mayonesa|🥚", "Mostaza|🌭", "Cátsup|🍅", "Salsa picante|🌶️", "Miel|🍯", "Piloncillo|🍬", "Azúcar|🍬", "Azúcar morena|🍬", "Endulzante|🍬", "Maicena|🌽", "Gelatina en polvo|🍮", "Polvo para hornear|🧂", "Levadura|🧂", "Chocolate de mesa|🍫", "Cocoa|🍫"]
+   "items": ["Arroz|🍚", "Arroz blanco|🍚", "Frijol negro|🫘", "Frijol pinto|🫘", "Frijol bayo|🫘", "Lentejas|🫘", "Garbanzos|🫘", "Habas secas|🫘", "Sopa de fideo|🍝", "Sopa de letras|🍝", "Espagueti|🍝", "Codito|🍝", "Harina de trigo|🌾", "Avena|🌾", "Aceite vegetal|🫒", "Aceite de oliva|🫒", "Manteca de cerdo|🧈", "Sal|🧂", "Pimienta|🧂", "Comino|🧂", "Orégano|🌿", "Laurel|🌿", "Tomillo|🌿", "Canela|🧂", "Clavo|🧂", "Chile guajillo|🌶️", "Chile ancho|🌶️", "Chile pasilla|🌶️", "Chile de árbol|🌶️", "Chile chipotle seco|🌶️", "Chile en polvo|🌶️", "Alcaparras|🫒", "Ajonjolí|🌱", "Pepitas de calabaza|🌱", "Cacahuates|🥜", "Nueces|🌰", "Almendras|🌰", "Pasas|🍇", "Consomé de pollo en polvo|🍲", "Achiote|🧂", "Mole en pasta|🍲", "Vinagre blanco|🍶", "Vinagre de manzana|🍶", "Salsa inglesa|🍶", "Salsa de soya|🍶", "Salsa Maggi|🍶", "Mayonesa|🥚", "Mostaza|🌭", "Cátsup|🍅", "Salsa picante|🌶️", "Miel|🍯", "Piloncillo|🍬", "Azúcar|🍬", "Azúcar morena|🍬", "Endulzante|🍬", "Maicena|🌽", "Gelatina en polvo|🍮", "Polvo para hornear|🧂", "Levadura|🧂", "Chocolate de mesa|🍫", "Cocoa|🍫", "Cúrcuma|🧂", "Coco rallado|🥥", "Alga nori|🍙", "Anís estrellado|⭐", "Garam masala|🧂", "Lentejas rojas|🥣", "Vinagre de arroz|🍶", "Papel de arroz|🍙", "Fideos de arroz|🍜", "Fideos de camote|🍜", "Aceite de ajonjolí|🫒", "Semilla de cilantro|🧂", "Pasta para lasaña|🍝", "Caldo de verduras|🍲", "Frijol blanco|🥣", "Arroz basmati|🍚", "Arroz para sushi|🍚", "Bulgur|🌾", "Cuscús|🌾", "Fideos chinos|🍜", "Fideos de huevo|🍜", "Ñoquis|🥔"]
   },
   {
    "id": "conservas",
    "nombre": "Enlatados y salsas",
-   "items": ["Frijoles refritos|🥫", "Frijoles enteros en lata|🥫", "Chiles chipotles adobados|🥫", "Chiles jalapeños en escabeche|🥫", "Puré de tomate|🥫", "Atún en lata|🥫", "Sardinas en tomate|🥫", "Elote en lata|🥫", "Champiñones en lata|🥫", "Chícharos y zanahorias|🥫", "Rajas de chile poblano|🥫", "Maíz pozolero|🥫", "Salsa verde|🥫", "Salsa roja|🥫", "Duraznos en almíbar|🥫", "Piña en almíbar|🥫", "Leche de coco|🥥"]
+   "items": ["Frijoles refritos|🥫", "Frijoles enteros en lata|🥫", "Chiles chipotles adobados|🥫", "Chiles jalapeños en escabeche|🥫", "Puré de tomate|🥫", "Atún en lata|🥫", "Sardinas en tomate|🥫", "Elote en lata|🥫", "Champiñones en lata|🥫", "Chícharos y zanahorias|🥫", "Rajas de chile poblano|🥫", "Maíz pozolero|🥫", "Salsa verde|🥫", "Salsa roja|🥫", "Duraznos en almíbar|🥫", "Piña en almíbar|🥫", "Leche de coco|🥥", "Salsa de soya dulce (kecap manis)|🥫", "Pasta de tomate|🍅", "Pasta de curry verde|🥫", "Pasta de ají amarillo|🌶️", "Pasta de chile gochujang|🌶️", "Salsa de ostras|🥫", "Salsa de pescado|🥫", "Salsa barbacoa|🥫", "Pepinillos|🥒"]
   },
   {
    "id": "desayuno",
@@ -1369,7 +1370,7 @@
   {
    "id": "congelados",
    "nombre": "Congelados",
-   "items": ["Verduras congeladas|🧊", "Papas a la francesa|🍟", "Nuggets de pollo|🍗", "Hamburguesas congeladas|🍔", "Pizza congelada|🍕", "Helado|🍦", "Paletas heladas|🍦", "Camarón congelado|🦐", "Pescado empanizado|🐟", "Fruta congelada|🍓", "Tamales congelados|🫔"]
+   "items": ["Verduras congeladas|🧊", "Papas a la francesa|🍟", "Nuggets de pollo|🍗", "Hamburguesas congeladas|🍔", "Pizza congelada|🍕", "Helado|🍦", "Paletas heladas|🍦", "Camarón congelado|🦐", "Pescado empanizado|🐟", "Fruta congelada|🍓", "Tamales congelados|🫔", "Pasta filo|🥧", "Discos para empanadas|🥟", "Chícharos|🌱"]
   },
   {
    "id": "limpieza",
@@ -2642,6 +2643,908 @@
    "minutos": 20,
    "ingredientes": ["Frijol negro: 400 g", "Nopales: 200 g", "Cebolla blanca: 0.25 pza", "Chile serrano: 1 pza", "Epazote", "Queso fresco: 80 g", "Tortillas de maíz", "Sal"],
    "pasos": "Cuece los nopales en tiras y escúrrelos. Sofríe cebolla y chile, añade los frijoles cocidos con su caldo, los nopales y el epazote y cuece 10 min. Sirve con queso."
+  }
+ ],
+ "recetas_internacionales": [
+  {
+   "id": "intl-es-tortilla-de-papas",
+   "origen": "España",
+   "nombre": "Tortilla de papas",
+   "tipo": "ambas",
+   "minutos": 40,
+   "ingredientes": ["Papa: 4 pza", "Huevo: 5 pza", "Cebolla blanca: 1 pza", "Aceite de oliva", "Sal"],
+   "pasos": "Fríe las papas y la cebolla en láminas en abundante aceite a fuego medio hasta que estén tiernas. Escúrrelas, mézclalas con los huevos batidos y sal y cuaja la tortilla por los dos lados."
+  },
+  {
+   "id": "intl-es-paella-de-pollo-y-verduras",
+   "origen": "España",
+   "nombre": "Paella de pollo y verduras",
+   "tipo": "ambas",
+   "minutos": 50,
+   "ingredientes": ["Arroz: 180 g", "Pierna y muslo de pollo: 400 g", "Ejotes: 150 g", "Pimiento morrón: 1 pza", "Puré de tomate: 100 g", "Azafrán", "Chile en polvo", "Consomé de pollo en polvo: 700 ml", "Ajo: 2 dientes", "Aceite de oliva", "Sal"],
+   "pasos": "Dora el pollo en la paellera, añade las verduras, el ajo, el jitomate y el chile en polvo. Incorpora el arroz, el caldo caliente y el azafrán y cuece 18 min sin remover. Deja reposar 5 min."
+  },
+  {
+   "id": "intl-es-gazpacho-andaluz",
+   "origen": "España",
+   "nombre": "Gazpacho andaluz",
+   "tipo": "comida",
+   "minutos": 15,
+   "ingredientes": ["Jitomate: 6 pza", "Pimiento morrón: 1 pza", "Pepino: 1 pza", "Ajo: 1 diente", "Bolillo: 1 rebanada", "Vinagre de manzana: 2 cda", "Aceite de oliva: 4 cda", "Sal"],
+   "pasos": "Tritura todo con un poco de agua fría hasta que quede fino. Cuela si quieres y enfría bien en la refrigerador."
+  },
+  {
+   "id": "intl-es-pisto-manchego-con-huevo",
+   "origen": "España",
+   "nombre": "Pisto manchego con huevo",
+   "tipo": "ambas",
+   "minutos": 40,
+   "ingredientes": ["Calabacita: 1 pza", "Berenjena: 1 pza", "Pimiento morrón: 1 pza", "Pimiento morrón: 1 pza", "Cebolla blanca: 1 pza", "Puré de tomate: 300 g", "Huevo: 2 pza", "Aceite de oliva", "Sal"],
+   "pasos": "Pocha la cebolla y los pimientos, añade la berenjena y el calabacita en dados y luego el jitomate. Cuece 25 min y sirve con un huevo frito encima."
+  },
+  {
+   "id": "intl-es-albondigas-en-salsa",
+   "origen": "España",
+   "nombre": "Albóndigas en salsa",
+   "tipo": "cena",
+   "minutos": 50,
+   "ingredientes": ["Carne molida de res: 400 g", "Huevo: 1 pza", "Pan molido: 3 cda", "Ajo: 2 dientes", "Perejil", "Cebolla blanca: 1 pza", "Zanahoria: 1 pza", "Puré de tomate: 200 g", "Harina de trigo", "Consomé de pollo en polvo: 300 ml", "Papa: 2 pza", "Aceite de oliva", "Sal"],
+   "pasos": "Mezcla la carne con huevo, pan molido, ajo y perejil, forma bolas, enharínalas y dóralas. Haz una salsa con cebolla, zanahoria y jitomate, tritúrala con el caldo y cuece las albóndigas en ella 20 min. Sirve con papas fritas."
+  },
+  {
+   "id": "intl-es-pollo-al-ajillo",
+   "origen": "España",
+   "nombre": "Pollo al ajillo",
+   "tipo": "cena",
+   "minutos": 35,
+   "ingredientes": ["Pierna y muslo de pollo: 600 g", "Ajo: 8 dientes", "Laurel", "Tomillo", "Limones: ½ pza", "Consomé de pollo en polvo: 150 ml", "Perejil", "Aceite de oliva", "Sal"],
+   "pasos": "Dora el pollo troceado con sal en aceite. Añade los ajos enteros, el laurel y el tomillo, moja con el caldo y el limón y cuece 20 min hasta que reduzca. Sirve con perejil."
+  },
+  {
+   "id": "intl-es-camarones-al-ajillo",
+   "origen": "España",
+   "nombre": "Camarones al ajillo",
+   "tipo": "ambas",
+   "minutos": 15,
+   "ingredientes": ["Camarón: 300 g", "Ajo: 5 dientes", "Chile de árbol: 1 pza", "Perejil", "Bolillo", "Aceite de oliva", "Sal"],
+   "pasos": "Calienta abundante aceite con el ajo laminado y el chile. Añade las camarones peladas con sal, 2 min. Sirve en la cazuela con perejil y pan."
+  },
+  {
+   "id": "intl-es-lentejas-estofadas-a-la-espanola",
+   "origen": "España",
+   "nombre": "Lentejas estofadas a la española",
+   "tipo": "ambas",
+   "minutos": 50,
+   "ingredientes": ["Lentejas: 200 g", "Papa: 1 pza", "Zanahoria: 2 pza", "Cebolla blanca: 1 pza", "Pimiento morrón: 1 pza", "Ajo: 2 dientes", "Laurel", "Chile en polvo", "Aceite de oliva", "Sal"],
+   "pasos": "Sofríe la cebolla, el pimiento y el ajo, añade el chile en polvo, las lentejas, las verduras troceadas, el laurel y agua que cubra. Cuece 40 min a fuego suave."
+  },
+  {
+   "id": "intl-us-macarrones-con-queso-al-horno-mac-and-cheese",
+   "origen": "Estados Unidos",
+   "nombre": "Macarrones con queso al horno (mac and cheese)",
+   "tipo": "ambas",
+   "minutos": 30,
+   "ingredientes": ["Codito: 200 g", "Queso cheddar: 200 g", "Leche: 400 ml", "Mantequilla: 30 g", "Harina de trigo: 30 g", "Pan molido: 3 cda", "Mostaza: 1 cucharadita", "Sal"],
+   "pasos": "Cuece la pasta. Haz una bechamel, funde en ella casi todo el queso con la mostaza y mézclala con la pasta. Cubre con el resto del queso y pan molido y gratina 15 min."
+  },
+  {
+   "id": "intl-us-pastel-de-pollo-chicken-pot-pie",
+   "origen": "Estados Unidos",
+   "nombre": "Pastel de pollo (chicken pot pie)",
+   "tipo": "cena",
+   "minutos": 60,
+   "ingredientes": ["Pechuga de pollo: 300 g", "Harina de trigo: 1 pza", "Chícharos: 100 g", "Zanahoria: 1 pza", "Cebolla blanca: 1 pza", "Mantequilla: 30 g", "Harina de trigo: 30 g", "Consomé de pollo en polvo: 300 ml", "Leche: 100 ml", "Sal"],
+   "pasos": "Haz una salsa con mantequilla, harina, caldo y leche. Añade el pollo cocido en dados y las verduras pochadas. Pásalo a una fuente, cubre con la masa y hornea 30 min a 200 °C."
+  },
+  {
+   "id": "intl-us-hamburguesa-clasica-con-queso",
+   "origen": "Estados Unidos",
+   "nombre": "Hamburguesa clásica con queso",
+   "tipo": "ambas",
+   "minutos": 30,
+   "ingredientes": ["Carne molida de res: 300 g", "Pan para hamburguesa: 2 pza", "Queso amarillo: 2 pza", "Jitomate: 1 pza", "Lechuga", "Cebolla blanca: ½ pza", "Pepinillos", "Cátsup", "Mostaza", "Papa: 2 pza", "Sal"],
+   "pasos": "Forma dos hamburguesas, sálalas y hazlas a la plancha 4 min por lado con el queso encima al final. Monta el pan con lechuga, jitomate, cebolla, pepinillos y salsas. Sirve con papas al horno."
+  },
+  {
+   "id": "intl-us-pollo-a-la-barbacoa",
+   "origen": "Estados Unidos",
+   "nombre": "Pollo a la barbacoa",
+   "tipo": "cena",
+   "minutos": 50,
+   "ingredientes": ["Pierna y muslo de pollo: 700 g", "Salsa barbacoa: 100 ml", "Chile en polvo", "Ajo en polvo", "Elote: 2 pza", "Col: 200 g", "Mayonesa: 3 cda", "Vinagre de manzana: 1 cda", "Sal"],
+   "pasos": "Sazona el pollo y hornéalo 30 min a 210 °C. Píntalo con barbacoa y hornea 10 min más. Cuece el maíz y prepara una ensalada de col con mayonesa y vinagre."
+  },
+  {
+   "id": "intl-us-chili-con-carne",
+   "origen": "Estados Unidos",
+   "nombre": "Chili con carne",
+   "tipo": "cena",
+   "minutos": 60,
+   "ingredientes": ["Carne molida de res: 350 g", "Frijoles enteros en lata: 400 g", "Puré de tomate: 400 g", "Cebolla blanca: 1 pza", "Pimiento morrón: 1 pza", "Ajo: 2 dientes", "Comino", "Chile en polvo", "Chile en polvo", "Queso cheddar", "Aceite de oliva", "Sal"],
+   "pasos": "Dora la carne con la cebolla y el pimiento, añade el ajo y las especias, luego el jitomate y las frijoles. Cuece 40 min a fuego suave y sirve con cheddar."
+  },
+  {
+   "id": "intl-us-crema-de-almejas-clam-chowder",
+   "origen": "Estados Unidos",
+   "nombre": "Crema de almejas (clam chowder)",
+   "tipo": "comida",
+   "minutos": 40,
+   "ingredientes": ["Ostiones: 500 g", "Papa: 2 pza", "Cebolla blanca: 1 pza", "Apio: 1 pza", "Mantequilla: 30 g", "Harina de trigo: 2 cda", "Leche: 400 ml", "Crema: 100 ml", "Tomillo", "Sal"],
+   "pasos": "Abre las almejas al vapor y guarda el caldo. Pocha cebolla y apio en mantequilla, añade la harina, el caldo y las papas en dados y cuece 15 min. Agrega leche, crema y almejas sin que hierva."
+  },
+  {
+   "id": "intl-us-tortitas-americanas-con-arandanos",
+   "origen": "Estados Unidos",
+   "nombre": "Tortitas americanas con arándanos",
+   "tipo": "comida",
+   "minutos": 20,
+   "ingredientes": ["Harina de trigo: 150 g", "Leche: 200 ml", "Huevo: 1 pza", "Polvo para hornear: 2 cucharaditas", "Azúcar: 1 cda", "Mantequilla: 20 g", "Moras azules: 100 g", "Miel"],
+   "pasos": "Mezcla la harina, la levadura y el azúcar con la leche, el huevo y la mantequilla fundida. Haz tortitas en sartén con unos arándanos en cada una. Sirve con miel y más fruta."
+  },
+  {
+   "id": "intl-us-ensalada-cobb",
+   "origen": "Estados Unidos",
+   "nombre": "Ensalada Cobb",
+   "tipo": "comida",
+   "minutos": 20,
+   "ingredientes": ["Pechuga de pollo: 250 g", "Huevo: 2 pza", "Aguacate: 1 pza", "Jitomate cherry: 150 g", "Lechuga", "Queso azul: 60 g", "Elote en lata: 80 g", "Aceite de oliva", "Vinagre de manzana", "Sal"],
+   "pasos": "Haz el pollo a la plancha y cuece los huevos. Coloca sobre la lechuga en filas el pollo, el huevo, el aguacate, el jitomate, el maíz y el queso. Aliña al servir."
+  },
+  {
+   "id": "intl-tr-sopa-turca-de-lentejas-rojas-mercimek-corbasi",
+   "origen": "Turquía",
+   "nombre": "Sopa turca de lentejas rojas (mercimek çorbası)",
+   "tipo": "ambas",
+   "minutos": 40,
+   "ingredientes": ["Lentejas rojas: 200 g", "Cebolla blanca: 1 pza", "Zanahoria: 1 pza", "Papa: 1 pza", "Mantequilla: 20 g", "Pasta de tomate: 1 cda", "Comino", "Chile en polvo", "Limones: 1 pza", "Sal"],
+   "pasos": "Pocha la cebolla en mantequilla con el jitomate concentrado, añade las lentejas, la zanahoria, la papa y 1,2 l de agua y cuece 30 min. Tritura y sirve con chile en polvo frito en mantequilla y limón."
+  },
+  {
+   "id": "intl-tr-berenjenas-rellenas-turcas-karniyarik",
+   "origen": "Turquía",
+   "nombre": "Berenjenas rellenas turcas (karnıyarık)",
+   "tipo": "cena",
+   "minutos": 60,
+   "ingredientes": ["Berenjena: 3 pza", "Carne molida de res: 200 g", "Cebolla blanca: 1 pza", "Jitomate: 2 pza", "Pimiento morrón: 2 pza", "Ajo: 2 dientes", "Pasta de tomate: 1 cda", "Perejil", "Aceite de oliva", "Sal"],
+   "pasos": "Pela las berenjenas a rayas y fríelas. Haz la carne con cebolla, pimiento, ajo y jitomate. Ábrelas, rellénalas, pon encima jitomate y pimiento, añade agua con jitomate concentrado y hornea 25 min a 180 °C."
+  },
+  {
+   "id": "intl-tr-imam-bayildi-berenjenas-con-cebolla-y-jitomate",
+   "origen": "Turquía",
+   "nombre": "İmam bayıldı (berenjenas con cebolla y jitomate)",
+   "tipo": "ambas",
+   "minutos": 50,
+   "ingredientes": ["Berenjena: 3 pza", "Cebolla blanca: 2 pza", "Jitomate: 2 pza", "Ajo: 4 dientes", "Pimiento morrón: 2 pza", "Perejil", "Azúcar: 1 cucharadita", "Aceite de oliva: 8 cda", "Sal"],
+   "pasos": "Fríe un poco las berenjenas peladas a rayas. Pocha cebolla, ajo, pimiento y jitomate en aceite con azúcar y perejil. Rellena las berenjenas abiertas y cuécelas tapadas con un poco de agua 30 min. Se toman frías."
+  },
+  {
+   "id": "intl-tr-albondigas-de-esmirna-izmir-kofte",
+   "origen": "Turquía",
+   "nombre": "Albóndigas de Esmirna (İzmir köfte)",
+   "tipo": "cena",
+   "minutos": 50,
+   "ingredientes": ["Carne molida de res: 300 g", "Papa: 3 pza", "Pimiento morrón: 3 pza", "Jitomate: 2 pza", "Cebolla blanca: 1 pza", "Pan molido: 3 cda", "Comino", "Pasta de tomate: 1 cda", "Aceite de oliva", "Sal"],
+   "pasos": "Forma albóndigas alargadas con carne, cebolla, pan molido y comino y dóralas. Fríe un poco las papas en gajos. Colócalo todo en una fuente con pimiento y jitomate, añade agua con jitomate concentrado y hornea 25 min."
+  },
+  {
+   "id": "intl-tr-menemen",
+   "origen": "Turquía",
+   "nombre": "Menemen",
+   "tipo": "ambas",
+   "minutos": 20,
+   "ingredientes": ["Huevo: 4 pza", "Jitomate: 3 pza", "Pimiento morrón: 3 pza", "Cebolla blanca: 1 pza", "Mantequilla: 15 g", "Chile de árbol", "Bolillo", "Sal"],
+   "pasos": "Pocha el pimiento y la cebolla en mantequilla, añade el jitomate rallado y cuece hasta que espese. Añade los huevos y remueve suavemente sin que se sequen. Sirve con pan."
+  },
+  {
+   "id": "intl-tr-kisir-ensalada-turca-de-bulgur",
+   "origen": "Turquía",
+   "nombre": "Kısır (ensalada turca de bulgur)",
+   "tipo": "comida",
+   "minutos": 25,
+   "ingredientes": ["Bulgur: 150 g", "Pasta de tomate: 2 cda", "Cebollín: 3 pza", "Perejil", "Hierbabuena", "Limones: 1 pza", "Granada: ½ pza", "Aceite de oliva: 4 cda", "Comino", "Lechuga", "Sal"],
+   "pasos": "Hidrata el bulgur fino con agua hirviendo 15 min y amasa con el jitomate concentrado. Añade las hierbas picadas, el cebollín, el limón, el aceite, el comino y la granada. Sirve en hojas de lechuga."
+  },
+  {
+   "id": "intl-tr-brochetas-de-pollo-turcas-tavuk-sis",
+   "origen": "Turquía",
+   "nombre": "Brochetas de pollo turcas (tavuk şiş)",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Pechuga de pollo: 400 g", "Yogur natural: 125 g", "Pasta de tomate: 1 cda", "Ajo: 2 dientes", "Chile en polvo", "Orégano", "Pimiento morrón: 2 pza", "Jitomate: 2 pza", "Pan de pita: 2 pza", "Aceite de oliva", "Sal"],
+   "pasos": "Marina el pollo en dados con yogur, jitomate concentrado, ajo, aceite y especias 30 min. Ensártalo y ásalo con los pimientos y los jitomates. Sirve con pan de pita."
+  },
+  {
+   "id": "intl-tr-garbanzos-con-carne-a-la-turca-etli-nohut",
+   "origen": "Turquía",
+   "nombre": "Garbanzos con carne a la turca (etli nohut)",
+   "tipo": "cena",
+   "minutos": 60,
+   "ingredientes": ["Garbanzos: 400 g", "Chambarete de res: 250 g", "Cebolla blanca: 1 pza", "Pasta de tomate: 1 cda", "Mantequilla: 20 g", "Chile en polvo", "Arroz: 150 g", "Sal"],
+   "pasos": "Dora la carne en mantequilla, añade la cebolla y el jitomate concentrado y cubre con agua. Cuece 40 min, añade los garbanzos y cuece 15 min más. Sirve con arroz."
+  },
+  {
+   "id": "intl-id-arroz-frito-indonesio-nasi-goreng",
+   "origen": "Indonesia",
+   "nombre": "Arroz frito indonesio (nasi goreng)",
+   "tipo": "ambas",
+   "minutos": 25,
+   "ingredientes": ["Arroz: 160 g", "Huevo: 2 pza", "Pechuga de pollo: 150 g", "Cebolla blanca: 1 pza", "Ajo: 2 dientes", "Chile de árbol: 1 pza", "Salsa de soya dulce (kecap manis): 3 cda", "Pepino: 1 pza", "Aceite vegetal", "Sal"],
+   "pasos": "Usa arroz cocido y frío. Saltea la cebolla, el ajo y el chile picados, añade el pollo en dados, luego el arroz y la soya dulce a fuego fuerte. Sirve con un huevo frito y pepino."
+  },
+  {
+   "id": "intl-id-brochetas-de-pollo-con-salsa-de-cacahuate-sate-ayam",
+   "origen": "Indonesia",
+   "nombre": "Brochetas de pollo con salsa de cacahuate (sate ayam)",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Pechuga de pollo: 400 g", "Salsa de soya dulce (kecap manis): 4 cda", "Ajo: 2 dientes", "Crema de cacahuate: 4 cda", "Chile de árbol: 1 pza", "Limones: 1 pza", "Azúcar morena: 1 cda", "Arroz: 150 g", "Sal"],
+   "pasos": "Marina el pollo en dados con soya dulce y ajo y ensártalo. Haz la salsa con mantequilla de cacahuate, chile, azúcar, lima y agua caliente. Asa las brochetas y sírvelas con la salsa y arroz."
+  },
+  {
+   "id": "intl-id-rendang-de-res",
+   "origen": "Indonesia",
+   "nombre": "Rendang de res",
+   "tipo": "cena",
+   "minutos": 180,
+   "ingredientes": ["Chambarete de res: 500 g", "Leche de coco: 800 ml", "Cebolla blanca: 2 pza", "Ajo: 4 dientes", "Chile de árbol: 3 pza", "Jengibre", "Cúrcuma", "Té limón: 2 tallos", "Hojas de lima kaffir: 4 pza", "Coco rallado: 40 g", "Sal"],
+   "pasos": "Tritura cebolla, ajo, chile, jengibre y cúrcuma. Cuece la pasta con la leche de coco, la té limón y las hojas, añade la carne y guisa a fuego mínimo 2,5–3 h removiendo hasta que quede seca y oscura. Añade el coco tostado al final."
+  },
+  {
+   "id": "intl-id-gado-gado",
+   "origen": "Indonesia",
+   "nombre": "Gado-gado",
+   "tipo": "comida",
+   "minutos": 30,
+   "ingredientes": ["Papa: 2 pza", "Ejotes: 150 g", "Col: 150 g", "Germen de soya: 100 g", "Tofu: 200 g", "Huevo: 2 pza", "Pepino: 1 pza", "Crema de cacahuate: 4 cda", "Salsa de soya dulce (kecap manis): 1 cda", "Limones: 1 pza", "Chile de árbol: 1 pza", "Ajo: 1 diente"],
+   "pasos": "Cuece las verduras y los huevos y dora el tofu. Haz una salsa con mantequilla de cacahuate, ajo, chile, lima, soya dulce y agua caliente. Monta todo en el plato y riega con la salsa."
+  },
+  {
+   "id": "intl-id-soto-ayam-sopa-indonesia-de-pollo",
+   "origen": "Indonesia",
+   "nombre": "Soto ayam (sopa indonesia de pollo)",
+   "tipo": "comida",
+   "minutos": 50,
+   "ingredientes": ["Pechuga de pollo: 300 g", "Fideos de arroz: 80 g", "Germen de soya: 100 g", "Huevo: 2 pza", "Cebolla blanca: 1 pza", "Ajo: 3 dientes", "Cúrcuma", "Jengibre", "Té limón: 1 tallo", "Limones: 1 pza", "Apio: 1 pza", "Sal"],
+   "pasos": "Cuece el pollo en 1,5 l de agua con té limón y desmenúzalo. Sofríe la cebolla, el ajo, el jengibre y la cúrcuma triturados y añádelos al caldo. Sirve con fideos, brotes, pollo, huevo duro y lima."
+  },
+  {
+   "id": "intl-id-fideos-fritos-indonesios-mie-goreng",
+   "origen": "Indonesia",
+   "nombre": "Fideos fritos indonesios (mie goreng)",
+   "tipo": "ambas",
+   "minutos": 20,
+   "ingredientes": ["Fideos de huevo: 200 g", "Pechuga de pollo: 150 g", "Col: 150 g", "Zanahoria: 1 pza", "Huevo: 1 pza", "Ajo: 3 dientes", "Cebolla blanca: 1 pza", "Salsa de soya dulce (kecap manis): 3 cda", "Salsa de soya: 1 cda", "Aceite vegetal"],
+   "pasos": "Cuece los fideos. Saltea ajo y cebolla, añade el pollo y el huevo, luego las verduras. Incorpora los fideos y las salsas y saltea todo."
+  },
+  {
+   "id": "intl-id-pollo-al-curry-de-coco-opor-ayam",
+   "origen": "Indonesia",
+   "nombre": "Pollo al curry de coco (opor ayam)",
+   "tipo": "cena",
+   "minutos": 50,
+   "ingredientes": ["Pierna y muslo de pollo: 600 g", "Leche de coco: 400 ml", "Cebolla blanca: 1 pza", "Ajo: 3 dientes", "Semilla de cilantro: 1 cucharadita", "Jengibre", "Té limón: 1 tallo", "Laurel", "Arroz: 150 g", "Sal"],
+   "pasos": "Tritura cebolla, ajo, cilantro y jengibre y sofríelo con la té limón y el laurel. Añade el pollo, la leche de coco y un poco de agua y cuece 35 min a fuego suave. Sirve con arroz."
+  },
+  {
+   "id": "intl-id-pollo-asado-con-soya-dulce-ayam-bakar-kecap",
+   "origen": "Indonesia",
+   "nombre": "Pollo asado con soya dulce (ayam bakar kecap)",
+   "tipo": "cena",
+   "minutos": 45,
+   "ingredientes": ["Pierna y muslo de pollo: 600 g", "Salsa de soya dulce (kecap manis): 5 cda", "Ajo: 3 dientes", "Cebolla blanca: 1 pza", "Jengibre", "Limones: 1 pza", "Mantequilla: 15 g", "Arroz: 150 g", "Sal"],
+   "pasos": "Cuece el pollo con la cebolla, el ajo y el jengibre triturados, la soya dulce y un vaso de agua hasta que reduzca. Ásalo en la plancha o al horno pintándolo con mantequilla y la salsa. Sirve con arroz y lima."
+  },
+  {
+   "id": "intl-it-espagueti-aglio-olio-e-peperoncino",
+   "origen": "Italia",
+   "nombre": "Espagueti aglio, olio e peperoncino",
+   "tipo": "ambas",
+   "minutos": 15,
+   "ingredientes": ["Espagueti: 200 g", "Ajo: 4 dientes", "Chile de árbol: 1 pza", "Perejil", "Aceite de oliva: 4 cda", "Queso cotija", "Sal"],
+   "pasos": "Cuece la pasta. Dora el ajo laminado y el chile en el aceite a fuego suave. Mezcla con la pasta, un chorrito del agua de cocción y perejil. Sirve con parmesano."
+  },
+  {
+   "id": "intl-it-penne-all-arrabbiata",
+   "origen": "Italia",
+   "nombre": "Penne all'arrabbiata",
+   "tipo": "ambas",
+   "minutos": 25,
+   "ingredientes": ["Codito: 200 g", "Puré de tomate: 400 g", "Ajo: 2 dientes", "Chile de árbol: 1 pza", "Perejil", "Aceite de oliva", "Queso cotija", "Sal"],
+   "pasos": "Sofríe el ajo y el chile en aceite, añade el jitomate y cuece 15 min. Mezcla con la pasta cocida y sirve con perejil y parmesano."
+  },
+  {
+   "id": "intl-it-lasana-bolonesa",
+   "origen": "Italia",
+   "nombre": "Lasaña boloñesa",
+   "tipo": "cena",
+   "minutos": 80,
+   "ingredientes": ["Pasta para lasaña: 8 pza", "Carne molida de res: 300 g", "Puré de tomate: 400 g", "Cebolla blanca: 1 pza", "Zanahoria: 1 pza", "Leche: 500 ml", "Mantequilla: 40 g", "Harina de trigo: 40 g", "Queso manchego: 80 g", "Nuez moscada", "Aceite de oliva", "Sal"],
+   "pasos": "Haz la boloñesa con la cebolla, la zanahoria, la carne y el jitomate (30 min). Prepara una bechamel con mantequilla, harina, leche y nuez moscada. Alterna placas, boloñesa y bechamel, cubre con queso y hornea 30 min a 190 °C."
+  },
+  {
+   "id": "intl-it-risotto-de-champinones",
+   "origen": "Italia",
+   "nombre": "Risotto de champiñones",
+   "tipo": "cena",
+   "minutos": 35,
+   "ingredientes": ["Arroz: 160 g", "Champiñones: 250 g", "Cebolla blanca: 1 pza", "Caldo de verduras: 800 ml", "Mantequilla: 30 g", "Queso cotija: 50 g", "Aceite de oliva", "Sal"],
+   "pasos": "Sofríe la cebolla y los champiñones. Nacara el arroz y ve añadiendo el caldo caliente poco a poco, removiendo, unos 18 min. Fuera del fuego, añade la mantequilla y el parmesano."
+  },
+  {
+   "id": "intl-it-pizza-margarita-casera",
+   "origen": "Italia",
+   "nombre": "Pizza margarita casera",
+   "tipo": "ambas",
+   "minutos": 40,
+   "ingredientes": ["Masa de pizza: 1 pza", "Puré de tomate: 150 g", "Queso mozzarella: 200 g", "Albahaca fresca", "Orégano", "Aceite de oliva", "Sal"],
+   "pasos": "Estira la masa, extiende el jitomate con sal y orégano y reparte la mozzarella. Hornea 12–15 min a 240 °C. Termina con albahaca y un hilo de aceite."
+  },
+  {
+   "id": "intl-it-pollo-a-la-cacciatora",
+   "origen": "Italia",
+   "nombre": "Pollo a la cacciatora",
+   "tipo": "cena",
+   "minutos": 50,
+   "ingredientes": ["Pierna y muslo de pollo: 600 g", "Puré de tomate: 400 g", "Cebolla blanca: 1 pza", "Pimiento morrón: 1 pza", "Champiñones: 150 g", "Ajo: 2 dientes", "Romero", "Aceite de oliva", "Sal"],
+   "pasos": "Dora el pollo. Sofríe la cebolla, el pimiento, el ajo y los champiñones, añade el jitomate y el romero, devuelve el pollo y cuece tapado 35 min."
+  },
+  {
+   "id": "intl-it-pasta-al-pesto-genoves",
+   "origen": "Italia",
+   "nombre": "Pasta al pesto genovés",
+   "tipo": "ambas",
+   "minutos": 20,
+   "ingredientes": ["Espagueti: 200 g", "Albahaca fresca: 1 manojo", "Piñones: 30 g", "Queso cotija: 40 g", "Ajo: 1 diente", "Aceite de oliva: 6 cda", "Sal"],
+   "pasos": "Tritura la albahaca, los piñones, el ajo, el parmesano y el aceite. Mezcla con la pasta recién cocida y un poco de su agua."
+  },
+  {
+   "id": "intl-it-noquis-con-salsa-de-jitomate-y-albahaca",
+   "origen": "Italia",
+   "nombre": "Ñoquis con salsa de jitomate y albahaca",
+   "tipo": "ambas",
+   "minutos": 30,
+   "ingredientes": ["Ñoquis: 500 g", "Puré de tomate: 400 g", "Ajo: 2 dientes", "Albahaca fresca", "Queso mozzarella: 125 g", "Aceite de oliva", "Sal"],
+   "pasos": "Haz una salsa con ajo, aceite y jitomate (15 min). Cuece los ñoquis hasta que floten, mézclalos con la salsa y la mozzarella troceada y gratina 5 min."
+  },
+  {
+   "id": "intl-it-pasta-e-fagioli",
+   "origen": "Italia",
+   "nombre": "Pasta e fagioli",
+   "tipo": "comida",
+   "minutos": 35,
+   "ingredientes": ["Codito: 120 g", "Frijol blanco: 400 g", "Puré de tomate: 200 g", "Cebolla blanca: 1 pza", "Zanahoria: 1 pza", "Apio: 1 pza", "Caldo de verduras: 800 ml", "Romero", "Aceite de oliva", "Sal"],
+   "pasos": "Sofríe la cebolla, la zanahoria y el apio, añade el jitomate, el caldo y las frijoles y cuece 10 min. Agrega la pasta y cuece hasta que esté tierna. Debe quedar espeso."
+  },
+  {
+   "id": "intl-fr-ratatouille",
+   "origen": "Francia",
+   "nombre": "Ratatouille",
+   "tipo": "ambas",
+   "minutos": 60,
+   "ingredientes": ["Berenjena: 1 pza", "Calabacita: 1 pza", "Pimiento morrón: 1 pza", "Cebolla blanca: 1 pza", "Jitomate: 3 pza", "Ajo: 2 dientes", "Tomillo", "Aceite de oliva", "Sal"],
+   "pasos": "Corta las verduras en dados. Pocha la cebolla y el pimiento, añade la berenjena y el calabacita, luego el jitomate, el ajo y el tomillo. Cuece a fuego suave 40 min."
+  },
+  {
+   "id": "intl-fr-quiche-de-espinacas-y-queso",
+   "origen": "Francia",
+   "nombre": "Quiche de espinacas y queso",
+   "tipo": "ambas",
+   "minutos": 60,
+   "ingredientes": ["Harina de trigo: 1 pza", "Espinaca: 200 g", "Huevo: 3 pza", "Crema: 200 ml", "Queso manchego: 80 g", "Nuez moscada", "Sal"],
+   "pasos": "Forra un molde con la masa. Saltea las espinacas y repártelas. Bate los huevos con la crema, el queso, sal y nuez moscada, vierte encima y hornea 35 min a 180 °C."
+  },
+  {
+   "id": "intl-fr-fricase-de-pollo-con-champinones",
+   "origen": "Francia",
+   "nombre": "Fricasé de pollo con champiñones",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Pechuga de pollo: 400 g", "Champiñones: 250 g", "Cebolla blanca: 1 pza", "Crema: 200 ml", "Mantequilla: 20 g", "Harina de trigo: 1 cda", "Consomé de pollo en polvo: 200 ml", "Arroz: 150 g", "Perejil", "Sal"],
+   "pasos": "Dora el pollo en dados con mantequilla. Añade cebolla y champiñones, espolvorea la harina, moja con el caldo y la crema y cuece 15 min. Sirve con arroz y perejil."
+  },
+  {
+   "id": "intl-fr-sopa-de-cebolla-gratinada",
+   "origen": "Francia",
+   "nombre": "Sopa de cebolla gratinada",
+   "tipo": "comida",
+   "minutos": 60,
+   "ingredientes": ["Cebolla blanca: 4 pza", "Mantequilla: 40 g", "Harina de trigo: 1 cda", "Consomé de pollo en polvo: 1 l", "Bolillo: 4 rebanadas", "Queso manchego: 80 g", "Tomillo", "Sal"],
+   "pasos": "Pocha la cebolla en mantequilla a fuego lento 30 min hasta que esté dorada. Añade la harina y el caldo y cuece 15 min. Sirve en cuencos con pan tostado y queso, y gratina."
+  },
+  {
+   "id": "intl-fr-graten-dauphinois",
+   "origen": "Francia",
+   "nombre": "Gratén dauphinois",
+   "tipo": "cena",
+   "minutos": 70,
+   "ingredientes": ["Papa: 800 g", "Crema: 300 ml", "Leche: 200 ml", "Ajo: 1 diente", "Mantequilla: 20 g", "Nuez moscada", "Sal"],
+   "pasos": "Corta las papas en láminas finas. Frota una fuente con ajo y mantequilla, coloca las papas en capas, cubre con la crema y la leche sazonadas y hornea 60 min a 170 °C."
+  },
+  {
+   "id": "intl-fr-ensalada-nicoise",
+   "origen": "Francia",
+   "nombre": "Ensalada niçoise",
+   "tipo": "comida",
+   "minutos": 20,
+   "ingredientes": ["Atún en lata: 2 pza", "Huevo: 2 pza", "Papa: 2 pza", "Ejotes: 150 g", "Jitomate: 2 pza", "Aceitunas negras", "Lechuga", "Vinagre de manzana", "Aceite de oliva", "Sal"],
+   "pasos": "Cuece los huevos, las papas y los ejotes. Monta la lechuga con todo troceado, el atún y las aceitunas, y aliña con aceite y vinagre."
+  },
+  {
+   "id": "intl-gr-souvlaki-de-pollo-con-tzatziki",
+   "origen": "Grecia",
+   "nombre": "Souvlaki de pollo con tzatziki",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Pechuga de pollo: 400 g", "Yogur natural: 250 g", "Pepino: 1 pza", "Ajo: 2 dientes", "Limones: 1 pza", "Orégano", "Pan de pita: 2 pza", "Jitomate: 1 pza", "Cebolla morada: 1 pza", "Aceite de oliva", "Sal"],
+   "pasos": "Marina el pollo en dados con aceite, limón, ajo y orégano. Ensártalo y hazlo a la plancha. Mezcla el yogur con pepino rallado y ajo. Sirve en pita con jitomate y cebolla."
+  },
+  {
+   "id": "intl-gr-ensalada-griega",
+   "origen": "Grecia",
+   "nombre": "Ensalada griega",
+   "tipo": "comida",
+   "minutos": 15,
+   "ingredientes": ["Jitomate: 3 pza", "Pepino: 1 pza", "Pimiento morrón: 1 pza", "Cebolla morada: 1 pza", "Queso fresco: 150 g", "Aceitunas negras", "Orégano", "Aceite de oliva", "Sal"],
+   "pasos": "Trocea las verduras, pon encima el feta en bloque y las aceitunas. Aliña con aceite, orégano y sal."
+  },
+  {
+   "id": "intl-gr-spanakopita",
+   "origen": "Grecia",
+   "nombre": "Spanakopita",
+   "tipo": "ambas",
+   "minutos": 60,
+   "ingredientes": ["Pasta filo: 8 láminas", "Espinaca: 400 g", "Queso fresco: 200 g", "Huevo: 2 pza", "Cebollín: 2 pza", "Eneldo", "Aceite de oliva"],
+   "pasos": "Saltea las espinacas y el cebollín y mézclalas con el feta, los huevos y el eneldo. Monta capas de filo pintadas con aceite, rellena, cubre con más filo y hornea 40 min a 180 °C."
+  },
+  {
+   "id": "intl-gr-judiones-al-horno-a-la-griega",
+   "origen": "Grecia",
+   "nombre": "Judiones al horno a la griega",
+   "tipo": "ambas",
+   "minutos": 60,
+   "ingredientes": ["Frijol blanco: 500 g", "Puré de tomate: 400 g", "Cebolla blanca: 1 pza", "Zanahoria: 1 pza", "Ajo: 2 dientes", "Eneldo", "Queso fresco: 80 g", "Aceite de oliva", "Sal"],
+   "pasos": "Sofríe la cebolla, la zanahoria y el ajo, añade el jitomate y las frijoles. Pasa a una fuente y hornea 40 min a 180 °C. Sirve con feta y eneldo."
+  },
+  {
+   "id": "intl-gr-musaka-griega",
+   "origen": "Grecia",
+   "nombre": "Musaka griega",
+   "tipo": "cena",
+   "minutos": 90,
+   "ingredientes": ["Berenjena: 2 pza", "Papa: 2 pza", "Carne molida de res: 300 g", "Puré de tomate: 300 g", "Cebolla blanca: 1 pza", "Canela", "Leche: 400 ml", "Mantequilla: 30 g", "Harina de trigo: 30 g", "Queso manchego: 60 g", "Aceite de oliva", "Sal"],
+   "pasos": "Asa las berenjenas y las papas en rodajas. Haz la carne con cebolla, jitomate y canela. Monta capas, cubre con bechamel y queso y hornea 40 min a 180 °C."
+  },
+  {
+   "id": "intl-ma-tajin-de-pollo-con-limon-y-aceitunas",
+   "origen": "Marruecos",
+   "nombre": "Tajín de pollo con limón y aceitunas",
+   "tipo": "cena",
+   "minutos": 60,
+   "ingredientes": ["Pierna y muslo de pollo: 600 g", "Cebolla blanca: 2 pza", "Limones: 1 pza", "Aceitunas verdes: 80 g", "Ajo: 2 dientes", "Jengibre", "Cúrcuma", "Comino", "Cilantro", "Aceite de oliva", "Sal"],
+   "pasos": "Dora el pollo. Añade la cebolla, el ajo y las especias, un vaso de agua y cuece tapado 40 min. Incorpora el limón en rodajas y las aceitunas y cuece 10 min más."
+  },
+  {
+   "id": "intl-ma-harira",
+   "origen": "Marruecos",
+   "nombre": "Harira",
+   "tipo": "comida",
+   "minutos": 50,
+   "ingredientes": ["Lentejas rojas: 100 g", "Garbanzos: 200 g", "Puré de tomate: 300 g", "Cebolla blanca: 1 pza", "Apio: 1 pza", "Cilantro", "Perejil", "Jengibre", "Cúrcuma", "Canela", "Harina de trigo: 1 cda", "Limones: 1 pza", "Aceite de oliva", "Sal"],
+   "pasos": "Sofríe la cebolla y el apio con las especias, añade el jitomate, las lentejas y 1,2 l de agua y cuece 25 min. Añade los garbanzos y espesa con la harina disuelta. Sirve con hierbas y limón."
+  },
+  {
+   "id": "intl-ma-cuscus-de-verduras",
+   "origen": "Marruecos",
+   "nombre": "Cuscús de verduras",
+   "tipo": "ambas",
+   "minutos": 40,
+   "ingredientes": ["Cuscús: 200 g", "Calabacita: 1 pza", "Zanahoria: 2 pza", "Garbanzos: 200 g", "Cebolla blanca: 1 pza", "Calabaza: 200 g", "Ras el hanout", "Caldo de verduras: 600 ml", "Pasas", "Aceite de oliva", "Sal"],
+   "pasos": "Cuece las verduras en el caldo con las especias 20 min y añade los garbanzos. Hidrata el cuscús con parte del caldo caliente. Sirve el cuscús con las verduras, el caldo y unas pasas."
+  },
+  {
+   "id": "intl-ma-tajin-de-kefta-con-huevos",
+   "origen": "Marruecos",
+   "nombre": "Tajín de kefta con huevos",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Carne molida de res: 400 g", "Puré de tomate: 400 g", "Cebolla blanca: 1 pza", "Huevo: 3 pza", "Comino", "Chile en polvo", "Perejil", "Cilantro", "Aceite de oliva", "Sal"],
+   "pasos": "Forma albóndigas pequeñas con la carne, cebolla rallada, comino y perejil. Cuécelas en la salsa de jitomate especiada 20 min. Casca los huevos encima y tapa hasta que cuajen."
+  },
+  {
+   "id": "intl-ma-zaalouk-de-berenjena",
+   "origen": "Marruecos",
+   "nombre": "Zaalouk de berenjena",
+   "tipo": "comida",
+   "minutos": 40,
+   "ingredientes": ["Berenjena: 2 pza", "Jitomate: 3 pza", "Ajo: 3 dientes", "Comino", "Chile en polvo", "Cilantro", "Limones: ½ pza", "Aceite de oliva", "Bolillo", "Sal"],
+   "pasos": "Asa las berenjenas y pícalas. Cocina el jitomate con ajo y especias, añade la berenjena y cuece 15 min aplastando. Termina con limón y cilantro y sirve con pan."
+  },
+  {
+   "id": "intl-tn-shakshuka",
+   "origen": "Túnez",
+   "nombre": "Shakshuka",
+   "tipo": "ambas",
+   "minutos": 30,
+   "ingredientes": ["Huevo: 4 pza", "Puré de tomate: 400 g", "Pimiento morrón: 1 pza", "Cebolla blanca: 1 pza", "Ajo: 2 dientes", "Comino", "Chile en polvo", "Perejil", "Bolillo", "Aceite de oliva", "Sal"],
+   "pasos": "Pocha la cebolla y el pimiento con ajo y especias, añade el jitomate y cuece 10 min. Haz huecos, casca los huevos y tapa hasta que cuajen. Sirve con pan."
+  },
+  {
+   "id": "intl-lb-falafel-con-salsa-de-yogur",
+   "origen": "Líbano",
+   "nombre": "Faláfel con salsa de yogur",
+   "tipo": "ambas",
+   "minutos": 40,
+   "ingredientes": ["Garbanzos: 200 g", "Cebolla blanca: 1 pza", "Ajo: 2 dientes", "Perejil", "Cilantro", "Comino", "Harina de trigo: 2 cda", "Yogur natural: 200 g", "Pan de pita: 2 pza", "Aceite vegetal", "Sal"],
+   "pasos": "Remoja los garbanzos 12 h. Tritúralos en crudo con cebolla, ajo, hierbas y comino, añade la harina, forma bolitas y fríelas. Sirve en pita con salsa de yogur."
+  },
+  {
+   "id": "intl-lb-tabule",
+   "origen": "Líbano",
+   "nombre": "Tabulé",
+   "tipo": "comida",
+   "minutos": 25,
+   "ingredientes": ["Bulgur: 100 g", "Perejil: 2 manojos", "Hierbabuena", "Jitomate: 2 pza", "Cebollín: 2 pza", "Limones: 2 pza", "Aceite de oliva", "Sal"],
+   "pasos": "Hidrata el bulgur. Pica muy fino el perejil, la hierbabuena, el jitomate y el cebollín. Mezcla todo con mucho limón, aceite y sal."
+  },
+  {
+   "id": "intl-lb-shawarma-de-pollo-casero",
+   "origen": "Líbano",
+   "nombre": "Shawarma de pollo casero",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Pierna y muslo de pollo: 500 g", "Yogur natural: 100 g", "Ajo: 3 dientes", "Limones: 1 pza", "Comino", "Chile en polvo", "Cúrcuma", "Pan de pita: 2 pza", "Lechuga", "Jitomate: 1 pza", "Sal"],
+   "pasos": "Marina el pollo con yogur, ajo, limón y especias. Ásalo al horno fuerte 25 min y córtalo en tiras. Sirve en pita con lechuga, jitomate y salsa de yogur."
+  },
+  {
+   "id": "intl-lb-mujadara",
+   "origen": "Líbano",
+   "nombre": "Mujadara",
+   "tipo": "ambas",
+   "minutos": 50,
+   "ingredientes": ["Lentejas: 150 g", "Arroz: 100 g", "Cebolla blanca: 3 pza", "Comino", "Yogur natural", "Aceite de oliva", "Sal"],
+   "pasos": "Cuece las lentejas 15 min, añade el arroz, el comino y agua y cuece hasta que el arroz esté hecho. Corona con mucha cebolla frita crujiente y sirve con yogur."
+  },
+  {
+   "id": "intl-in-curry-de-pollo",
+   "origen": "India",
+   "nombre": "Curry de pollo",
+   "tipo": "cena",
+   "minutos": 45,
+   "ingredientes": ["Pierna y muslo de pollo: 500 g", "Cebolla blanca: 2 pza", "Puré de tomate: 200 g", "Ajo: 3 dientes", "Jengibre", "Curry en polvo: 2 cda", "Yogur natural: 125 g", "Arroz basmati: 150 g", "Cilantro", "Aceite vegetal", "Sal"],
+   "pasos": "Pocha la cebolla con ajo y jengibre, añade el curry, el pollo y el jitomate. Cuece 25 min y termina con el yogur. Sirve con arroz basmati y cilantro."
+  },
+  {
+   "id": "intl-in-chana-masala",
+   "origen": "India",
+   "nombre": "Chana masala",
+   "tipo": "ambas",
+   "minutos": 35,
+   "ingredientes": ["Garbanzos: 400 g", "Cebolla blanca: 1 pza", "Puré de tomate: 300 g", "Ajo: 2 dientes", "Jengibre", "Garam masala: 1 cda", "Comino", "Cúrcuma", "Cilantro", "Arroz basmati: 150 g", "Aceite vegetal", "Sal"],
+   "pasos": "Sofríe la cebolla, el ajo y el jengibre con las especias, añade el jitomate y los garbanzos y cuece 20 min. Sirve con arroz y cilantro."
+  },
+  {
+   "id": "intl-in-dal-tadka",
+   "origen": "India",
+   "nombre": "Dal tadka",
+   "tipo": "ambas",
+   "minutos": 40,
+   "ingredientes": ["Lentejas rojas: 200 g", "Cebolla blanca: 1 pza", "Jitomate: 2 pza", "Ajo: 3 dientes", "Jengibre", "Cúrcuma", "Comino", "Chile de árbol: 1 pza", "Mantequilla: 20 g", "Arroz basmati: 150 g", "Sal"],
+   "pasos": "Cuece las lentejas con cúrcuma hasta deshacerse. Fríe en mantequilla el comino, ajo, chile, cebolla y jitomate y vuélcalo sobre el dal. Sirve con arroz."
+  },
+  {
+   "id": "intl-in-pollo-a-la-mantequilla-butter-chicken",
+   "origen": "India",
+   "nombre": "Pollo a la mantequilla (butter chicken)",
+   "tipo": "cena",
+   "minutos": 50,
+   "ingredientes": ["Pechuga de pollo: 500 g", "Yogur natural: 125 g", "Puré de tomate: 300 g", "Crema: 150 ml", "Mantequilla: 40 g", "Ajo: 3 dientes", "Jengibre", "Garam masala: 1 cda", "Chile en polvo", "Arroz basmati: 150 g", "Sal"],
+   "pasos": "Marina el pollo con yogur y especias y dóralo. Haz la salsa con mantequilla, ajo, jengibre y jitomate, añade la crema y el pollo y cuece 15 min. Sirve con arroz."
+  },
+  {
+   "id": "intl-in-biryani-de-verduras",
+   "origen": "India",
+   "nombre": "Biryani de verduras",
+   "tipo": "ambas",
+   "minutos": 50,
+   "ingredientes": ["Arroz basmati: 200 g", "Zanahoria: 1 pza", "Chícharos: 100 g", "Coliflor: 200 g", "Cebolla blanca: 2 pza", "Yogur natural: 125 g", "Garam masala: 1 cda", "Cúrcuma", "Jengibre", "Ajo: 2 dientes", "Cilantro", "Aceite vegetal", "Sal"],
+   "pasos": "Fríe la cebolla hasta dorar. Saltea las verduras con ajo, jengibre y especias y añade el yogur. Cubre con el arroz medio cocido y la cebolla, tapa y cuece a fuego mínimo 20 min."
+  },
+  {
+   "id": "intl-in-aloo-gobi",
+   "origen": "India",
+   "nombre": "Aloo gobi",
+   "tipo": "ambas",
+   "minutos": 35,
+   "ingredientes": ["Papa: 3 pza", "Coliflor: 1 pza", "Cebolla blanca: 1 pza", "Jitomate: 2 pza", "Jengibre", "Cúrcuma", "Comino", "Garam masala", "Cilantro", "Aceite vegetal", "Sal"],
+   "pasos": "Sofríe la cebolla con comino y jengibre, añade las especias y el jitomate, después las papas y la coliflor con un poco de agua. Tapa y cuece 20 min."
+  },
+  {
+   "id": "intl-in-curry-de-espinacas-y-papa-palak-aloo",
+   "origen": "India",
+   "nombre": "Curry de espinacas y papa (palak aloo)",
+   "tipo": "ambas",
+   "minutos": 35,
+   "ingredientes": ["Espinaca: 400 g", "Papa: 3 pza", "Cebolla blanca: 1 pza", "Ajo: 2 dientes", "Jengibre", "Comino", "Garam masala", "Jitomate: 1 pza", "Aceite vegetal", "Sal"],
+   "pasos": "Cuece las papas en dados. Sofríe cebolla, ajo, jengibre y especias, añade el jitomate y las espinacas y tritura en parte. Incorpora las papas y cuece 5 min."
+  },
+  {
+   "id": "intl-in-pollo-tikka-al-horno",
+   "origen": "India",
+   "nombre": "Pollo tikka al horno",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Pechuga de pollo: 500 g", "Yogur natural: 150 g", "Limones: 1 pza", "Ajo: 2 dientes", "Jengibre", "Garam masala: 1 cda", "Chile en polvo", "Cebolla morada: 1 pza", "Pimiento morrón: 1 pza", "Sal"],
+   "pasos": "Marina el pollo en dados con yogur, limón y especias al menos 30 min. Ensártalo con cebolla y pimiento y hornéalo a 230 °C unos 20 min."
+  },
+  {
+   "id": "intl-cn-pollo-kung-pao",
+   "origen": "China",
+   "nombre": "Pollo kung pao",
+   "tipo": "cena",
+   "minutos": 25,
+   "ingredientes": ["Pechuga de pollo: 400 g", "Cacahuates: 50 g", "Chile de árbol: 3 pza", "Ajo: 2 dientes", "Jengibre", "Cebollín: 2 pza", "Salsa de soya: 3 cda", "Vinagre de arroz: 1 cda", "Azúcar: 1 cda", "Maicena: 1 cda", "Arroz: 150 g", "Aceite vegetal"],
+   "pasos": "Saltea el pollo en dados a fuego fuerte. Añade ajo, jengibre, chile y cebollín, luego la salsa de soya, el vinagre, el azúcar y la maicena disuelta. Termina con los cacahuates y sirve con arroz."
+  },
+  {
+   "id": "intl-cn-mapo-tofu",
+   "origen": "China",
+   "nombre": "Mapo tofu",
+   "tipo": "cena",
+   "minutos": 25,
+   "ingredientes": ["Tofu: 400 g", "Carne molida de res: 150 g", "Ajo: 2 dientes", "Jengibre", "Cebollín: 2 pza", "Salsa de soya: 2 cda", "Chile en polvo", "Maicena: 1 cda", "Arroz: 150 g", "Aceite vegetal"],
+   "pasos": "Dora la carne con ajo, jengibre y chile. Añade la soya, un vaso de agua y el tofu en dados y cuece 5 min. Espesa con maicena y sirve con cebollín y arroz."
+  },
+  {
+   "id": "intl-cn-arroz-frito-yangzhou",
+   "origen": "China",
+   "nombre": "Arroz frito Yangzhou",
+   "tipo": "ambas",
+   "minutos": 20,
+   "ingredientes": ["Arroz: 160 g", "Huevo: 2 pza", "Camarón: 150 g", "Chícharos: 80 g", "Zanahoria: 1 pza", "Cebollín: 2 pza", "Salsa de soya: 2 cda", "Aceite vegetal"],
+   "pasos": "Usa arroz cocido y frío. Haz una tortilla y trocéala. Saltea las camarones y las verduras, añade el arroz y la soya a fuego fuerte y mezcla con el huevo y el cebollín."
+  },
+  {
+   "id": "intl-cn-sopa-agripicante",
+   "origen": "China",
+   "nombre": "Sopa agripicante",
+   "tipo": "comida",
+   "minutos": 25,
+   "ingredientes": ["Tofu: 150 g", "Champiñones: 100 g", "Huevo: 1 pza", "Consomé de pollo en polvo: 800 ml", "Salsa de soya: 2 cda", "Vinagre de arroz: 2 cda", "Pimienta negra", "Maicena: 2 cda", "Cebollín: 1 pza"],
+   "pasos": "Calienta el caldo con los champiñones y el tofu en tiras. Añade soya, vinagre y pimienta, espesa con maicena y vierte el huevo batido en hilo removiendo. Sirve con cebollín."
+  },
+  {
+   "id": "intl-cn-pescado-al-vapor-con-jengibre-y-cebollin",
+   "origen": "China",
+   "nombre": "Pescado al vapor con jengibre y cebollín",
+   "tipo": "cena",
+   "minutos": 25,
+   "ingredientes": ["Filete de pescado blanco: 400 g", "Jengibre", "Cebollín: 3 pza", "Salsa de soya: 3 cda", "Aceite vegetal: 2 cda", "Arroz: 150 g"],
+   "pasos": "Cuece el pescado al vapor 10 min con jengibre en tiras. Cúbrelo con cebollín, riégalo con soya y vierte aceite muy caliente por encima. Sirve con arroz."
+  },
+  {
+   "id": "intl-cn-chow-mein-de-pollo",
+   "origen": "China",
+   "nombre": "Chow mein de pollo",
+   "tipo": "ambas",
+   "minutos": 25,
+   "ingredientes": ["Fideos chinos: 200 g", "Pechuga de pollo: 250 g", "Col: 200 g", "Zanahoria: 1 pza", "Germen de soya: 100 g", "Ajo: 2 dientes", "Salsa de soya: 3 cda", "Salsa de ostras: 1 cda", "Aceite vegetal"],
+   "pasos": "Cuece los fideos. Saltea el pollo, luego las verduras con ajo. Añade los fideos y las salsas y saltea todo a fuego fuerte."
+  },
+  {
+   "id": "intl-cn-huevos-salteados-con-jitomate",
+   "origen": "China",
+   "nombre": "Huevos salteados con jitomate",
+   "tipo": "ambas",
+   "minutos": 15,
+   "ingredientes": ["Huevo: 4 pza", "Jitomate: 3 pza", "Cebollín: 1 pza", "Azúcar: 1 cucharadita", "Arroz: 150 g", "Aceite vegetal", "Sal"],
+   "pasos": "Cuaja los huevos batidos sin que se sequen y resérvalos. Saltea el jitomate con azúcar y sal hasta que suelte jugo, vuelve a añadir el huevo y el cebollín. Sirve con arroz."
+  },
+  {
+   "id": "intl-jp-oyakodon",
+   "origen": "Japón",
+   "nombre": "Oyakodon",
+   "tipo": "cena",
+   "minutos": 25,
+   "ingredientes": ["Pierna y muslo de pollo: 300 g", "Cebolla blanca: 1 pza", "Huevo: 3 pza", "Salsa de soya: 3 cda", "Azúcar: 1 cda", "Consomé de pollo en polvo: 150 ml", "Arroz: 160 g", "Cebollín: 1 pza"],
+   "pasos": "Cuece la cebolla y el pollo en el caldo con soya y azúcar 8 min. Vierte los huevos batidos, tapa 1 min y sirve sobre arroz con cebollín."
+  },
+  {
+   "id": "intl-jp-gyudon",
+   "origen": "Japón",
+   "nombre": "Gyudon",
+   "tipo": "cena",
+   "minutos": 25,
+   "ingredientes": ["Bistec de res: 300 g", "Cebolla blanca: 1 pza", "Salsa de soya: 3 cda", "Azúcar: 1 cda", "Jengibre", "Consomé de pollo en polvo: 150 ml", "Arroz: 160 g", "Huevo: 2 pza"],
+   "pasos": "Cuece la cebolla en el caldo con soya, azúcar y jengibre, añade la carne 2 min. Sirve sobre arroz, con un huevo pochado si quieres."
+  },
+  {
+   "id": "intl-jp-yakisoba",
+   "origen": "Japón",
+   "nombre": "Yakisoba",
+   "tipo": "ambas",
+   "minutos": 25,
+   "ingredientes": ["Fideos chinos: 200 g", "Pechuga de pollo: 200 g", "Col: 200 g", "Zanahoria: 1 pza", "Cebolla blanca: 1 pza", "Salsa inglesa: 2 cda", "Salsa de soya: 1 cda", "Cátsup: 1 cda", "Aceite vegetal"],
+   "pasos": "Cuece los fideos. Saltea el pollo y las verduras, añade los fideos y la salsa hecha con Worcestershire, soya y kétchup."
+  },
+  {
+   "id": "intl-jp-curry-japones-con-pollo",
+   "origen": "Japón",
+   "nombre": "Curry japonés con pollo",
+   "tipo": "cena",
+   "minutos": 45,
+   "ingredientes": ["Pierna y muslo de pollo: 400 g", "Papa: 2 pza", "Zanahoria: 1 pza", "Cebolla blanca: 1 pza", "Curry en polvo: 2 cda", "Harina de trigo: 2 cda", "Mantequilla: 30 g", "Salsa de soya: 1 cda", "Miel: 1 cda", "Arroz: 160 g", "Sal"],
+   "pasos": "Dora el pollo y las verduras, cubre con agua y cuece 20 min. Haz un roux con mantequilla, harina y curry, disuélvelo en el guiso con soya y miel hasta espesar. Sirve con arroz."
+  },
+  {
+   "id": "intl-jp-okonomiyaki",
+   "origen": "Japón",
+   "nombre": "Okonomiyaki",
+   "tipo": "comida",
+   "minutos": 30,
+   "ingredientes": ["Col: 300 g", "Harina de trigo: 120 g", "Huevo: 2 pza", "Camarón: 100 g", "Cebollín: 2 pza", "Mayonesa", "Salsa inglesa", "Cátsup", "Aceite vegetal", "Sal"],
+   "pasos": "Mezcla la harina con 150 ml de agua y los huevos, añade la col molida, las camarones y el cebollín. Cuaja dos tortitas gruesas en sartén. Cubre con salsa de Worcestershire y kétchup y mayonesa."
+  },
+  {
+   "id": "intl-jp-onigiri-de-atun",
+   "origen": "Japón",
+   "nombre": "Onigiri de atún",
+   "tipo": "comida",
+   "minutos": 25,
+   "ingredientes": ["Arroz para sushi: 200 g", "Atún en lata: 1 pza", "Mayonesa: 2 cda", "Alga nori: 2 láminas", "Pepino: 1 pza", "Sal"],
+   "pasos": "Cuece el arroz y deja templar. Mezcla el atún con mayonesa. Forma triángulos de arroz con relleno en el centro, envuelve con nori y sirve con pepino."
+  },
+  {
+   "id": "intl-kr-bibimbap",
+   "origen": "Corea",
+   "nombre": "Bibimbap",
+   "tipo": "cena",
+   "minutos": 35,
+   "ingredientes": ["Arroz: 160 g", "Bistec de res: 200 g", "Espinaca: 150 g", "Zanahoria: 1 pza", "Calabacita: 1 pza", "Germen de soya: 100 g", "Huevo: 2 pza", "Salsa de soya: 2 cda", "Aceite de ajonjolí: 1 cda", "Pasta de chile gochujang: 2 cda", "Ajonjolí"],
+   "pasos": "Saltea por separado la carne con soya y cada verdura. Coloca todo sobre arroz caliente con un huevo frito, sésamo y gochujang. Mezcla al comer."
+  },
+  {
+   "id": "intl-kr-bulgogi-de-res",
+   "origen": "Corea",
+   "nombre": "Bulgogi de res",
+   "tipo": "cena",
+   "minutos": 30,
+   "ingredientes": ["Bistec de res: 400 g", "Cebolla blanca: 1 pza", "Ajo: 3 dientes", "Salsa de soya: 4 cda", "Azúcar: 1 cda", "Aceite de ajonjolí: 1 cda", "Pera: ½ pza", "Cebollín: 2 pza", "Arroz: 160 g", "Ajonjolí"],
+   "pasos": "Marina la carne con soya, azúcar, ajo, pera rallada y sésamo 30 min. Saltéala a fuego fuerte con la cebolla. Sirve con arroz, cebollín y sésamo."
+  },
+  {
+   "id": "intl-kr-japchae",
+   "origen": "Corea",
+   "nombre": "Japchae",
+   "tipo": "ambas",
+   "minutos": 30,
+   "ingredientes": ["Fideos de camote: 150 g", "Bistec de res: 150 g", "Espinaca: 100 g", "Zanahoria: 1 pza", "Pimiento morrón: 1 pza", "Cebolla blanca: 1 pza", "Salsa de soya: 3 cda", "Azúcar: 1 cda", "Aceite de ajonjolí: 1 cda", "Ajonjolí"],
+   "pasos": "Cuece los fideos. Saltea por separado la carne y las verduras. Mezcla todo con soya, azúcar y aceite de sésamo y espolvorea sésamo."
+  },
+  {
+   "id": "intl-th-pad-thai-de-camarones",
+   "origen": "Tailandia",
+   "nombre": "Pad thai de camarones",
+   "tipo": "cena",
+   "minutos": 25,
+   "ingredientes": ["Fideos de arroz: 200 g", "Camarón: 200 g", "Huevo: 2 pza", "Germen de soya: 100 g", "Cebollín: 2 pza", "Cacahuates: 40 g", "Salsa de pescado: 2 cda", "Azúcar morena: 1 cda", "Limones: 1 pza", "Ajo: 2 dientes", "Aceite vegetal"],
+   "pasos": "Remoja los fideos. Saltea el ajo y las camarones, aparta y cuaja el huevo. Añade los fideos con salsa de pescado, azúcar y lima, después los brotes y el cebollín. Sirve con cacahuates."
+  },
+  {
+   "id": "intl-th-curry-verde-de-pollo",
+   "origen": "Tailandia",
+   "nombre": "Curry verde de pollo",
+   "tipo": "cena",
+   "minutos": 30,
+   "ingredientes": ["Pechuga de pollo: 400 g", "Leche de coco: 400 ml", "Pasta de curry verde: 2 cda", "Calabacita: 1 pza", "Ejotes: 100 g", "Albahaca fresca", "Salsa de pescado: 1 cda", "Arroz: 150 g"],
+   "pasos": "Fríe la pasta de curry con un poco de coco, añade el pollo y el resto de la leche de coco y las verduras. Cuece 12 min, sazona con salsa de pescado y termina con albahaca. Sirve con arroz."
+  },
+  {
+   "id": "intl-th-pollo-salteado-con-albahaca-pad-kra-pao",
+   "origen": "Tailandia",
+   "nombre": "Pollo salteado con albahaca (pad kra pao)",
+   "tipo": "ambas",
+   "minutos": 20,
+   "ingredientes": ["Carne molida de pollo: 300 g", "Ajo: 4 dientes", "Chile de árbol: 2 pza", "Albahaca fresca", "Salsa de soya: 1 cda", "Salsa de ostras: 1 cda", "Azúcar: 1 cucharadita", "Huevo: 2 pza", "Arroz: 150 g", "Aceite vegetal"],
+   "pasos": "Saltea el ajo y el chile, añade el pollo y las salsas y saltea 5 min. Termina con mucha albahaca. Sirve con arroz y un huevo frito."
+  },
+  {
+   "id": "intl-th-tom-yum-de-camarones",
+   "origen": "Tailandia",
+   "nombre": "Tom yum de camarones",
+   "tipo": "comida",
+   "minutos": 25,
+   "ingredientes": ["Camarón: 250 g", "Champiñones: 150 g", "Jitomate: 1 pza", "Té limón: 2 tallos", "Jengibre", "Limones: 2 pza", "Chile de árbol: 1 pza", "Salsa de pescado: 2 cda", "Cilantro"],
+   "pasos": "Hierve 1 l de agua con té limón, jengibre y chile 10 min. Añade los champiñones, el jitomate y las camarones 3 min. Sazona con salsa de pescado y lima y sirve con cilantro."
+  },
+  {
+   "id": "intl-th-larb-de-pollo",
+   "origen": "Tailandia",
+   "nombre": "Larb de pollo",
+   "tipo": "comida",
+   "minutos": 20,
+   "ingredientes": ["Carne molida de pollo: 300 g", "Cebolla morada: 1 pza", "Hierbabuena", "Cilantro", "Limones: 2 pza", "Salsa de pescado: 2 cda", "Chile en polvo", "Lechuga", "Arroz: 150 g"],
+   "pasos": "Cuece la carne con un poco de agua hasta que esté hecha. Mezcla con cebolla, hierbas, lima, salsa de pescado y chile. Sirve en hojas de lechuga con arroz."
+  },
+  {
+   "id": "intl-vn-pho-de-res",
+   "origen": "Vietnam",
+   "nombre": "Pho de res",
+   "tipo": "comida",
+   "minutos": 45,
+   "ingredientes": ["Fideos de arroz: 200 g", "Bistec de res: 200 g", "Consomé de pollo en polvo: 1,2 l", "Cebolla blanca: 1 pza", "Jengibre", "Anís estrellado: 2 pza", "Canela", "Salsa de pescado: 2 cda", "Germen de soya: 100 g", "Albahaca fresca", "Limones: 1 pza"],
+   "pasos": "Cuece el caldo con cebolla y jengibre tostados, anís y canela 30 min y sazona con salsa de pescado. Pon fideos cocidos y res cruda en cuencos y vierte el caldo hirviendo. Sirve con brotes, albahaca y lima."
+  },
+  {
+   "id": "intl-vn-rollitos-de-papel-de-arroz-con-camarones",
+   "origen": "Vietnam",
+   "nombre": "Rollitos de papel de arroz con camarones",
+   "tipo": "comida",
+   "minutos": 30,
+   "ingredientes": ["Papel de arroz: 8 pza", "Camarón: 200 g", "Fideos de arroz: 80 g", "Lechuga", "Zanahoria: 1 pza", "Pepino: 1 pza", "Hierbabuena", "Salsa de soya", "Crema de cacahuate: 2 cda", "Limones: 1 pza"],
+   "pasos": "Moja el papel de arroz y rellénalo con fideos, verduras, hierbas y camarones. Enrolla. Mezcla la mantequilla de cacahuate con soya, lima y agua para mojar."
+  },
+  {
+   "id": "intl-vn-bun-ga-fideos-de-arroz-con-pollo",
+   "origen": "Vietnam",
+   "nombre": "Bún gà (fideos de arroz con pollo)",
+   "tipo": "comida",
+   "minutos": 25,
+   "ingredientes": ["Fideos de arroz: 200 g", "Pechuga de pollo: 300 g", "Lechuga", "Pepino: 1 pza", "Zanahoria: 1 pza", "Hierbabuena", "Cacahuates: 30 g", "Salsa de pescado: 2 cda", "Limones: 1 pza", "Azúcar: 1 cda", "Ajo: 1 diente"],
+   "pasos": "Marca el pollo a la plancha y córtalo. Monta cuencos con fideos, verduras y hierbas. Aliña con salsa de pescado, lima, azúcar, ajo y agua, y cubre con cacahuates."
+  },
+  {
+   "id": "intl-pe-lomo-saltado",
+   "origen": "Perú",
+   "nombre": "Lomo saltado",
+   "tipo": "cena",
+   "minutos": 30,
+   "ingredientes": ["Bistec de res: 300 g", "Cebolla morada: 1 pza", "Jitomate: 2 pza", "Chile de árbol: 1 pza", "Salsa de soya: 2 cda", "Vinagre de manzana: 1 cda", "Papa: 3 pza", "Arroz: 150 g", "Cilantro", "Aceite vegetal", "Sal"],
+   "pasos": "Fríe las papas en bastones. Saltea la carne en tiras a fuego muy fuerte, añade la cebolla, el jitomate y el chile, luego la soya y el vinagre. Mezcla con las papas y sirve con arroz."
+  },
+  {
+   "id": "intl-pe-aji-de-gallina",
+   "origen": "Perú",
+   "nombre": "Ají de gallina",
+   "tipo": "cena",
+   "minutos": 45,
+   "ingredientes": ["Pechuga de pollo: 400 g", "Pan de caja: 3 rebanadas", "Leche: 200 ml", "Cebolla blanca: 1 pza", "Ajo: 2 dientes", "Pasta de ají amarillo: 2 cda", "Queso cotija: 40 g", "Nueces: 30 g", "Papa: 2 pza", "Huevo: 2 pza", "Arroz: 150 g", "Sal"],
+   "pasos": "Cuece el pollo y desmenúzalo. Sofríe cebolla, ajo y ají, añade el pan remojado en leche, las nueces y el queso triturados y el pollo. Sirve con papa, huevo duro y arroz."
+  },
+  {
+   "id": "intl-ar-empanadas-argentinas-de-carne",
+   "origen": "Argentina",
+   "nombre": "Empanadas argentinas de carne",
+   "tipo": "ambas",
+   "minutos": 60,
+   "ingredientes": ["Discos para empanadas: 12 pza", "Carne molida de res: 300 g", "Cebolla blanca: 2 pza", "Huevo: 2 pza", "Aceitunas verdes", "Comino", "Chile en polvo", "Aceite de oliva", "Sal"],
+   "pasos": "Pocha la cebolla, añade la carne y las especias y deja enfriar con huevo duro picado y aceitunas. Rellena las obleas, ciérralas con repulgue y hornea 20 min a 200 °C."
+  },
+  {
+   "id": "intl-br-moqueca-de-pescado",
+   "origen": "Brasil",
+   "nombre": "Moqueca de pescado",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Filete de pescado blanco: 400 g", "Leche de coco: 400 ml", "Jitomate: 2 pza", "Pimiento morrón: 1 pza", "Cebolla blanca: 1 pza", "Ajo: 2 dientes", "Limones: 1 pza", "Cilantro", "Chile en polvo", "Arroz: 150 g", "Aceite de oliva", "Sal"],
+   "pasos": "Marina el pescado con lima y ajo. En una cazuela coloca capas de cebolla, pimiento, jitomate y pescado, cubre con leche de coco y chile en polvo y cuece 20 min sin remover. Sirve con arroz y cilantro."
+  },
+  {
+   "id": "intl-br-galinhada-arroz-con-pollo-brasileno",
+   "origen": "Brasil",
+   "nombre": "Galinhada (arroz con pollo brasileño)",
+   "tipo": "ambas",
+   "minutos": 45,
+   "ingredientes": ["Pierna y muslo de pollo: 500 g", "Arroz: 180 g", "Cebolla blanca: 1 pza", "Jitomate: 1 pza", "Pimiento morrón: 1 pza", "Ajo: 2 dientes", "Cúrcuma", "Perejil", "Consomé de pollo en polvo: 500 ml", "Aceite de oliva", "Sal"],
+   "pasos": "Dora el pollo, añade el sofrito de cebolla, pimiento, jitomate y ajo y la cúrcuma. Incorpora el arroz y el caldo y cuece 18 min. Sirve con perejil."
+  },
+  {
+   "id": "intl-gb-pescado-con-papas-al-horno-fish-and-chips",
+   "origen": "Reino Unido",
+   "nombre": "Pescado con papas al horno (fish and chips)",
+   "tipo": "cena",
+   "minutos": 40,
+   "ingredientes": ["Filete de pescado blanco: 400 g", "Papa: 3 pza", "Harina de trigo: 80 g", "Huevo: 1 pza", "Pan molido: 80 g", "Chícharos: 150 g", "Limones: 1 pza", "Aceite de oliva", "Sal"],
+   "pasos": "Hornea las papas en bastones con aceite 30 min a 220 °C. Reboza el pescado en harina, huevo y pan molido y hornéalo 15 min. Sirve con chícharos machacados y limón."
   }
  ]
 }
